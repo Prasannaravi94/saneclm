@@ -1,0 +1,11 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Listed Doctor Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory/Cluster(For DCR)</th><th scope="col" style="color:Black;background-color:Yellow;">Speciality</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col">Territory Type</th><th scope="col">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>&nbsp;</td><td>SAURAV9823</td><td>SAROJ TIWARI</td><td>ZOO ROAD</td><td>PEDIATRICIAN </td><td>GL Core</td><td>1</td><td>5</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>&nbsp;</td><td>SAURAV9823</td><td>ANISH AGARWALLA </td><td>BHANGARH </td><td>ORTHO</td><td>GL Core</td><td>1</td><td>6</td><td>Speciality Name not Exists</td>
+		</tr>
+	</table>
+</div>

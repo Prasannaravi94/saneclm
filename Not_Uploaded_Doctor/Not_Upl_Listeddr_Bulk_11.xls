@@ -1,0 +1,467 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Listed Doctor Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory/Cluster(For DCR)</th><th scope="col" style="color:Black;background-color:Yellow;">Speciality</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col">Territory Type</th><th scope="col">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>2</td><td>ORTV1085</td><td>ABHISHEK BHARGAV</td><td>VILE PARLE</td><td>CP</td><td>TWICE</td><td>1</td><td>3</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>3</td><td>ORTV1085</td><td>ABU BAKAR MEMON</td><td>JOGESHWARI</td><td>GP</td><td>TWICE</td><td>1</td><td>4</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>6</td><td>ORTV1085</td><td>AGNIVESH YADAV</td><td>JOGESHWARI</td><td>CP</td><td>TWICE</td><td>1</td><td>7</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>8</td><td>ORTV1085</td><td>ALAUDDIN KHAN</td><td>JOGESHWARI</td><td>GP</td><td>TWICE</td><td>1</td><td>9</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>9</td><td>ORTV1085</td><td>AMIRUNISSA SHAIKH</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>10</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>12</td><td>ORTV1085</td><td>ASHIF ALI</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>13</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>15</td><td>ORTV1085</td><td>ASHOK GHONGADE</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>16</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>16</td><td>ORTV1085</td><td>ASHOK SOLANKI</td><td>GOREGAON</td><td>GP</td><td>TWICE</td><td>1</td><td>17</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>17</td><td>ORTV1085</td><td>AYUB ALI QUERESHI</td><td>JOGESHWARI</td><td>CP</td><td>TWICE</td><td>1</td><td>18</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>18</td><td>ORTV1085</td><td>B S YADAV</td><td>JOGESHWARI</td><td>GP</td><td>TWICE</td><td>1</td><td>19</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>19</td><td>ORTV1085</td><td>BHASKAR MEHTA</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>20</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>23</td><td>ORTV1085</td><td>C V KOTHARI</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>24</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>25</td><td>ORTV1085</td><td>DEEPAK KANSARA</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>26</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>26</td><td>ORTV1085</td><td>DIVYA RANE</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>27</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>27</td><td>ORTV1085</td><td>DR ADITI PUNWANI </td><td>VILE PARLE</td><td>CP</td><td>TWICE</td><td>1</td><td>28</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>29</td><td>ORTV1085</td><td>DR POURNIMA JAIN </td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>30</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>31</td><td>ORTV1085</td><td>DR SADAF AZAM </td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>32</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>33</td><td>ORTV1085</td><td>DR VIRENDRA PATIL </td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>34</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>34</td><td>ORTV1085</td><td>FATIMA KHAN</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>35</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>35</td><td>ORTV1085</td><td>FEROZ KHAN</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>36</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>36</td><td>ORTV1085</td><td>GAJANAN GUPTA</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>37</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>37</td><td>ORTV1085</td><td>GAURANG TOLAT</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>38</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>42</td><td>ORTV1085</td><td>IMRAN HAFIZI</td><td>JOGESHWARI</td><td>CP</td><td>TWICE</td><td>1</td><td>43</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>43</td><td>ORTV1085</td><td>J D MOHTA</td><td>JOGESHWARI</td><td>CP</td><td>TWICE</td><td>1</td><td>44</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>44</td><td>ORTV1085</td><td>JAGDISH SHAH</td><td>JOGESHWARI</td><td>CP</td><td>TWICE</td><td>1</td><td>45</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>46</td><td>ORTV1085</td><td>JAYA DAYALSINHA</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>47</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>48</td><td>ORTV1085</td><td>K PRABHAKAR</td><td>GOREGAON</td><td>GP</td><td>TWICE</td><td>1</td><td>49</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>53</td><td>ORTV1085</td><td>LALITA BHATT</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>54</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>54</td><td>ORTV1085</td><td>MAHESH PARMAR</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>55</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>55</td><td>ORTV1085</td><td>MANGESH JALGAONKAR</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>56</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>57</td><td>ORTV1085</td><td>MILIND KATTA</td><td>ANDHERI</td><td>CP</td><td>TWICE</td><td>1</td><td>58</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>65</td><td>ORTV1085</td><td>NARESH SHETTY</td><td>ANDHERI</td><td>CP</td><td>TWICE</td><td>1</td><td>66</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>69</td><td>ORTV1085</td><td>NITIN SAAVE</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>70</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>70</td><td>ORTV1085</td><td>P K MAHESHWARI</td><td>ANDHERI</td><td>CP</td><td>TWICE</td><td>1</td><td>71</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>72</td><td>ORTV1085</td><td>PALLAVI RAUT</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>73</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>73</td><td>ORTV1085</td><td>PANKAJ TALEGAOKAR</td><td>JOGESHWARI</td><td>GP</td><td>TWICE</td><td>1</td><td>74</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>74</td><td>ORTV1085</td><td>PARINITA SHINDE</td><td>ANDHERI</td><td>CP</td><td>TWICE</td><td>1</td><td>75</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>77</td><td>ORTV1085</td><td>PRADEEP RATHORE</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>78</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>79</td><td>ORTV1085</td><td>PRAKASH REGE</td><td>GOREGAON</td><td>GP</td><td>TWICE</td><td>1</td><td>80</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>82</td><td>ORTV1085</td><td>R A YADAV</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>83</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>83</td><td>ORTV1085</td><td>R M DAYMA</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>84</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>86</td><td>ORTV1085</td><td>RAJESH YADAV</td><td>JOGESHWARI</td><td>GP</td><td>TWICE</td><td>1</td><td>87</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>88</td><td>ORTV1085</td><td>RAMAKANT SHARMA</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>89</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>91</td><td>ORTV1085</td><td>REETA YADAV</td><td>JOGESHWARI</td><td>GP</td><td>TWICE</td><td>1</td><td>92</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>92</td><td>ORTV1085</td><td>S M MAKNOJIYA</td><td>GOREGAON</td><td>GP</td><td>TWICE</td><td>1</td><td>93</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>95</td><td>ORTV1085</td><td>S S DUGGAL</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>96</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>96</td><td>ORTV1085</td><td>S V MAKNOJIYA</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>97</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>99</td><td>ORTV1085</td><td>SAICHARAN KAMTALWAR</td><td>ANDHERI</td><td>CP</td><td>TWICE</td><td>1</td><td>100</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>102</td><td>ORTV1085</td><td>SARIKA MANGAOKAR</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>103</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>103</td><td>ORTV1085</td><td>SEKHAR AMBARDEKAR</td><td>ANDHERI</td><td>CP</td><td>TWICE</td><td>1</td><td>104</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>104</td><td>ORTV1085</td><td>SHESHMAN PANDEY</td><td>GOREGAON</td><td>GP</td><td>TWICE</td><td>1</td><td>105</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>105</td><td>ORTV1085</td><td>SHREE KRISHNA PAWAR</td><td>JOGESHWARI</td><td>CP</td><td>TWICE</td><td>1</td><td>106</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>108</td><td>ORTV1085</td><td>SNEHA SINGH</td><td>ANDHERI</td><td>GP</td><td>TWICE</td><td>1</td><td>109</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>112</td><td>ORTV1085</td><td>TEJAL RAO</td><td>ANDHERI</td><td>CP</td><td>TWICE</td><td>1</td><td>113</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>117</td><td>ORTV1085</td><td>VERNON MIRANDA</td><td>ANDHERI</td><td>CP</td><td>TWICE</td><td>1</td><td>118</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>121</td><td>ORTV1085</td><td>VRUSHALI MANGESHKAR</td><td>GOREGAON</td><td>GP</td><td>TWICE</td><td>1</td><td>122</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>2</td><td>	ORTV1092</td><td>ABHAY RAUT</td><td>BANDRA</td><td>CP</td><td>TWICE</td><td>1</td><td>125</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>5</td><td>	ORTV1092</td><td>AHMED DHANANI</td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>128</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>7</td><td>	ORTV1092</td><td>AJMAL ANSARI</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>130</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>8</td><td>	ORTV1092</td><td>AKHIL CONTRACTOR</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>131</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>14</td><td>	ORTV1092</td><td>ANIRUDH RAJE</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>137</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>16</td><td>	ORTV1092</td><td>ANUP AWATE</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>139</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>19</td><td>	ORTV1092</td><td>ASHWINI DOSHI</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>142</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>23</td><td>	ORTV1092</td><td>AZAZ HAMATI</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>146</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>25</td><td>	ORTV1092</td><td>BAIJU CHUGHALE</td><td>BANDRA</td><td>CP</td><td>TWICE</td><td>1</td><td>148</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>26</td><td>	ORTV1092</td><td>BALA KHANDEKAR</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>149</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>28</td><td>	ORTV1092</td><td>CHANDRAJEET YADAV</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>151</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>30</td><td>	ORTV1092</td><td>DEEPAK SETH</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>153</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>32</td><td>	ORTV1092</td><td>DILIP BHUTE</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>155</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>34</td><td>	ORTV1092</td><td>FIRDOUS SHAIKH</td><td>BANDRA</td><td>CP</td><td>TWICE</td><td>1</td><td>157</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>35</td><td>	ORTV1092</td><td>GAGAN GULANE</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>158</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>36</td><td>	ORTV1092</td><td>GAJANN DHONI</td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>159</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>39</td><td>	ORTV1092</td><td>HETAL SHAH</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>162</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>41</td><td>	ORTV1092</td><td>KAITHAV VAJIFKAR</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>164</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>42</td><td>	ORTV1092</td><td>KANHAIYA VERMA</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>165</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>43</td><td>	ORTV1092</td><td>KHADIJA CHHALLAWALA</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>166</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>46</td><td>	ORTV1092</td><td>M G THOMBREY</td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>169</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>49</td><td>	ORTV1092</td><td>MANISH SHETTY</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>172</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>50</td><td>	ORTV1092</td><td>MANOHAR BACHCHANI</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>173</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>51</td><td>	ORTV1092</td><td>MANOJ PATEL</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>174</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>52</td><td>	ORTV1092</td><td>MANOJ ROHRA</td><td>KHAR</td><td>CP</td><td>TWICE</td><td>1</td><td>175</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>53</td><td>	ORTV1092</td><td>MITESH GALA</td><td>KHAR</td><td>CP</td><td>TWICE</td><td>1</td><td>176</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>54</td><td>	ORTV1092</td><td>MOHSIN ANSARI</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>177</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>56</td><td>	ORTV1092</td><td>NAYAB KHAN</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>179</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>57</td><td>	ORTV1092</td><td>NILESH GAUTAM</td><td>KHAR</td><td>CP</td><td>TWICE</td><td>1</td><td>180</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>58</td><td>	ORTV1092</td><td>NIMIT NAGDA</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>181</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>60</td><td>	ORTV1092</td><td>NIYAZ AHMED MIRZA</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>183</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>61</td><td>	ORTV1092</td><td>OMKAR MADANE</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>184</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>62</td><td>	ORTV1092</td><td>PANKAJ BHATLA</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>185</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>64</td><td>	ORTV1092</td><td>PIYUSH JAIN</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>187</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>65</td><td>	ORTV1092</td><td>PRABHAR SHETTY</td><td>BANDRA</td><td>CP</td><td>TWICE</td><td>1</td><td>188</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>67</td><td>	ORTV1092</td><td>PRADEEP PARAB</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>190</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>70</td><td>	ORTV1092</td><td>PRASHANT PANDEY </td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>193</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>71</td><td>	ORTV1092</td><td>PRIYA GOKHALE</td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>194</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>81</td><td>	ORTV1092</td><td>S K KAMATH</td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>204</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>82</td><td>	ORTV1092</td><td>S RAJAN</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>205</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>83</td><td>	ORTV1092</td><td>SAILJA BHANSALI</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>206</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>85</td><td>	ORTV1092</td><td>SAMANTHA COREA</td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>208</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>92</td><td>	ORTV1092</td><td>SATYAN PARIKH</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>215</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>94</td><td>	ORTV1092</td><td>SHAFIQUE PATHAN</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>217</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>95</td><td>	ORTV1092</td><td>SHAKEEL KHAN</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>218</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>97</td><td>	ORTV1092</td><td>SHAN MOHAMMAD</td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>220</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>99</td><td>	ORTV1092</td><td>SHAUNAK HORA</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>222</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>102</td><td>	ORTV1092</td><td>SMRITI HORA</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>225</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>103</td><td>	ORTV1092</td><td>SUBHOD KEDIA</td><td>BANDRA</td><td>GP</td><td>TWICE</td><td>1</td><td>226</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>104</td><td>	ORTV1092</td><td>SUHASH SONAWALA</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>227</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>106</td><td>	ORTV1092</td><td>SUNIL KULKARNI</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>229</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>107</td><td>	ORTV1092</td><td>SUYOG DOSHI</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>230</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>110</td><td>	ORTV1092</td><td>TASNIM RANGWALA</td><td>BANDRA</td><td>CP</td><td>TWICE</td><td>1</td><td>233</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>112</td><td>	ORTV1092</td><td>V P JADHAV</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>235</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>113</td><td>	ORTV1092</td><td>V S THOMBREY</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>236</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>114</td><td>	ORTV1092</td><td>VAISHNAV G NAGDA</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>237</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>115</td><td>	ORTV1092</td><td>VASANT SHENOY</td><td>SANTACRUZ</td><td>GP</td><td>TWICE</td><td>1</td><td>238</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>116</td><td>	ORTV1092</td><td>VIJAY DALAL</td><td>SANTACRUZ</td><td>CP</td><td>TWICE</td><td>1</td><td>239</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>117</td><td>	ORTV1092</td><td>VINAY YADAV</td><td>KHAR</td><td>GP</td><td>TWICE</td><td>1</td><td>240</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>3</td><td>	ORTV1087</td><td>AJAY YADAV</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>247</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>7</td><td>	ORTV1087</td><td>Anil Negi </td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>251</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>10</td><td>	ORTV1087</td><td>ANURESH SHUKLA</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>254</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>12</td><td>	ORTV1087</td><td>ARTI PATIL</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>256</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>13</td><td>	ORTV1087</td><td>ARVIND S YADAV</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>257</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>14</td><td>	ORTV1087</td><td>ASHUTOSH DUBEY</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>258</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>16</td><td>	ORTV1087</td><td>AVDESH YADAV</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>260</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>17</td><td>	ORTV1087</td><td>AVINASH BHASHME</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>261</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>18</td><td>	ORTV1087</td><td>B T SANE</td><td>NALASOPARA</td><td>CP</td><td>TWICE</td><td>1</td><td>262</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>21</td><td>	ORTV1087</td><td>C N VAITY</td><td>BHAYENDAR</td><td>CP</td><td>TWICE</td><td>1</td><td>265</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>22</td><td>	ORTV1087</td><td>CHARUSHILA KOLHE</td><td>VIRAR</td><td>CP</td><td>TWICE</td><td>1</td><td>266</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>23</td><td>	ORTV1087</td><td>DAYANAND KHARPE</td><td>BHAYENDAR</td><td>GP</td><td>TWICE</td><td>1</td><td>267</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>24</td><td>	ORTV1087</td><td>DEEPAK DEWALKAR</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>268</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>25</td><td>	ORTV1087</td><td>DEEPAK PATEL</td><td>NALASOPARA</td><td>CP</td><td>TWICE</td><td>1</td><td>269</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>26</td><td>	ORTV1087</td><td>DEVESH YADAV</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>270</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>32</td><td>	ORTV1087</td><td>G V DIVEKAR</td><td>VIRAR</td><td>CP</td><td>TWICE</td><td>1</td><td>276</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>33</td><td>	ORTV1087</td><td>GANESH RANE</td><td>VASAI</td><td>CP</td><td>TWICE</td><td>1</td><td>277</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>34</td><td>	ORTV1087</td><td>JAQLIN AUGUSTINE</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>278</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>36</td><td>	ORTV1087</td><td>JAYWANT PATIL</td><td>BHAYENDAR</td><td>GP</td><td>TWICE</td><td>1</td><td>280</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>39</td><td>	ORTV1087</td><td>JYOTI GAIDHANKAR</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>283</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>40</td><td>	ORTV1087</td><td>JYOTSANA PATIL</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>284</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>41</td><td>	ORTV1087</td><td>KAPIL YADAV</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>285</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>42</td><td>	ORTV1087</td><td>KARAN CHEDDA</td><td>VIRAR</td><td>CP</td><td>TWICE</td><td>1</td><td>286</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>44</td><td>	ORTV1087</td><td>MAHENDRA JAIN</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>288</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>49</td><td>	ORTV1087</td><td>MANGESH P DESAI</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>293</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>50</td><td>	ORTV1087</td><td>MANOJ JHADAV</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>294</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>53</td><td>	ORTV1087</td><td>MILIND JOSHI</td><td>BHAYENDAR</td><td>GP</td><td>TWICE</td><td>1</td><td>297</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>54</td><td>	ORTV1087</td><td>MILIND VAIDYA</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>298</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>55</td><td>	ORTV1087</td><td>MITALI JAIIN</td><td>VIRAR</td><td>CP</td><td>TWICE</td><td>1</td><td>299</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>56</td><td>	ORTV1087</td><td>N S PUNDE</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>300</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>58</td><td>	ORTV1087</td><td>NARESH CHEDDA</td><td>VASAI</td><td>CP</td><td>TWICE</td><td>1</td><td>302</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>62</td><td>	ORTV1087</td><td>NITIN WALINJKAR</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>306</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>64</td><td>	ORTV1087</td><td>PANKAJ YADAV</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>308</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>66</td><td>	ORTV1087</td><td>PRAGNA CHAWDA</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>310</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>69</td><td>	ORTV1087</td><td>PRASHANT WALKE</td><td>VIRAR</td><td>CP</td><td>TWICE</td><td>1</td><td>313</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>70</td><td>	ORTV1087</td><td>PRATIMA PATIL</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>314</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>71</td><td>	ORTV1087</td><td>PREMSHANKAR YADAV</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>315</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>72</td><td>	ORTV1087</td><td>PRIYANKA SANKHE</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>316</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>74</td><td>	ORTV1087</td><td>R S HARLE</td><td>BHAYENDAR</td><td>GP</td><td>TWICE</td><td>1</td><td>318</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>75</td><td>	ORTV1087</td><td>RAJENDRA GADHGE</td><td>BHAYENDAR</td><td>GP</td><td>TWICE</td><td>1</td><td>319</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>76</td><td>	ORTV1087</td><td>RAKESH DUBEY</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>320</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>77</td><td>	ORTV1087</td><td>RAM WARRIOR</td><td>NALASOPARA</td><td>CP</td><td>TWICE</td><td>1</td><td>321</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>78</td><td>	ORTV1087</td><td>RANDHIR DHAKAKARE</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>322</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>80</td><td>	ORTV1087</td><td>RAVINDRA R DESHPANDE</td><td>NALASOPARA</td><td>CP</td><td>TWICE</td><td>1</td><td>324</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>82</td><td>	ORTV1087</td><td>S M GUPTA</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>326</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>84</td><td>	ORTV1087</td><td>S S MERDIA</td><td>VASAI</td><td>CP</td><td>TWICE</td><td>1</td><td>328</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>86</td><td>	ORTV1087</td><td>SACHIN KHAIRE</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>330</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>89</td><td>	ORTV1087</td><td>SAMEER TRIVEDI</td><td>VASAI</td><td>CP</td><td>TWICE</td><td>1</td><td>333</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>90</td><td>	ORTV1087</td><td>SANDEEP GAIDHANKAR</td><td>VASAI</td><td>CP</td><td>TWICE</td><td>1</td><td>334</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>91</td><td>	ORTV1087</td><td>SANDEEP PATIL</td><td>BHAYENDAR</td><td>CP</td><td>TWICE</td><td>1</td><td>335</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>93</td><td>	ORTV1087</td><td>Sandeep Shukla </td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>337</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>94</td><td>	ORTV1087</td><td>SHARDA YADAV</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>338</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>95</td><td>	ORTV1087</td><td>SHASHIKANT S L</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>339</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>96</td><td>	ORTV1087</td><td>SHEETAL AGRAWAL</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>340</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>97</td><td>	ORTV1087</td><td>SHILPA LAHANE</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>341</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>99</td><td>	ORTV1087</td><td>SUBHODH PANDIT</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>343</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>100</td><td>	ORTV1087</td><td>SUCHITA KORIYA</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>344</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>102</td><td>	ORTV1087</td><td>SUNIL APOTIKAR</td><td>NALASOPARA</td><td>CP</td><td>TWICE</td><td>1</td><td>346</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>105</td><td>	ORTV1087</td><td>SUNIL WANI</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>349</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>107</td><td>	ORTV1087</td><td>SURESH SONAWANE</td><td>VIRAR</td><td>CP</td><td>TWICE</td><td>1</td><td>351</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>109</td><td>	ORTV1087</td><td>SYBAL D BRITTO</td><td>NALASOPARA</td><td>CP</td><td>TWICE</td><td>1</td><td>353</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>110</td><td>	ORTV1087</td><td>TANUJ MOTA</td><td>VASAI</td><td>CP</td><td>TWICE</td><td>1</td><td>354</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>111</td><td>	ORTV1087</td><td>V N SHENOY</td><td>NALASOPARA</td><td>CP</td><td>TWICE</td><td>1</td><td>355</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>112</td><td>	ORTV1087</td><td>VANCY KAMAL</td><td>BHAYENDAR</td><td>GP</td><td>TWICE</td><td>1</td><td>356</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>115</td><td>	ORTV1087</td><td>VIJAY FADAKE</td><td>VASAI</td><td>CP</td><td>TWICE</td><td>1</td><td>359</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>116</td><td>	ORTV1087</td><td>VINAY RAO</td><td>VIRAR</td><td>CP</td><td>TWICE</td><td>1</td><td>360</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>117</td><td>	ORTV1087</td><td>VINIT PATIL</td><td>VASAI</td><td>GP</td><td>TWICE</td><td>1</td><td>361</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>118</td><td>	ORTV1087</td><td>VISHWANATH PATIL</td><td>NALASOPARA</td><td>GP</td><td>TWICE</td><td>1</td><td>362</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>119</td><td>	ORTV1087</td><td>VIVEK KAMITKAR</td><td>VIRAR</td><td>GP</td><td>TWICE</td><td>1</td><td>363</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>1</td><td>ORTV1088V</td><td>A G JOSHI</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>402</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>2</td><td>ORTV1088V</td><td>A K SINGH</td><td>DAHISAR</td><td>GP</td><td>TWICE</td><td>1</td><td>403</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>3</td><td>ORTV1088V</td><td>ABDUL TAMIJ</td><td>MIRA ROAD</td><td>GP</td><td>TWICE</td><td>1</td><td>404</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>5</td><td>ORTV1088V</td><td>AJIT WAJINKAR</td><td>BORIVALI</td><td>GP</td><td>TWICE</td><td>1</td><td>406</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>17</td><td>ORTV1088V</td><td>ANUP TRIVEDI</td><td>MALAD</td><td>CP</td><td>TWICE</td><td>1</td><td>418</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>19</td><td>ORTV1088V</td><td>ARVIND GHONGADE</td><td>MALAD</td><td>CP</td><td>TWICE</td><td>1</td><td>420</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>20</td><td>ORTV1088V</td><td>ARVIND SINGH CHOUHAN</td><td>KANDIWALI</td><td>GP</td><td>TWICE</td><td>1</td><td>421</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>21</td><td>ORTV1088V</td><td>ASHOK LOHANA</td><td>BORIVALI</td><td>GP</td><td>TWICE</td><td>1</td><td>422</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>22</td><td>ORTV1088V</td><td>ASHOK SURANA</td><td>MALAD</td><td>CP</td><td>TWICE</td><td>1</td><td>423</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>26</td><td>ORTV1088V</td><td>CHIRAG SHAH</td><td>DAHISAR</td><td>CP</td><td>TWICE</td><td>1</td><td>427</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>30</td><td>ORTV1088V</td><td>DILIP PATEL </td><td>MIRA ROAD</td><td>CP</td><td>TWICE</td><td>1</td><td>431</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>33</td><td>ORTV1088V</td><td>G H BULCHANDANI</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>434</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>34</td><td>ORTV1088V</td><td>G VENKETESHWAR</td><td>KANDIWALI</td><td>CP</td><td>TWICE</td><td>1</td><td>435</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>35</td><td>ORTV1088V</td><td>GANESH MANUDHANI</td><td>MALAD</td><td>CP</td><td>TWICE</td><td>1</td><td>436</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>36</td><td>ORTV1088V</td><td>GAUTAM PINGE</td><td>MALAD</td><td>CP</td><td>TWICE</td><td>1</td><td>437</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>38</td><td>ORTV1088V</td><td>H S WAKHARIA</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>439</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>41</td><td>ORTV1088V</td><td>HARESH JUMANI</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>442</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>42</td><td>ORTV1088V</td><td>HARIKESH VISHWAKARMA</td><td>BORIVALI</td><td>GP</td><td>TWICE</td><td>1</td><td>443</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>45</td><td>ORTV1088V</td><td>K K BANG</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>446</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>49</td><td>ORTV1088V</td><td>KIRAN PATIL</td><td>KANDIWALI</td><td>GP</td><td>TWICE</td><td>1</td><td>450</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>51</td><td>ORTV1088V</td><td>KUNAL MEHTA</td><td>MALAD</td><td>CP</td><td>TWICE</td><td>1</td><td>452</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>54</td><td>ORTV1088V</td><td>M P CHEDA</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>455</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>55</td><td>ORTV1088V</td><td>MADHU GUPTA</td><td>DAHISAR</td><td>CP</td><td>TWICE</td><td>1</td><td>456</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>59</td><td>ORTV1088V</td><td>MILIND MAHAJAN</td><td>KANDIWALI</td><td>CP</td><td>TWICE</td><td>1</td><td>460</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>70</td><td>ORTV1088V</td><td>NITIN LODHA</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>471</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>71</td><td>ORTV1088V</td><td>NITIN YADAV</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>472</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>74</td><td>ORTV1088V</td><td>PARAG AJMERA</td><td>BORIVALI</td><td>CP</td><td>TWICE</td><td>1</td><td>475</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>75</td><td>ORTV1088V</td><td>PRADYA NAGLE</td><td>KANDIWALI</td><td>GP</td><td>TWICE</td><td>1</td><td>476</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>78</td><td>ORTV1088V</td><td>PRERNA ARYA</td><td>KANDIWALI</td><td>GP</td><td>TWICE</td><td>1</td><td>479</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>79</td><td>ORTV1088V</td><td>R D YADAV</td><td>KANDIWALI</td><td>GP</td><td>TWICE</td><td>1</td><td>480</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>80</td><td>ORTV1088V</td><td>R K SHARMA </td><td>MIRA ROAD</td><td>CP</td><td>TWICE</td><td>1</td><td>481</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>81</td><td>ORTV1088V</td><td>R M BHATT</td><td>BORIVALI</td><td>GP</td><td>TWICE</td><td>1</td><td>482</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>86</td><td>ORTV1088V</td><td>RAJESH ADVANI</td><td>KANDIWALI</td><td>GP</td><td>TWICE</td><td>1</td><td>487</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>87</td><td>ORTV1088V</td><td>RAJESH GHAGARE</td><td>BORIVALI</td><td>CP</td><td>TWICE</td><td>1</td><td>488</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>88</td><td>ORTV1088V</td><td>RAJESH SARWAIYA </td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>489</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>92</td><td>ORTV1088V</td><td>S N KANAUJIA</td><td>BORIVALI</td><td>GP</td><td>TWICE</td><td>1</td><td>493</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>93</td><td>ORTV1088V</td><td>S S LADHA</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>494</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>95</td><td>ORTV1088V</td><td>SANDEEP DESHPANDE</td><td>KANDIWALI</td><td>CP</td><td>TWICE</td><td>1</td><td>496</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>96</td><td>ORTV1088V</td><td>SANDEEP SINGH</td><td>DAHISAR</td><td>CP</td><td>TWICE</td><td>1</td><td>497</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>98</td><td>ORTV1088V</td><td>SANJAY SEDGE</td><td>BORIVALI</td><td>CP</td><td>TWICE</td><td>1</td><td>499</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>104</td><td>ORTV1088V</td><td>SHAILESH PRAJAPATI</td><td>MALAD</td><td>GP</td><td>TWICE</td><td>1</td><td>505</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>107</td><td>ORTV1088V</td><td>SHREE RAM CHAVAN </td><td>MIRA ROAD</td><td>CP</td><td>TWICE</td><td>1</td><td>508</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>109</td><td>ORTV1088V</td><td>SUBHASH YADAV</td><td>MALAD</td><td>CP</td><td>TWICE</td><td>1</td><td>510</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>111</td><td>ORTV1088V</td><td>SUSHIL TRIPATHI</td><td>DAHISAR</td><td>CP</td><td>TWICE</td><td>1</td><td>512</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>117</td><td>ORTV1088V</td><td>VIKRANT PAWAR</td><td>KANDIWALI</td><td>GP</td><td>TWICE</td><td>1</td><td>518</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>120</td><td>ORTV1088V</td><td>Z H DEDHIYA </td><td>BORIVALI</td><td>GP</td><td>TWICE</td><td>1</td><td>521</td><td>Speciality Name not Exists</td>
+		</tr>
+	</table>
+</div>

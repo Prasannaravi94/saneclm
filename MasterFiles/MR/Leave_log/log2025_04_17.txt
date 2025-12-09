@@ -1,0 +1,24 @@
+Log Entry :17 April 2025 09:47:25 SF :MR0854 Leave_Id : 35146
+msg:Incorrect syntax near 'delivery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 April 2025 11:49:04 SF :MR0854 Leave_Id : 35155
+msg:Incorrect syntax near 'delivery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 April 2025 13:59:21 SF :MR0854 Leave_Id : 35162
+msg:Incorrect syntax near 'delivery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 April 2025 14:03:39 SF :MR0854 Leave_Id : 35162
+msg:Incorrect syntax near 'delivery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 April 2025 14:55:41 SF :MR0854 Leave_Id : 35165
+msg:Incorrect syntax near 'delivery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 April 2025 20:17:50 SF :MR0854 Leave_Id : 35181
+msg:Incorrect syntax near 'delivery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

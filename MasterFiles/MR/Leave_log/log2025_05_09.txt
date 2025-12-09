@@ -1,0 +1,28 @@
+Log Entry :09 May 2025 11:15:26 SF :MR2285 Leave_Id : 36995
+msg:Incorrect syntax near the keyword 'is'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :09 May 2025 11:17:11 SF :MR2285 Leave_Id : 36995
+msg:Incorrect syntax near the keyword 'is'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :09 May 2025 11:19:09 SF :MR2285 Leave_Id : 36995
+msg:Incorrect syntax near 'personal'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :09 May 2025 11:20:13 SF :MR2285 Leave_Id : 36995
+msg:Incorrect syntax near 'personal'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :09 May 2025 11:22:03 SF :MR2285 Leave_Id : 36995
+msg:Incorrect syntax near 'personal'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :09 May 2025 11:22:30 SF :MR2285 Leave_Id : 36995
+msg:Incorrect syntax near 'personal'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :09 May 2025 18:03:25 SF :MR2285 Leave_Id : 37031
+msg:Incorrect syntax near 'personal'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,9 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Listed Doctor Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory/Cluster(For DCR)</th><th scope="col" style="color:Black;background-color:Yellow;">Speciality</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col">Territory Type</th><th scope="col">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>24</td><td>ADLUPTBM27</td><td>C BASS</td><td>Bareilly</td><td>GYNAECOLOGY</td><td>BAREILLY </td><td>2</td><td>155</td><td>Category Name not Exists</td>
+		</tr>
+	</table>
+</div>

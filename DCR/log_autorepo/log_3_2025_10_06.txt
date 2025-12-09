@@ -1,0 +1,4 @@
+Log Entry :06 October 2025 01:30:50 Request error: CallWise DCR Report 6__Invalid column name 'mgr_territory_cat'.
+-------------------------------
+Log Entry :06 October 2025 01:34:48 Request error: CallWise DCR Report 6__Invalid column name 'mgr_territory_cat'.
+-------------------------------

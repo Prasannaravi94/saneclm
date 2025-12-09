@@ -1,0 +1,334 @@
+Log Entry :20 August 2024 08:33:23 SF :MR0765 Call Date : 14/08/2024 00:00:00 Error on:Chm:102574
+msg:Transaction (Process ID 127) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR0765","EDate":"08/14/2024","Rem":"","STime":"2024-08-20 08:29:31","CurrDt":"08/20/2024","Wtyp":"2700","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T03:02:55.585Z","SysIP":"152.58.177.21","ETyp":"Desktop","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"88527","txt":"ARIJIT DAS - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"89414","txt":"CHIRANJIB DEB - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"88533","txt":"MAYURI PAUL - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"89386","txt":"PRITAM DEBNATH - CP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"89381","txt":"PURNAKRIT DEBBARMA - CP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"571174","txt":"SUBHRANEELAY DAS - CPHY"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"89318","txt":"SUBUL SINGH - RMP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"89382","txt":"TAPASH DATTA - CP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7196,"txt":"DHARMANAGAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"169999","txt":"SUDIPA BISWAS  - CPHY"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7196,"txt":"DHARMANAGAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"135271","txt":"SUDIP BHATTACHARJEE - RMP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7196,"txt":"DHARMANAGAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"88530","txt":"N H BHOWMIK - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"123025","txt":"Aastha Medical Hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"102570","txt":"Anuradha Medical Hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"102571","txt":"Gita Medicos "},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"264219","txt":"Modern Medical Hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"102572","txt":"Sabita Narayan Medical Hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0765"},"twn":{"val":7197,"txt":"KAILASHAHAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"102574","txt":"Life Care "},"pob":{"val":"","txt":""},"jw":{"val":"MR0765","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:TryConsumeMetaData(0,0)
+:get_MetaData(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:RunExecuteReader(0,0)
+:ExecuteReader(0,0)
+:ExecuteDbDataReader(0,0)
+:System.Data.IDbCommand.ExecuteReader(0,0)
+:FillInternal(0,0)
+:Fill(0,0)
+:Fill(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_DataTableWithParam(274,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:getEntryDt(399,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 11:01:37 SF :MR2447 Call Date : 17/08/2024 00:00:00 Error on:Chm:307002
+msg:Transaction (Process ID 89) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2447","EDate":"08/17/2024","Rem":"","STime":"2024-08-20 10:58:42","CurrDt":"08/20/2024","Wtyp":"2799","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T05:31:34.232Z","SysIP":"106.195.14.231","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR2447"},"twn":{"val":29751,"txt":"DEVLALI"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"425136","txt":"ARUN VIBHANDIK - GPHY"},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"560~$$#561~$$#559~$$#655~$$#","txt":"EVACURE-4 TABLET SAMPLE (  ), EVASTON (  ), PLACENTREX INJECTION P/S (  ), Spasna M Tablet (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2447"},"twn":{"val":29746,"txt":"NASHIK"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"425091","txt":"SWATI BENDALE - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"560~$$#561~$$#559~$$#655~$$#","txt":"EVACURE-4 TABLET SAMPLE (  ), EVASTON (  ), PLACENTREX INJECTION P/S (  ), Spasna M Tablet (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2447"},"twn":{"val":29746,"txt":"NASHIK"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"425128","txt":"MANJUSHA DARADE - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"560~$$#561~$$#559~$$#655~$$#","txt":"EVACURE-4 TABLET SAMPLE (  ), EVASTON (  ), PLACENTREX INJECTION P/S (  ), Spasna M Tablet (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR2447"},"twn":{"val":29746,"txt":"NASHIK"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"305353","txt":"Soham"},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2447"},"twn":{"val":29746,"txt":"NASHIK"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"305354","txt":"Harshgiri "},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2447"},"twn":{"val":29746,"txt":"NASHIK"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"305361","txt":"Anand"},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2447"},"twn":{"val":29746,"txt":"NASHIK"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"306991","txt":"Navjivan "},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2447"},"twn":{"val":29746,"txt":"NASHIK"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"306996","txt":"Sai"},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2447"},"twn":{"val":29746,"txt":"NASHIK"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"307002","txt":"Dhanwantri "},"pob":{"val":"","txt":""},"jw":{"val":"MR2447$$MGR0813","txt":"SELF, NEPALSING VIJAYSING GIRASE - ASM - NASIK, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:isHolidDtPost(252,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:ChkIsAutoPost(344,81)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 11:11:21 SF :MR2565 Call Date : 17/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 89) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2565","EDate":"08/17/2024","Rem":"IMA Dr S . Strike chemist visit 1 Bajrangi medical, 2  Ganga medical store, 3 Israt pharma, 4 Malti Medical, 5 Nav health care, 6 Niku Medical","Wtyp":"2800","STime":"2024-08-20 11:06:29","CurrDt":"08/20/2024","SFTyp":"1","DCRType":"1","ETime":"2024-08-20T05:41:16.111Z","SysIP":"223.190.183.66","ETyp":"Mobile","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:deleteEntryTemp(196,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:deleteEntryTemp(279,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(402,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 11:36:43 SF :MR0191 Call Date : 21/07/2024 00:00:00 Error on:
+msg:Transaction (Process ID 63) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR0191","EDate":"07/21/2024","Rem":"sunday","Wtyp":"2667","STime":"2024-08-20 11:36:14","CurrDt":"08/20/2024","SFTyp":"1","DCRType":"1","ETime":"2024-08-20T06:06:32.446Z","SysIP":"106.206.12.223","ETyp":"Mobile","FWFlg":"W","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:deleteEntryTemp(196,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:deleteEntryTemp(279,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(402,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 11:37:05 SF :MR2806 Call Date : 20/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 67) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2806","EDate":"08/20/2024","Rem":"Cycle Meeting at Bangalore","STime":"2024-08-20 11:34:53","CurrDt":"08/20/2024","Wtyp":"2674","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T06:06:56.314Z","SysIP":"106.196.26.30","ETyp":"Mobile","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:TryConsumeMetaData(0,0)
+:get_MetaData(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:RunExecuteReader(0,0)
+:ExecuteReader(0,0)
+:ExecuteDbDataReader(0,0)
+:System.Data.IDbCommand.ExecuteReader(0,0)
+:FillInternal(0,0)
+:Fill(0,0)
+:Fill(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_DataTableWithParam(274,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:getEntryDt(399,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 11:37:12 SF :MR0658 Call Date : 14/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 67) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR0658","EDate":"08/14/2024","Rem":"","STime":"2024-08-20 11:29:08","CurrDt":"08/20/2024","Wtyp":"2700","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T06:07:05.880Z","SysIP":"152.59.196.41","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"507167","txt":"Damodhar reddy - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"546~1$0$#551~1$0$#","txt":"DEREK-D CAPSULE ( 1 ), OPEN-UP 300 ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"507189","txt":"Rojanandam - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"554~1$0$#","txt":"SIOPLEX-L ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"507174","txt":"phanivardhan reddy - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"552~1$0$#","txt":"PLACENTREX CREAM ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12923,"txt":"chaitanyapuri"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"507169","txt":"N.Srilatha - DER"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"552~1$0$#539~1$0$#","txt":"PLACENTREX CREAM ( 1 ), AZ3 500 TABLETS ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"507152","txt":"k c s Reddy - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"552~1$0$#","txt":"PLACENTREX CREAM ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"507147","txt":"E SRINIVAS REDDY - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"552~1$0$#539~1$0$#","txt":"PLACENTREX CREAM ( 1 ), AZ3 500 TABLETS ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"561477","txt":"SN goud  - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"552~1$0$#555~1$0$#","txt":"PLACENTREX CREAM ( 1 ), SIOTONE CAP ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"507173","txt":"SHAYAM PRASAD - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"552~1$0$#555~1$0$#","txt":"PLACENTREX CREAM ( 1 ), SIOTONE CAP ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"507160","txt":"v parthasaradhi - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"552~1$0$#539~1$0$#","txt":"PLACENTREX CREAM ( 1 ), AZ3 500 TABLETS ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"328426","txt":"Deepthi"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"328427","txt":"Ponugoti"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"328425","txt":"K C S"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"328424","txt":"Indian "},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0658"},"twn":{"val":12919,"txt":"dilsuknagar"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"328436","txt":"I Mayuri"},"pob":{"val":"","txt":""},"jw":{"val":"MR0658","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:SaveDCRTemp(859,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:SaveDCRTemp(344,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(404,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 11:37:17 SF :MR0733 Call Date : 17/08/2024 00:00:00 Error on:Stk:9593
+msg:Transaction (Process ID 110) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR0733","EDate":"08/17/2024","Rem":"Call not possible die to ima strike","Wtyp":"2700","STime":"2024-08-20 11:33:43","CurrDt":"08/20/2024","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T06:06:57.061Z","SysIP":"117.96.19.98","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[],"Chm":[{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"246282","txt":"Dhaneswari medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"279612","txt":"Kgn medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"279611","txt":"Kishan medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"279613","txt":"Lakshmi medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"279619","txt":"Binod medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"246281","txt":"Maa medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"279609","txt":"Sanjiwani medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"246283","txt":"Sani medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"246280","txt":"Devi medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":13944,"txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"279605","txt":"Patel medical hall "},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[{"sf":{"val":"MR0733"},"twn":{"val":"BHABUA","txt":"BHABUA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"9591","txt":"AMIT PHARMA"},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":"SASARAM","txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"9597","txt":"ANAND MEDICAL AGENCY"},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":"SASARAM","txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"9592","txt":"P K PHARMA -SASARAM"},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0733"},"twn":{"val":"SASARAM","txt":"SASARAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"9593","txt":"V K MEDICAL AGENCY"},"pob":{"val":"","txt":""},"jw":{"val":"MR0733","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:isWkoffDtPost(281,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:ChkIsAutoPost(349,82)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 11:39:24 SF :MR0658 Call Date : 17/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 89) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR0658","EDate":"08/17/2024","Rem":"Cycle meeting bangalore","STime":"2024-08-20 11:38:45","CurrDt":"08/20/2024","Wtyp":"2706","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T06:09:20.822Z","SysIP":"152.59.196.115","ETyp":"Mobile","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:isWkoffDtPost(281,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:ChkIsAutoPost(349,82)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 12:04:24 SF :MR2834 Call Date : 17/08/2024 00:00:00 Error on:Chm:324374
+msg:Transaction (Process ID 125) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2834","EDate":"08/17/2024","Rem":"","STime":"2024-08-20 11:11:58","CurrDt":"08/20/2024","Wtyp":"2668","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T06:34:16.837Z","SysIP":"27.59.116.220","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"598903","txt":"S. AJWANI - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2834","txt":"SELF,"},"prd":{"val":"662~0$0$#111~0$0$#112~0$0$#113~0$0$#564~0$0$#","txt":"ALAMIN XTRA ( 0 ), EVICT 100 ML ( 0 ), EVICT 200 ML ( 0 ), EVICT 450 ML ( 0 ), PLACENTREX GEL 20 GM ( 0 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"331199","txt":"Shri Sai medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"324371","txt":"Maha devi laxmi medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"324370","txt":"Visharad medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"326374","txt":"Ashish medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"324374","txt":"Chanchal medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:isWkoffDtPost(281,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:ChkIsAutoPost(349,82)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 12:04:56 SF :MR2834 Call Date : 17/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 112) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2834","EDate":"08/17/2024","Rem":"","STime":"2024-08-20 11:11:58","CurrDt":"08/20/2024","Wtyp":"2668","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T06:34:50.398Z","SysIP":"27.59.116.220","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"598903","txt":"S. AJWANI - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2834","txt":"SELF,"},"prd":{"val":"662~0$0$#111~0$0$#112~0$0$#113~0$0$#564~0$0$#","txt":"ALAMIN XTRA ( 0 ), EVICT 100 ML ( 0 ), EVICT 200 ML ( 0 ), EVICT 450 ML ( 0 ), PLACENTREX GEL 20 GM ( 0 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"331199","txt":"Shri Sai medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"324371","txt":"Maha devi laxmi medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"324370","txt":"Visharad medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"326374","txt":"Ashish medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2834"},"twn":{"val":39691,"txt":"RAIPUR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"324374","txt":"Chanchal medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2834$$MGR0161","txt":"SELF, SACHIDANAND RAMESHJI DHOTE - RSM - NAGPUR, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:deleteEntryTemp(196,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:deleteEntryTemp(279,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(402,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 16:42:46 SF :MR2670 Call Date : 17/08/2024 00:00:00 Error on:Chm:289913
+msg:Transaction (Process ID 96) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2670","EDate":"08/17/2024","Rem":"Due to Doctors strike are not meet all doctors so meet only 5 doctors.","Wtyp":"2700","STime":"2024-08-20 16:36:42","CurrDt":"08/20/2024","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T11:12:15.261Z","SysIP":"49.15.230.16","ETyp":"Desktop","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR2670"},"twn":{"val":36496,"txt":"BABHLESHWAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"547822","txt":"Dr. Ashok jejurkar  - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2670","txt":"SELF,"},"prd":{"val":"268~3$0$#","txt":"AZ3 250 TABLETS                       ( 3 ), "},"inp":{"val":"431~1#","txt":"ALL BRAND REMINDER CARDS - SUNRISE                 ( 1 ), "},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2670"},"twn":{"val":36496,"txt":"BABHLESHWAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"547768","txt":"Dr. Prashant Tambe  - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2670","txt":"SELF,"},"prd":{"val":"554~2$0$#","txt":"SIOPLEX-L ( 2 ), "},"inp":{"val":"431~1#","txt":"ALL BRAND REMINDER CARDS - SUNRISE                 ( 1 ), "},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2670"},"twn":{"val":36496,"txt":"BABHLESHWAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"547765","txt":"Dr. Sandip Thete - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2670","txt":"SELF,"},"prd":{"val":"544~2$0$#","txt":"CYP-L SYRUP ( 2 ), "},"inp":{"val":"431~1#","txt":"ALL BRAND REMINDER CARDS - SUNRISE                 ( 1 ), "},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2670"},"twn":{"val":36496,"txt":"BABHLESHWAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"547823","txt":"Dr. Sandip Pulate  - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2670","txt":"SELF,"},"prd":{"val":"547~3$0$#","txt":"DEREK-L CAPSULE ( 3 ), "},"inp":{"val":"431~1#","txt":"ALL BRAND REMINDER CARDS - SUNRISE                 ( 1 ), "},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2670"},"twn":{"val":36496,"txt":"BABHLESHWAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"548897","txt":"Dr. Priya Londhe  - DER"},"pob":{"val":"","txt":""},"jw":{"val":"MR2670","txt":"SELF,"},"prd":{"val":"538~3$0$#","txt":"AZ3 250 TABLETS ( 3 ), "},"inp":{"val":"431~1#","txt":"ALL BRAND REMINDER CARDS - SUNRISE                 ( 1 ), "},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR2670"},"twn":{"val":36496,"txt":"BABHLESHWAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"327296","txt":"Mauli Medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2670","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2670"},"twn":{"val":36496,"txt":"BABHLESHWAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"306128","txt":"Shree medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2670","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2670"},"twn":{"val":36496,"txt":"BABHLESHWAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"289913","txt":"Disha medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2670","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:TryConsumeMetaData(0,0)
+:get_MetaData(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:RunExecuteReader(0,0)
+:ExecuteReader(0,0)
+:ExecuteDbDataReader(0,0)
+:System.Data.IDbCommand.ExecuteReader(0,0)
+:FillInternal(0,0)
+:Fill(0,0)
+:Fill(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_DataTableWithParam(274,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:getEntryDt(399,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 17:12:04 SF :MR2699 Call Date : 10/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 115) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2699","EDate":"08/10/2024","Rem":"","STime":"2024-08-20 17:11:24","CurrDt":"08/20/2024","Wtyp":"2706","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T11:41:54.623Z","SysIP":"152.58.145.201","ETyp":"Mobile","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:deleteEntryTemp(196,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:deleteEntryTemp(279,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(402,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 17:16:33 SF :MR2784 Call Date : 17/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 136) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2784","EDate":"08/17/2024","Rem":"Cycle meeting at Bangalore ","Wtyp":"2706","STime":"2024-08-20 17:16:08","CurrDt":"08/20/2024","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T11:46:27.980Z","SysIP":"152.58.220.223","ETyp":"Mobile","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:isWkoffDtPost(281,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:ChkIsAutoPost(349,82)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 19:33:02 SF :MR2667 Call Date : 07/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 63) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2667","EDate":"08/07/2024","Rem":"","Wtyp":"2702","STime":"2024-08-20 19:28:56","CurrDt":"08/20/2024","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T14:02:58.289Z","SysIP":"157.39.33.186","ETyp":"Desktop","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:TryConsumeMetaData(0,0)
+:get_MetaData(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:RunExecuteReader(0,0)
+:ExecuteReader(0,0)
+:ExecuteDbDataReader(0,0)
+:System.Data.IDbCommand.ExecuteReader(0,0)
+:FillInternal(0,0)
+:Fill(0,0)
+:Fill(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_DataTableWithParam(274,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:getEntryDt(399,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 21:31:31 SF :MR2683 Call Date : 17/08/2024 00:00:00 Error on:Chm:287631
+msg:Transaction (Process ID 93) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2683","EDate":"08/17/2024","Rem":"","Wtyp":"2700","STime":"2024-08-20 21:23:27","CurrDt":"08/20/2024","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T16:01:28.197Z","SysIP":"27.59.116.2","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"589951","txt":"Ratnakar Namdev  - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"589954","txt":"Anupurna Singh  - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"526247","txt":"Gaurabha tiwari - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"526270","txt":"Harish shrivtastav - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"589955","txt":"Himanshu Pandey  - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"526341","txt":"Shailendra Singh - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"526347","txt":"Vimal Singh - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"526268","txt":"Y k shukla - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"526321","txt":"Anupam Jain - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"526369","txt":"y s baghel - PED"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"526264","txt":"Anoop Mishra - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR2683"},"twn":{"val":35970,"txt":"Govind garh"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"287634","txt":"Adya medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35970,"txt":"Govind garh"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"300444","txt":"Life line medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"321830","txt":"Appollo pharmacy "},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"287592","txt":"Puspa medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2683"},"twn":{"val":35957,"txt":"Rewa"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"287631","txt":"Shanti medical "},"pob":{"val":"","txt":""},"jw":{"val":"MR2683","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:udpDCRDt(318,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 23:43:05 SF :MR2825 Call Date : 16/08/2024 00:00:00 Error on:
+msg:Transaction (Process ID 67) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2825","EDate":"08/16/2024","Rem":"Cycle meeting in Bangalore ","STime":"2024-08-20 23:42:08","CurrDt":"08/20/2024","Wtyp":"2706","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T18:12:51.276Z","SysIP":"152.58.231.160","ETyp":"Mobile","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:deleteEntryTemp(196,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:deleteEntryTemp(279,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(402,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :20 August 2024 23:43:13 SF :MR0834 Call Date : 14/08/2024 00:00:00 Error on:Chm:104568
+msg:Transaction (Process ID 77) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR0834","EDate":"08/14/2024","Rem":"","Wtyp":"2668","STime":"2024-08-20 08:34:17","CurrDt":"08/20/2024","SFTyp":"1","DCRType":"0","ETime":"2024-08-20T18:12:44.897Z","SysIP":"47.9.102.69","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574558","txt":"ISHMETULLAH - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"53~2$0$#565~0$0$#89~0$0$#","txt":"EVICT 60ML P/S ( 2 ), ALAMIN SN PS G 200/15 ( 0 ), PLACENTREX GEL P/S 10GM ( 0 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574564","txt":"AWADHESH MADHESHIA - GP"},"pob":{"val":"930","txt":"930"},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"565~0$0$#53~0$0$#89~2$0$#","txt":"ALAMIN SN PS G 200/15 ( 0 ), EVICT 60ML P/S ( 0 ), PLACENTREX GEL P/S 10GM ( 2 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574567","txt":"BELA RANI - GYNAEC"},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"565~0$0$#53~0$0$#89~0$0$#","txt":"ALAMIN SN PS G 200/15 ( 0 ), EVICT 60ML P/S ( 0 ), PLACENTREX GEL P/S 10GM ( 0 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574565","txt":"Abdul Rasheed - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"565~0$0$#89~0$0$#53~2$0$#","txt":"ALAMIN SN PS G 200/15 ( 0 ), PLACENTREX GEL P/S 10GM ( 0 ), EVICT 60ML P/S ( 2 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574563","txt":"AZEET BISWAS - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"565~0$0$#149~0$0$#53~2$0$#","txt":"ALAMIN SN PS G 200/15 ( 0 ), THANK YOU ( 0 ), EVICT 60ML P/S ( 2 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574562","txt":"JAGDISH KUMAR - GP"},"pob":{"val":"930","txt":"930"},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"565~0$0$#89~0$0$#53~2$0$#","txt":"ALAMIN SN PS G 200/15 ( 0 ), PLACENTREX GEL P/S 10GM ( 0 ), EVICT 60ML P/S ( 2 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574561","txt":"MOGISH KHAN - GP"},"pob":{"val":"2510","txt":"2510"},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"53~2$0$#565~0$0$#89~0$0$#","txt":"EVICT 60ML P/S ( 2 ), ALAMIN SN PS G 200/15 ( 0 ), PLACENTREX GEL P/S 10GM ( 0 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574560","txt":"WADOOD - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"89~0$0$#53~0$0$#565~1$0$#","txt":"PLACENTREX GEL P/S 10GM ( 0 ), EVICT 60ML P/S ( 0 ), ALAMIN SN PS G 200/15 ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574566","txt":"S Alam - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"565~0$0$#89~0$0$#53~2$0$#","txt":"ALAMIN SN PS G 200/15 ( 0 ), PLACENTREX GEL P/S 10GM ( 0 ), EVICT 60ML P/S ( 2 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574568","txt":"PRAGATI SHUKLA - GYNAEC"},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"89~0$0$#565~0$0$#53~2$0$#","txt":"PLACENTREX GEL P/S 10GM ( 0 ), ALAMIN SN PS G 200/15 ( 0 ), EVICT 60ML P/S ( 2 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"574559","txt":"MOHD.ZAMA - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"89~0$0$#53~0$0$#565~1$0$#","txt":"PLACENTREX GEL P/S 10GM ( 0 ), EVICT 60ML P/S ( 0 ), ALAMIN SN PS G 200/15 ( 1 ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"104565","txt":"Amit medical store "},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8114,"txt":"SIDDHARTHNAGAR N1"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"104038","txt":" Shashwat medical store "},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"104566","txt":"Zama hospital "},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"104561","txt":"Gupta medical store "},"pob":{"val":"","txt":""},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"104560","txt":"Fatima medical store "},"pob":{"val":"930","txt":"930"},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0834"},"twn":{"val":8122,"txt":"MOHANE + KAKRAHAWA"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"cus":{"val":"104568","txt":"Maddhesia medical store "},"pob":{"val":"1270","txt":"1270"},"jw":{"val":"MR0834","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:isHolidDtPost(252,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:ChkIsAutoPost(344,81)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------

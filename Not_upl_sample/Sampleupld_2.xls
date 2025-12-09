@@ -1,0 +1,21 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl_No</th><th scope="col">Employee_ID</th><th scope="col">Sample_ERP_Code</th><th scope="col">Product_Name</th><th scope="col">Pack</th><th scope="col">Sample_Rate</th><th scope="col">Despatch_Qty</th><th scope="col">Excel_Row_No</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>129</td><td>630045</td><td>FGS00073       </td><td>ALAMIN SN (G) (200/15) SAMPLE                     </td><td>NOS</td><td>168.13</td><td>10</td><td>130</td><td>Employee code Not Matched</td>
+		</tr><tr class="alt">
+			<td>130</td><td>630045</td><td>FGS00432       </td><td>EVICT 150ML (IP)- SAMPLE                          </td><td>NOS</td><td>0</td><td>20</td><td>131</td><td>Employee code Not Matched</td>
+		</tr><tr>
+			<td>243</td><td>118411</td><td>TRS00005       </td><td>ALAMIN RLD SACHETS (SAMPLE)                       </td><td>NOS</td><td>20</td><td>100</td><td>244</td><td>Sample ERP Code Not Matched</td>
+		</tr><tr class="alt">
+			<td>252</td><td>114360</td><td>FGS00411       </td><td>PLACENTREX GEL 50GM(SAMPLE)                       </td><td>NOS</td><td>245.9</td><td>50</td><td>253</td><td>Employee code Not Matched</td>
+		</tr><tr>
+			<td>492</td><td>115126</td><td>FGS00411       </td><td>PLACENTREX GEL 50GM(SAMPLE)                       </td><td>NOS</td><td>245.9</td><td>50</td><td>493</td><td>Employee code Not Matched</td>
+		</tr><tr class="alt">
+			<td>569</td><td>250203</td><td>FGS00411       </td><td>PLACENTREX GEL 50GM(SAMPLE)                       </td><td>NOS</td><td>210.54</td><td>50</td><td>570</td><td>Employee code Not Matched</td>
+		</tr><tr>
+			<td>620</td><td>250443</td><td>TRS00043       </td><td>VAGINOVA CAPSULES (SAMPLE)                        </td><td>STP</td><td>14</td><td>80</td><td>621</td><td>Employee code Not Matched</td>
+		</tr>
+	</table>
+</div>

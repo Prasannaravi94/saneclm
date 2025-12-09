@@ -1,0 +1,63 @@
+Log Entry :09 September 2024 07:24:38 SF :MGR0258 Call Date : 09/09/2024 00:00:00 Error on:
+msg:Transaction (Process ID 56) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MGR0258","EDate":"09/09/2024","Rem":"On leave today request submitted in Alba","Wtyp":"2850","selHQ":"","STime":"2024-09-09 07:23:57","CurrDt":"09/09/2024","SFTyp":"2","DCRType":"0","ETime":"2024-09-09T01:54:35.406Z","SysIP":"152.58.114.103","ETyp":"Desktop","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:TryConsumeMetaData(0,0)
+:get_MetaData(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:RunExecuteReader(0,0)
+:ExecuteReader(0,0)
+:ExecuteDbDataReader(0,0)
+:System.Data.IDbCommand.ExecuteReader(0,0)
+:FillInternal(0,0)
+:Fill(0,0)
+:Fill(0,0)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_DataTableWithParam(274,25)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:getEntryDt(399,21)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :09 September 2024 09:42:57 SF :MR2562 Call Date : 06/09/2024 00:00:00 Error on:Chm:289148
+msg:Transaction (Process ID 110) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR2562","EDate":"09/06/2024","Rem":"","STime":"2024-09-09 09:38:53","CurrDt":"09/09/2024","Wtyp":"2668","SFTyp":"1","DCRType":"0","ETime":"2024-09-09T04:12:52.838Z","SysIP":"152.58.217.46","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR2562"},"twn":{"val":29518,"txt":"TRIVANDRUM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"489099","txt":"AYSHA P V - GYNAEC"},"pob":{"val":"","txt":""},"jw":{"val":"MR2562","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2562"},"twn":{"val":29518,"txt":"TRIVANDRUM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"489100","txt":"BALASREEDEVI - CP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2562","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2562"},"twn":{"val":29518,"txt":"TRIVANDRUM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"489104","txt":"CHITHRA SURESH KUMAR - GYNAEC"},"pob":{"val":"","txt":""},"jw":{"val":"MR2562","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2562"},"twn":{"val":34256,"txt":"PEROORKKADA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"551016","txt":"ABRAHAM VG - CP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2562","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2562"},"twn":{"val":34248,"txt":"SASTHAMANGALAM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"550805","txt":"SUDHAKAR M - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2562","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2562"},"twn":{"val":34254,"txt":"PATTOM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"489212","txt":"RAMACHANDRA DAS - GP"},"pob":{"val":"","txt":""},"jw":{"val":"MR2562","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR2562"},"twn":{"val":29518,"txt":"TRIVANDRUM"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"275261","txt":"PRS HOSPITAL PHARMACY "},"pob":{"val":"","txt":""},"jw":{"val":"MR2562","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2562"},"twn":{"val":34256,"txt":"PEROORKKADA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"289148","txt":"SANTHWANA PHARMACY"},"pob":{"val":"","txt":""},"jw":{"val":"MR2562","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:isHolidDtPost(252,21)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:ChkIsAutoPost(344,81)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------
+Log Entry :09 September 2024 11:14:01 SF :MR0794 Call Date : 07/09/2024 00:00:00 Error on:Stk:9292
+msg:Transaction (Process ID 66) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MR0794","EDate":"09/07/2024","Rem":"","Wtyp":"2700","STime":"2024-09-09 11:09:09","CurrDt":"09/09/2024","SFTyp":"1","DCRType":"0","ETime":"2024-09-09T05:43:25.864Z","SysIP":"152.59.166.211","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR0794"},"twn":{"val":7572,"txt":"BULBULCHANDI"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"95418","txt":"P HALDER - GPRA"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7572,"txt":"BULBULCHANDI"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"95417","txt":"S C PODDER - GPRA"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7572,"txt":"BULBULCHANDI"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"135641","txt":"ARIF MAHAMMAD - GPRA"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7572,"txt":"BULBULCHANDI"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"95416","txt":"SOURABH ROBA - GPRA"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7574,"txt":"MALDA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"95497","txt":"MRS SIHKA AGARWAL - GPRA"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7574,"txt":"MALDA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"95511","txt":"S K TRIPATHI - GPRA"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7574,"txt":"MALDA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"95502","txt":"P K SAHA - GPRA"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7574,"txt":"MALDA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"95518","txt":"R CHOWDHURY - DER"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[{"sf":{"val":"MR0794"},"twn":{"val":7572,"txt":"BULBULCHANDI"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"106880","txt":"UTTAM MEDICAL "},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7574,"txt":"MALDA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"104858","txt":"LALITA PHARMACY "},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR0794"},"twn":{"val":7574,"txt":"MALDA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"99747","txt":"EXCEL MEDICINE"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Stk":[{"sf":{"val":"MR0794"},"twn":{"val":"MALDA","txt":"MALDA"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"9292","txt":"DUTTA MEDICAL AGENCY"},"pob":{"val":"","txt":""},"jw":{"val":"MR0794","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:isWkoffDtPost(281,21)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:ChkIsAutoPost(349,82)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(470,21)
+D:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(473,17)
+----------------------------------------------------------------------------------------------------------

@@ -1,0 +1,4 @@
+Log Entry :20 April 2025 16:07:16 SF :MR0854 Leave_Id : 35395
+msg:Incorrect syntax near 'delivery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

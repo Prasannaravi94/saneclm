@@ -1,0 +1,9 @@
+Log Entry :24 January 2025 08:20:28 SF :MR0137 Leave_Id : 28512
+msg:Transaction (Process ID 105) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :24 January 2025 08:21:08 SF :MR0137 Leave_Id : 28512
+msg:Transaction (Process ID 97) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :24 January 2025 21:50:03 SF :MGR0681 Leave_Id : 27572
+msg:Transaction (Process ID 107) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

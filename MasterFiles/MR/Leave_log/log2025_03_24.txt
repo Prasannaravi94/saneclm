@@ -1,0 +1,20 @@
+Log Entry :24 March 2025 07:56:39 SF :MR2793 Leave_Id : 33460
+msg:Incorrect syntax near 'going'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 March 2025 07:57:32 SF :MR2793 Leave_Id : 33460
+msg:Incorrect syntax near 'going'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 March 2025 07:59:07 SF :MR2793 Leave_Id : 33460
+msg:Incorrect syntax near 'going'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 March 2025 08:09:26 SF :MR2793 Leave_Id : 33461
+msg:Incorrect syntax near 'going'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 March 2025 11:13:33 SF :MGR0810 Leave_Id : 
+msg:Incorrect syntax near 'Treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

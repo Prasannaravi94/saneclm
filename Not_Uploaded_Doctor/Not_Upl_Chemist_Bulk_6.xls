@@ -1,0 +1,9 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Chemist Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col" style="color:Black;background-color:Yellow;">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>&nbsp;</td><td>RUPAK9693</td><td>DM PHARMACY </td><td>&nbsp;</td><td>&nbsp;</td><td>2</td><td>Territory Name Empty</td>
+		</tr>
+	</table>
+</div>

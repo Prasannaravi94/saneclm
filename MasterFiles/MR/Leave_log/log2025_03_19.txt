@@ -1,0 +1,4 @@
+Log Entry :19 March 2025 21:28:18 SF :MR2285 Leave_Id : 33078
+msg:Incorrect syntax near 'personal'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

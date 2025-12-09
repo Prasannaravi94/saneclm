@@ -1,0 +1,39 @@
+Log Entry :12 February 2025 00:48:49 SF :MR0711 Leave_Id : 30083
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 10:02:39 SF :MR0711 Leave_Id : 30102
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 10:29:50 SF :MGR0214 Leave_Id : 30044
+msg:Transaction (Process ID 197) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 14:26:17 SF :MR2648 Leave_Id : 30083
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 14:26:48 SF :MR2648 Leave_Id : 30083
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 14:27:20 SF :MR2648 Leave_Id : 30083
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 14:28:04 SF :MR2648 Leave_Id : 30083
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 19:32:00 SF :MR1551 Leave_Id : 30147
+msg:Incorrect syntax near 'admitted'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 19:32:41 SF :MR1551 Leave_Id : 30147
+msg:Incorrect syntax near 'admitted'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :12 February 2025 19:38:16 SF :MR0325 Leave_Id : 29046
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------

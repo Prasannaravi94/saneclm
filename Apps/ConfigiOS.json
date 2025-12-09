@@ -1,0 +1,181 @@
+[
+  {
+    "key": "FIRSTKEY_1",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/AA/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "0",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },{
+    "key": "TECH",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/AA/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "0",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "FIRSTKEY",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/AA/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "0",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "ALBA2023",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/AD/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "2",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "GENE2023",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/AL/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "3",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "SUNR2023",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/AS/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "4",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "PROD1111",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/GP/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "1",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "ORTH2024",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/ORT/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "11",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "ALDO2024",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/ALB/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "10",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "COMM2024",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/CD/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "13",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "PROD1111",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/GP/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "1",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  },
+  {
+    "key": "ABPG2025",
+    "config": {
+      "weburl": "http://detailing.saneclm.info/",
+      "baseurl": "iOSServer/db.php?axn=",
+      "appurl": "iOSServer/db_api.php?axn=",
+      "iosurl": "iOSServer/db_api.php?axn=",
+      "slideurl": "Edetailing_files/AG/download/",
+      "reportUrl": "iOSServer/DetailingReport/",
+      "division": "18",
+      "bgimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+      "optionFiles": "MasterFiles/Options/Files/"
+    }
+  }
+]

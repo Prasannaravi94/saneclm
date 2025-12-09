@@ -1,0 +1,28 @@
+Log Entry :14 April 2025 20:30:03 SF :MR0589 Leave_Id : 34921
+msg:Incorrect syntax near 'daughter'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 April 2025 20:30:52 SF :MR0589 Leave_Id : 34921
+msg:Incorrect syntax near 'daughter'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 April 2025 20:31:26 SF :MR0589 Leave_Id : 34921
+msg:Incorrect syntax near 'daughter'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 April 2025 20:32:01 SF :MR0589 Leave_Id : 34921
+msg:Incorrect syntax near 'daughter'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 April 2025 20:32:25 SF :MR0589 Leave_Id : 34923
+msg:Incorrect syntax near 'daughter'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 April 2025 20:33:53 SF :MR0589 Leave_Id : 34923
+msg:Incorrect syntax near 'daughter'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 April 2025 20:37:46 SF :MR0589 Leave_Id : 34923
+msg:Incorrect syntax near 'daughter'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

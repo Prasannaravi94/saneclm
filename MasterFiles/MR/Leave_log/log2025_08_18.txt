@@ -1,0 +1,32 @@
+Log Entry :18 August 2025 07:59:14 SF :MR1218 Leave_Id : 45899
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 August 2025 10:22:36 SF :MR1218 Leave_Id : 45923
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 August 2025 11:46:25 SF :MR1218 Leave_Id : 45950
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 August 2025 11:57:24 SF :MR1218 Leave_Id : 45958
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 August 2025 11:58:16 SF :MR1218 Leave_Id : 45958
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 August 2025 22:53:03 SF :MR2823 Leave_Id : 46022
+msg:Incorrect syntax near 'DEATH'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 August 2025 22:53:49 SF :MR2823 Leave_Id : 46022
+msg:Incorrect syntax near 'DEATH'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 August 2025 22:58:31 SF :MR2823 Leave_Id : 46022
+msg:Incorrect syntax near 'DEATH'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

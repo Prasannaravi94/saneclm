@@ -1,0 +1,4 @@
+Log Entry :09 September 2025 22:05:34 SF :MR1218 Leave_Id : 47949
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

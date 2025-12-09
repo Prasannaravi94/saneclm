@@ -1,0 +1,11 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl_No</th><th scope="col">Employee_ID</th><th scope="col">Sample_ERP_Code</th><th scope="col">Product_Name</th><th scope="col">Pack</th><th scope="col">Sample_Rate</th><th scope="col">Despatch_Qty</th><th scope="col">Excel_Row_No</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>9</td><td>116178</td><td>FGS00286       </td><td>EVASTON TABLET (TR TO SAMPLE) 10&#39;s                </td><td>STP</td><td>280.71</td><td>10</td><td>10</td><td>Sample ERP Code Not Matched</td>
+		</tr><tr class="alt">
+			<td>97</td><td>125028</td><td>FGS00034       </td><td>PLACENTREX INJECTION P/S                          </td><td>STP</td><td>319.48</td><td>5</td><td>98</td><td>Employee code Not Matched</td>
+		</tr>
+	</table>
+</div>

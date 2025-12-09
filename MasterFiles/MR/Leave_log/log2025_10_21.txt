@@ -1,0 +1,4 @@
+Log Entry :21 October 2025 16:22:09 SF :MR0471 Leave_Id : 51467
+msg:Incorrect syntax near 'BARMA'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

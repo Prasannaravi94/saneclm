@@ -1,0 +1,32 @@
+Log Entry :26 June 2025 08:19:38 SF :MR0625 Leave_Id : 41335
+msg:Incorrect syntax near 'last'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :26 June 2025 08:20:51 SF :MR0625 Leave_Id : 41336
+msg:Incorrect syntax near 'last'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :26 June 2025 08:21:51 SF :MR0625 Leave_Id : 41336
+msg:Incorrect syntax near 'last'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :26 June 2025 08:23:03 SF :MR0625 Leave_Id : 41336
+msg:Incorrect syntax near 'last'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :26 June 2025 08:23:57 SF :MR0625 Leave_Id : 41336
+msg:Incorrect syntax near 'last'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :26 June 2025 08:24:41 SF :MR0625 Leave_Id : 41336
+msg:Incorrect syntax near 'last'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :26 June 2025 08:27:24 SF :MR0625 Leave_Id : 41336
+msg:Incorrect syntax near 'last'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :26 June 2025 10:31:12 SF :MR0662 Leave_Id : 41355
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------

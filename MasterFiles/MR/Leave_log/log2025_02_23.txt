@@ -1,0 +1,24 @@
+Log Entry :23 February 2025 08:56:07 SF :MR0587 Leave_Id : 31152
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 February 2025 08:58:50 SF :MR0587 Leave_Id : 31152
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 February 2025 09:00:53 SF :MR0587 Leave_Id : 31152
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 February 2025 10:02:49 SF :MGR0812 Leave_Id : 
+msg:Incorrect syntax near the keyword 'function'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 February 2025 10:03:26 SF :MGR0812 Leave_Id : 
+msg:Incorrect syntax near the keyword 'function'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 February 2025 10:05:49 SF :MGR0812 Leave_Id : 
+msg:Incorrect syntax near the keyword 'function'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

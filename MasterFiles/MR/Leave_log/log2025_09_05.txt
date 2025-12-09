@@ -1,0 +1,8 @@
+Log Entry :05 September 2025 10:16:39 SF :MR1534 Leave_Id : 47532
+msg:Incorrect syntax near 'taking'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :05 September 2025 11:20:28 SF :MR0902 Leave_Id : 47537
+msg:Incorrect syntax near 'feeling'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

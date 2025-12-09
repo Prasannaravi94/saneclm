@@ -1,0 +1,17 @@
+Log Entry :24 June 2025 08:34:44 SF :MR2465 Leave_Id : 41144
+msg:Incorrect syntax near 'tenth'. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 June 2025 09:05:26 SF :MR1534 Leave_Id : 41146
+msg:Incorrect syntax near the keyword 'not'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 June 2025 13:33:58 SF :MR2465 Leave_Id : 41171
+msg:Incorrect syntax near 'tenth'. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 June 2025 13:35:42 SF :MR2465 Leave_Id : 41171
+msg:Incorrect syntax near 'tenth'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 June 2025 13:36:41 SF :MR2465 Leave_Id : 41172
+msg:Incorrect syntax near 'tenth'. - Insert - Catch Exception
+-------------------------------

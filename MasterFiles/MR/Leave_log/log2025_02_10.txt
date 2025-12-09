@@ -1,0 +1,43 @@
+Log Entry :10 February 2025 09:53:25 SF :MR0711 Leave_Id : 29848
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 09:54:36 SF :MR0711 Leave_Id : 29849
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 09:55:26 SF :MR0711 Leave_Id : 29849
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 09:56:06 SF :MR0711 Leave_Id : 29850
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 09:56:44 SF :MR0711 Leave_Id : 29850
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 11:37:20 SF :MR0548 Leave_Id : 29735
+msg:Transaction (Process ID 105) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 20:26:47 SF :MR0711 Leave_Id : 29938
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 20:27:30 SF :MR0711 Leave_Id : 29938
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 20:30:18 SF :MR0711 Leave_Id : 29938
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 20:31:58 SF :MR0711 Leave_Id : 29938
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :10 February 2025 20:34:55 SF :MR0711 Leave_Id : 29938
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

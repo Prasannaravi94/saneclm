@@ -1,0 +1,41 @@
+Log Entry :15 July 2025 00:12:30 SF :MR1227 Leave_Id : 43076
+msg:Incorrect syntax near 'medical'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 09:07:23 SF :MR2788 Leave_Id : 43093
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 09:07:53 SF :MR2788 Leave_Id : 43093
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+The statement has been terminated. - Approve - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 09:09:00 SF :MR2788 Leave_Id : 43093
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 09:09:40 SF :MR2788 Leave_Id : 43093
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 12:20:44 SF :MR2457 Leave_Id : 43121
+msg:Incorrect syntax near 'work'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 12:28:04 SF :MR2457 Leave_Id : 43121
+msg:Incorrect syntax near 'work'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 12:31:04 SF :MR2457 Leave_Id : 43121
+msg:Incorrect syntax near 'work'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 17:59:57 SF :MR4286 Leave_Id : 42899
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :15 July 2025 20:29:23 SF :MR0871 Leave_Id : 43109
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------

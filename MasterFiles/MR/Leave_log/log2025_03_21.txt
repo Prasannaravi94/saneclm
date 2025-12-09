@@ -1,0 +1,12 @@
+Log Entry :21 March 2025 15:16:29 SF :MGR0810 Leave_Id : 
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :21 March 2025 15:17:55 SF :MGR0810 Leave_Id : 
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :21 March 2025 15:22:15 SF :MGR0810 Leave_Id : 
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

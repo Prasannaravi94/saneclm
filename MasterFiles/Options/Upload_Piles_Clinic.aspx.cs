@@ -1,0 +1,463 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Data;
+using Bus_EReport;
+using System.Data.OleDb;
+using System.Data.Sql;
+using System.Data.SqlClient;
+using System.IO;
+using System.Configuration;
+using System.Data.Common;
+using System.Collections;
+using System.Text;
+
+public partial class MasterFiles_Options_Upload_Piles_Clinic : System.Web.UI.Page
+{
+    string dspstr = string.Empty;
+    string div_code = string.Empty;
+    DataSet dsSalesForce = new DataSet();
+    bool errupl = true;
+    string sfall = string.Empty;
+    string sfCode = string.Empty;
+    string Username = string.Empty;
+    SqlCommand cmd1;
+    string str1 = "";
+     
+    SqlConnection conn = new SqlConnection(System.Web.Configuration.WebConfigurationManager.ConnectionStrings["Ereportcon"].ConnectionString);
+    DataSet ds;
+    DataTable Dt;
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        sfall = Session["sf_code"].ToString();
+        div_code = Session["div_code"].ToString();
+        //  sfCode = Session["sf_code"].ToString();
+        if (!Page.IsPostBack)
+        {
+            menu1.Title = this.Page.Title;
+            //menu1.FindControl("btnBack").Visible = false;
+            //FillReporting();  
+        }
+        hHeading.InnerText = Page.Title;
+        displbl.Text = "";
+        errdiv.Visible = false;
+        errstatus();
+    }
+    private void errstatus()
+    {
+        conn.Open();
+        str1 = "Select ROW_NUMBER() OVER(ORDER BY Upl_Piles_Clinic_Sln) row_num,UsrDfd_UserName,Upl_Piles_Clinic_UserName,Upl_Piles_Clinic_Name,Territory_Name,UPL_Piles_Clinic_Territory_Name,UPL_Piles_Clinic_Address,IsNull(Piles_Clinic_Name_Mas,'')Piles_Clinic_Name_Mas,case when IsNull(Error_Status,'')='' then 'error' else  Error_Status end  Error_Status,rwcnt  " +
+            "from(" +
+            "Select distinct IsNull(MS.UsrDfd_UserName,'error')UsrDfd_UserName,IsNull(TR.Territory_Name, 'error')Territory_Name,HU.Upl_Piles_Clinic_UserName,HU.Upl_Piles_Clinic_Name,HU.UPL_Piles_Clinic_Territory_Name,HU.Upl_Piles_Clinic_Sln,Replace(IsNull(MH.Piles_Clinic_Name,''),' ','') Piles_Clinic_Name_Mas,case when Replace(IsNull(MH.Piles_Clinic_Name,''),' ','')<>'' then 'Already Exists' end  Error_Status,HU.UPL_Piles_Clinic_Address,rwcnt=(Select count(distinct Upl_Piles_Clinic_Sln) from Mas_Piles_Clinic_Upload where Upl_Piles_Clinic_UserName=HU.Upl_Piles_Clinic_UserName and UPL_Piles_Clinic_Territory_Name=HU.UPL_Piles_Clinic_Territory_Name and Upl_Piles_Clinic_Name=HU.Upl_Piles_Clinic_Name) from Mas_Piles_Clinic_Upload HU left outer join Mas_Salesforce MS on HU.Upl_Piles_Clinic_UserName = MS.UsrDfd_UserName left outer join Mas_Territory_Creation TR on TR.Territory_Name = HU.UPL_Piles_Clinic_Territory_Name and TR.Division_Code=HU.Division_Code and TR.SF_Code=MS.Sf_Code left outer join Mas_Piles_Clinic MH on MH.Piles_Clinic_Name = HU.Upl_Piles_Clinic_Name and MH.Territory_Name = TR.Territory_Name and MH.sf_code = MS.Sf_Code and MH.Piles_Clinic_Active_Flag=0 where HU.Sess_Id = '" + sfall + "' and HU.Division_Code = '" + div_code + "' " +
+            ") as p where(Ltrim(Rtrim(Upl_Piles_Clinic_Name))='' or UsrDfd_UserName = 'error' or Territory_Name = 'error' or Piles_Clinic_Name_Mas!='' or rwcnt>1)";
+        cmd1 = new SqlCommand(str1, conn);
+        //Response.Write(str1);
+        DataTable tbl1 = new DataTable();
+        DataSet ds1 = new DataSet();
+        tbl1.Load(cmd1.ExecuteReader());
+        ds1.Clear();
+        ds1.Tables.Add(tbl1);
+        conn.Close();
+        if (ds1.Tables[0].Rows.Count > 0)
+        {
+            grd1.DataSource = ds1;
+            grd1.DataBind();
+            errupl = false;
+            errdiv.Visible = true;
+            displbl.Text = "Upload Error!!! Check Error List";
+        }
+
+    }
+    private void chkuplstatus()
+    {
+        string insdel = "";
+        conn.Open();
+        if (idmode.SelectedValue == "Insert")
+        {
+            insdel = " or Piles_Clinic_Name_Mas!=''";
+        }
+        if (idmode.SelectedValue == "Insert")
+        {
+            str1 = "Select ROW_NUMBER() OVER(ORDER BY Upl_Piles_Clinic_Sln) row_num,UsrDfd_UserName,Upl_Piles_Clinic_UserName,Upl_Piles_Clinic_Name,Territory_Name,UPL_Piles_Clinic_Territory_Name,UPL_Piles_Clinic_Address,IsNull(Piles_Clinic_Name_Mas,'')Piles_Clinic_Name_Mas,case when IsNull(Error_Status,'')='' then 'error' else  Error_Status end  Error_Status,rwcnt  " +
+            "from(" +
+            "Select distinct IsNull(MS.UsrDfd_UserName,'error')UsrDfd_UserName,IsNull(TR.Territory_Name, 'error')Territory_Name,HU.Upl_Piles_Clinic_UserName,HU.Upl_Piles_Clinic_Name,HU.UPL_Piles_Clinic_Territory_Name,HU.Upl_Piles_Clinic_Sln,Replace(IsNull(MH.Piles_Clinic_Name,''),' ','') Piles_Clinic_Name_Mas,case when Replace(IsNull(MH.Piles_Clinic_Name,''),' ','')<>'' then 'Already Exists' end  Error_Status,HU.UPL_Piles_Clinic_Address,rwcnt=(Select count(distinct Upl_Piles_Clinic_Sln) from Mas_Piles_Clinic_Upload where Upl_Piles_Clinic_UserName=HU.Upl_Piles_Clinic_UserName and UPL_Piles_Clinic_Territory_Name=HU.UPL_Piles_Clinic_Territory_Name and Upl_Piles_Clinic_Name=HU.Upl_Piles_Clinic_Name) from Mas_Piles_Clinic_Upload HU left outer join Mas_Salesforce MS on HU.Upl_Piles_Clinic_UserName = MS.UsrDfd_UserName left outer join Mas_Territory_Creation TR on TR.Territory_Name = HU.UPL_Piles_Clinic_Territory_Name and TR.Division_Code=HU.Division_Code and TR.SF_Code=MS.Sf_Code left outer join Mas_Piles_Clinic MH on MH.Piles_Clinic_Name = HU.Upl_Piles_Clinic_Name and MH.Territory_Name = TR.Territory_Name and MH.sf_code = MS.Sf_Code and MH.Piles_Clinic_Active_Flag=0 where HU.Sess_Id = '" + sfall + "' and HU.Division_Code = '" + div_code + "' " +
+            ") as p where(LTrim(RTrim(Upl_Piles_Clinic_Name))='' or UsrDfd_UserName = 'error' or Territory_Name = 'error' " + insdel + " or rwcnt>1)";
+        }
+        else if (idmode.SelectedValue == "Delete_Insert")
+        {
+            str1 = "Select ROW_NUMBER() OVER(ORDER BY Upl_Piles_Clinic_Sln) row_num,UsrDfd_UserName,Upl_Piles_Clinic_UserName,Upl_Piles_Clinic_Name,Territory_Name,UPL_Piles_Clinic_Territory_Name,UPL_Piles_Clinic_Address,IsNull(Piles_Clinic_Name_Mas,'')Piles_Clinic_Name_Mas,case when IsNull(Error_Status,'')='' then 'error' else  Error_Status end  Error_Status,rwcnt  " +
+            "from(" +
+            "Select distinct IsNull(MS.UsrDfd_UserName,'error')UsrDfd_UserName,IsNull(TR.Territory_Name, 'error')Territory_Name,HU.Upl_Piles_Clinic_UserName,HU.Upl_Piles_Clinic_Name,HU.UPL_Piles_Clinic_Territory_Name,HU.Upl_Piles_Clinic_Sln,'' Piles_Clinic_Name_Mas,'' Error_Status,HU.UPL_Piles_Clinic_Address,rwcnt=(Select count(distinct Upl_Piles_Clinic_Sln) from Mas_Piles_Clinic_Upload where Upl_Piles_Clinic_UserName=HU.Upl_Piles_Clinic_UserName and UPL_Piles_Clinic_Territory_Name=HU.UPL_Piles_Clinic_Territory_Name and Upl_Piles_Clinic_Name=HU.Upl_Piles_Clinic_Name) from Mas_Piles_Clinic_Upload HU left outer join Mas_Salesforce MS on HU.Upl_Piles_Clinic_UserName = MS.UsrDfd_UserName left outer join Mas_Territory_Creation TR on TR.Territory_Name = HU.UPL_Piles_Clinic_Territory_Name and TR.Division_Code=HU.Division_Code and TR.SF_Code=MS.Sf_Code where HU.Sess_Id = '" + sfall + "' and HU.Division_Code = '" + div_code + "' " +
+            ") as p where(LTrim(RTrim(Upl_Piles_Clinic_Name))='' or UsrDfd_UserName = 'error' or Territory_Name = 'error' " + insdel + " or rwcnt>1)";
+        }
+        cmd1 = new SqlCommand(str1, conn);
+        DataTable tbl1 = new DataTable();
+        DataSet ds1 = new DataSet();
+        tbl1.Load(cmd1.ExecuteReader());
+        ds1.Clear();
+        ds1.Tables.Add(tbl1);
+        conn.Close();
+        if (ds1.Tables[0].Rows.Count > 0)
+        {
+            grd1.DataSource = ds1;
+            grd1.DataBind();
+            errupl = false;
+            errdiv.Visible = true;
+            displbl.Text = "Upload Error!!! Check Error List";
+            try
+            {
+                if (FlUploadcsv.HasFile)
+                {
+                    string extension = Path.GetExtension(FlUploadcsv.PostedFile.FileName);
+                    string excelPath = Server.MapPath("~/Not_Upl_Document/") + Path.GetFileName(FlUploadcsv.PostedFile.FileName);
+                    excelPath = excelPath.Replace(extension, "");
+                    extension = ".xls";
+                    excelPath = excelPath + "~errPiles_Clinic~" + DateTime.Now.ToString("dd-MM-yyyy HH:mm:ss").ToString().Replace(":", "-") + "~" + extension;
+                    FlUploadcsv.SaveAs(excelPath);
+                    if (grd1.Rows.Count > 0)
+                    {
+                        System.Windows.Forms.SaveFileDialog sfd = new System.Windows.Forms.SaveFileDialog();
+                        sfd.Filter = "CSV (*.csv)|*.csv";
+                        sfd.FileName = "Output.csv";
+                        bool fileError = false;
+                        //Response.Write(sfd.ShowDialog() == System.Windows.Forms.DialogResult.OK);
+                        /*if (sfd.ShowDialog() == System.Windows.Forms.DialogResult.OK)
+                        {
+                           */
+        
+                                if (File.Exists(excelPath))
+                                    {
+                                    try
+                                        {
+                                            //File.Delete(sfd.FileName);
+                                        }
+                                        catch (IOException ex)
+                                        {
+                                            fileError = true;
+                                            //System.Windows.Forms.MessageBox.Show("It wasn't possible to write the data to the disk." + ex.Message);
+                                        }
+                                    }
+                                    if (!fileError)
+                                    {
+
+                                    try
+                                        {
+
+                                        GridViewRow headerRow = grd1.HeaderRow;
+                                        TableCell hCell = headerRow.Cells[0];
+                                        hCell.Attributes["style"] = "border-right:0";
+
+                                        int columnCount = grd1.Rows[0].Cells.Count;
+                                            string columnNames = "";
+                                            string[] outputCsv = new string[grd1.Rows.Count + 1];
+                                            for (int iv = 0; iv < columnCount; iv++)
+                                            {
+                                            //if(grd1.Rows[0].Cells[iv].Text.ToString()!= "&nbsp;") { 
+                                            //columnNames += grd1.Rows[0].Cells[iv].Text.ToString() + ",";
+                                            //}
+                                            //else { columnNames += ","; }
+                                            //displbl.Text = columnNames;
+                                            if(headerRow.Cells[iv].Text.ToString()!= "&nbsp;")
+                                            {
+                                                columnNames += headerRow.Cells[iv].Text.ToString() + ",";
+                                            }else { columnNames += ","; }
+                                            //displbl.Text = columnNames;
+                                            }
+                                            outputCsv[0] += columnNames;
+
+                                            for (int iv = 1; (iv - 1) < grd1.Rows.Count; iv++)
+                                            {
+                                                for (int j = 0; j < columnCount; j++)
+                                                {
+                                                    if(grd1.Rows[iv - 1].Cells[j].Text.ToString()!= "&nbsp;")
+                                                    { outputCsv[iv] += grd1.Rows[iv - 1].Cells[j].Text.ToString() + ","; }
+                                                    else { outputCsv[iv] += ","; }
+
+                                                }
+                                            }
+                                        //File.WriteAllLines(excelPath, outputCsv, Encoding.UTF8);
+                                        //System.Windows.Forms.MessageBox.Show("Data Exported Successfully !!!", "Info");
+                                    }
+                                        catch (Exception ex)
+                                        {
+                                            //System.Windows.Forms.MessageBox.Show("Error :" + ex.Message);
+                                        }
+                                    }
+                                //}
+                            }
+                            //else
+                            // {
+                            //    System.Windows.Forms.MessageBox.Show("No Record To Export !!!", "Info");
+                            //}
+                            System.IO.StringWriter sw = new System.IO.StringWriter();
+                            System.Web.UI.HtmlTextWriter htw = new System.Web.UI.HtmlTextWriter(sw);
+                            // Render grid view control.
+                            grd1.RenderControl(htw);
+                            // Write the rendered content to a file.
+                            string renderedGridView = sw.ToString();
+                            //File.WriteAllText(@"E:\Websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Not_Upl_Document\ExportedFile.xls", renderedGridView);
+                            File.WriteAllText(excelPath, renderedGridView);
+                            //UpdateFormat(path);
+                            dspstr = "<Script language='javascript'>alert('Error!!!.Master Data Mismatch');window.location.href='Upload_Piles_Clinic.aspx';</script>";
+                            //dspstr = "<Script language='javascript'>alert('Error!!!.Master Data Mismatch');</script>";
+                            ClientScript.RegisterStartupScript(GetType(), "Message", dspstr);
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                    }
+                }
+    }
+    public override void VerifyRenderingInServerForm(Control control)
+    {
+        /* Verifies that the control is rendered */
+    }
+    protected void Gv_RowDataBound(object sender, GridViewRowEventArgs e)
+    {
+        e.Row.Cells[1].Visible = false;
+        e.Row.Cells[4].Visible = false;
+        e.Row.Cells[7].Visible = false;
+        if (e.Row.RowType == DataControlRowType.Header)
+        {
+            e.Row.BackColor = System.Drawing.Color.Yellow;
+            e.Row.Cells[0].Text = "Sl.No";
+            e.Row.Cells[2].Text = "UserName";
+            e.Row.Cells[3].Text = "Name Of Piles_Clinic";
+            e.Row.Cells[5].Text = "Speciality";
+            e.Row.Cells[5].Text = "Territory";
+            e.Row.Cells[6].Text = "Address";
+            e.Row.Cells[9].Text = "Duplicate Row";
+        }
+        if (e.Row.RowType == DataControlRowType.DataRow)
+        {
+            if (e.Row.Cells[9].Text.ToString().Trim().Replace(" ", "").Replace("&nbsp;", "") != "")
+            {
+                e.Row.Cells[0].BackColor = System.Drawing.Color.Red;
+            }
+            if (e.Row.Cells[1].Text.ToString() == "error")
+            {
+                e.Row.Cells[2].BackColor = System.Drawing.Color.Red;
+
+            }
+            if (e.Row.Cells[3].Text.ToString().Trim().Replace(" ", "").Replace("&nbsp;", "") == "")
+            {
+                e.Row.Cells[3].BackColor = System.Drawing.Color.Red;
+
+            }
+            if (e.Row.Cells[4].Text.ToString() == "error")
+            {
+                e.Row.Cells[5].BackColor = System.Drawing.Color.Red;
+
+            }
+           
+            if (e.Row.Cells[9].Text.ToString() != "1")
+            {
+                e.Row.Cells[9].Text = "Repeated Row";
+                e.Row.Cells[9].BackColor = System.Drawing.Color.LightBlue;
+            }
+            else { e.Row.Cells[9].Text = ""; }
+        }
+    }
+    private void ImporttoDatatable()
+    {
+        try
+        {
+            int datacnt = 0;
+            if (FlUploadcsv.HasFile)
+            {
+                string extension = Path.GetExtension(FlUploadcsv.PostedFile.FileName);
+                string excelPath = Server.MapPath("~/Upload_Document/") + Path.GetFileName(FlUploadcsv.PostedFile.FileName);
+                excelPath = excelPath.Replace(extension, "");
+                excelPath = excelPath + "~" + DateTime.Now.ToString("dd-mm-yyyy HH:mm:ss").ToString().Replace(":", "-") + "~" + extension;
+                FlUploadcsv.SaveAs(excelPath);
+
+                string conString = string.Empty;
+                //string extension = Path.GetExtension(FlUploadcsv.PostedFile.FileName);
+                switch (extension)
+                {
+                    case ".xls": //Excel 97-03
+                        conString = ConfigurationManager.ConnectionStrings["Excel03ConString"].ConnectionString;
+                        break;
+                    case ".xlsx": //Excel 07 or higher
+                        conString = ConfigurationManager.ConnectionStrings["Excel07+ConString"].ConnectionString;
+                        break;
+
+                }
+                conString = string.Format(conString, excelPath);
+                bool setstus = true;
+                using (OleDbConnection excel_con = new OleDbConnection(conString))
+                {
+                    excel_con.Open();
+                    string sheet1 = excel_con.GetOleDbSchemaTable(OleDbSchemaGuid.Tables, null).Rows[0]["TABLE_NAME"].ToString();
+                    DataTable dtExcelData = new DataTable();
+
+                    //Response.End();
+                    //string sheet1 = "Piles_Clinic_Details";
+                    if (sheet1.ToString() != "Piles_Clinic_Details$")
+                    {
+                        dspstr = "<Script language='javascript'>alert('Wrong!!!!!. Excel Sheet Name');window.location.href='Upload_Piles_Clinic.aspx';</script>";
+                        ClientScript.RegisterStartupScript(GetType(), "Message", dspstr);
+                        setstus = false;
+                    }
+                    if (setstus == true)
+                    {
+                        try
+                        {
+                            using (OleDbDataAdapter oda = new OleDbDataAdapter("SELECT * from [" + sheet1 + "]", excel_con))
+                            {
+                                ds = new DataSet();
+                                oda.Fill(ds);
+                                Dt = ds.Tables[0];
+                                //objAdapter1.Fill(ds);
+                                //Dt = ds.Tables[0];
+                                //conn.Open();
+
+                                DataTable tbl = new DataTable();
+                                tbl.Columns.Add(new DataColumn("Division_Code", typeof(int)));
+                                tbl.Columns.Add(new DataColumn("Created_Date", typeof(string)));
+                                tbl.Columns.Add(new DataColumn("Sess_Id", typeof(string)));
+                                tbl.Columns.Add(new DataColumn("UserName", typeof(string)));
+                                tbl.Columns.Add(new DataColumn("Piles_Clinic_Name", typeof(string)));
+                                tbl.Columns.Add(new DataColumn("Territory_Name", typeof(string)));
+                                tbl.Columns.Add(new DataColumn("Address", typeof(string)));
+                                datacnt = Dt.Rows.Count;
+                                for (int i = 0; i < Dt.Rows.Count; i++)
+                                {
+                                    DataRow dr = tbl.NewRow();
+                                    //dr["ID"] = i;
+                                    //dr["isDeleted"] = DBNull.Value;
+                                    //dr["Manual"] = DBNull.Value;
+                                    //dr["source"] = "Test";
+                                    dr["Division_Code"] = div_code;
+                                    dr["Created_Date"] = Convert.ToDateTime(DateTime.Now.ToString());
+                                    dr["Sess_Id"] = sfall.ToString();
+                                    dr["UserName"] = Convert.ToString(Dt.Rows[i]["UserName"].ToString());
+                                    dr["Piles_Clinic_Name"] = Convert.ToString(Dt.Rows[i][1].ToString());
+                                    dr["Territory_Name"] = Convert.ToString(Dt.Rows[i][2].ToString());
+                                    dr["Address"] = Convert.ToString(Dt.Rows[i][3].ToString());
+                                    tbl.Rows.Add(dr);
+                                }
+
+                                SqlBulkCopy objbulk = new SqlBulkCopy(conn);
+                                objbulk.DestinationTableName = "Mas_Piles_Clinic_Upload";
+                                objbulk.ColumnMappings.Add("Division_Code", "Division_Code");
+                                objbulk.ColumnMappings.Add("Created_Date", "Created_Date");
+                                objbulk.ColumnMappings.Add("Sess_Id", "Sess_Id");
+                                objbulk.ColumnMappings.Add("UserName", "Upl_Piles_Clinic_UserName");
+                                objbulk.ColumnMappings.Add("Piles_Clinic_Name", "Upl_Piles_Clinic_Name");
+                                objbulk.ColumnMappings.Add("Territory_Name", "UPL_Piles_Clinic_Territory_Name");
+                                objbulk.ColumnMappings.Add("Address", "UPL_Piles_Clinic_Address");
+                                if (conn.State == ConnectionState.Closed) conn.Open();
+                                objbulk.WriteToServer(tbl);
+                                conn.Close();
+                            }
+                            if (datacnt == 0)
+                            {
+                                errupl = false;
+                                dspstr = "<Script language='javascript'>alert('Excel Data Should not be Empty!!!!');window.location.href='Upload_Piles_Clinic.aspx';</script>";
+                                ClientScript.RegisterStartupScript(GetType(), "Message", dspstr);
+                            }
+                        }
+                        catch (Exception ex)
+                        {
+                            displbl.Text = ex.ToString();
+                        }
+                        excel_con.Close();
+                    }
+                }
+            }
+            else
+            {
+
+            }
+        }
+        catch (Exception ex)
+        {
+            //Response.Write(ex);
+        }
+    }
+    protected void InsertData()
+    {
+        string div_code_str = div_code + ",";
+        SqlCommand cmd;
+        string sql = "";
+        if (idmode.SelectedValue== "Delete_Insert")
+        {
+            conn.Open();
+            sql = "update Mas_Piles_Clinic set Piles_Clinic_Active_Flag=1,LastUpdt_Date=getdate() where Piles_Clinic_Active_Flag=0 and Sf_Code in (Select Sf_Code from Mas_Salesforce where Division_Code = '" + div_code_str + "' and UsrDfd_UserName in (Select Upl_Piles_Clinic_UserName from Mas_Piles_Clinic_Upload where Sess_Id = '" + sfall + "'  and Division_Code = '" + div_code + "'))";
+            cmd = new SqlCommand(sql, conn);
+            cmd.ExecuteNonQuery();
+            conn.Close();
+        }
+        conn.Open();
+        //string sql = "INSERT INTO Mas_Piles_Clinic(Piles_Clinic_Name,Hospital_Address1, Territory_Code, Division_Code, Hospital_Active_Flag, sf_code, Created_Date,City,UserName,No_of_Drs_Available_in_HOSP, No_of_Drs_In_our_List,No_of_Beds_GEN, No_of_Beds_Piles_Clinic, Name_of_attached_Chemists,Prods_Available_Use_Abbreviations,Supply_from_Name_of_Stockist,Supply_Frequency_Monthly_BI_Monthly,Remarks) " +
+        //          " values('" + columns[1] + "','-','0', '" + div_code + "','0','" + strsfcode + "',getdate(),'" + columns[2] + "','" + columns[0] + "','" + columns[3] + "', '" + columns[4] + "','" + columns[5] + "', '" + columns[6] + "', '" + columns[7] + "', '" + columns[8] + "','" + columns[9] + "','" + columns[10].Trim() + "','" + columns[11].Trim() + "' )";
+        sql = "INSERT INTO Mas_Piles_Clinic(Piles_Clinic_Name, UserName, Sf_Code, Territory_Name, Territory_Code, Address, Piles_Clinic_Active_Flag, Division_Code, CreatedDate) " +
+        " Select HU.Upl_Piles_Clinic_Name,HU.Upl_Piles_Clinic_UserName,MS.Sf_Code,HU.UPL_Piles_Clinic_Territory_Name,TR.Territory_Code,HU.UPL_Piles_Clinic_Address,'0',HU.Division_Code,getdate() " +
+        " from Mas_Piles_Clinic_Upload HU   join Mas_Salesforce MS on  HU.Upl_Piles_Clinic_UserName = MS.UsrDfd_UserName " +
+        " join Mas_Territory_Creation TR on TR.Territory_Name = HU.UPL_Piles_Clinic_Territory_Name and TR.Division_Code=HU.Division_Code and TR.SF_Code=MS.Sf_Code and HU.Sess_Id = '" + sfall + "'  and HU.Division_Code = '"+ div_code + "' and MS.Sf_Code=TR.Sf_Code";
+        //Response.Write(sql);
+        //Response.End();
+        cmd = new SqlCommand(sql, conn);
+        cmd.ExecuteNonQuery();
+        conn.Close();
+        //Response.End();
+        bool prestus= DeleteUpl();
+        if (prestus == true) { dspstr = "<Script language='javascript'>alert('Uploaded Successfully!!!!');window.location.href='Upload_Piles_Clinic.aspx';</script>"; } else { dspstr = "<Script language='javascript'>alert('Error!!!.Master Data Mismatch');window.location.href='Upload_Piles_Clinic.aspx';</script>"; }
+        //if (prestus == true) { dspstr = "<Script language='javascript'>alert('Uploaded Successfully!!!!');</script>"; } else { dspstr = "<Script language='javascript'>alert('Error!!!.Master Data Mismatch');</script>"; }
+        ClientScript.RegisterStartupScript(GetType(), "Message", dspstr);
+        
+    }
+    protected bool DeleteUpl()
+    {
+        conn.Open();
+        str1 = "Delete from Mas_Piles_Clinic_Upload where Sess_Id='" + sfall + "' and Division_Code = '" + div_code + "' ";
+        cmd1 = new SqlCommand(str1, conn);
+        cmd1.ExecuteNonQuery();
+        conn.Close();
+        return true;
+    }
+    protected void btnUpload_Click(object sender, EventArgs e)
+    {
+        displbl.Text = "";
+        if(idmode.SelectedValue=="")
+        {
+            displbl.Text = "Select the Mode";
+        }
+        else { 
+        if(FlUploadcsv.HasFile==true)
+        { 
+            errupl = true;
+            bool prestus = DeleteUpl();
+            if(prestus==true)
+            { 
+                ImporttoDatatable();
+                chkuplstatus();
+                if (errupl == true) { InsertData(); }
+            }
+        } else
+        {
+            displbl.Text = "Select the File Name";
+        }
+        }
+    }
+    protected void lnkDownload_Click(object sender, EventArgs e)
+    {
+        try
+        {
+            Response.ContentType = "application/vnd.ms-excel";
+            string fileName = Server.MapPath("~\\Document\\UPL_Piles_Clinic_Details.xlsx");
+            Response.AppendHeader("Content-Disposition", "attachment; filename=UPL_Piles_Clinic_Details.xlsx");
+            Response.TransmitFile(fileName);
+            Response.End();
+
+        }
+        catch (Exception ex)
+        {
+            // lblMessage.Text = ex.Message;
+        }
+    }
+}

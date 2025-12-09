@@ -1,0 +1,53 @@
+Log Entry :23 June 2025 10:16:14 SF :MR2465 Leave_Id : 41054
+msg:Incorrect syntax near 'tenth'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 10:18:03 SF :MR2465 Leave_Id : 41054
+msg:Incorrect syntax near 'tenth'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 10:18:53 SF :MR2465 Leave_Id : 41054
+msg:Incorrect syntax near 'tenth'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 10:19:41 SF :MR2465 Leave_Id : 41054
+msg:Incorrect syntax near 'tenth'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 10:21:35 SF :MR2465 Leave_Id : 41054
+msg:Incorrect syntax near 'tenth'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 10:23:45 SF :MR2465 Leave_Id : 41055
+msg:Incorrect syntax near 'tenth'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 10:43:47 SF :MR2465 Leave_Id : 41061
+msg:Incorrect syntax near 'tenth'. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 10:46:18 SF :MR2465 Leave_Id : 41062
+msg:Incorrect syntax near 'tenth'. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 11:04:53 SF :MR2465 Leave_Id : 41068
+msg:Incorrect syntax near 'tenth'. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 14:39:48 SF :MGR0667 Leave_Id : 41021
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 14:40:18 SF :MGR0667 Leave_Id : 41021
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+The statement has been terminated. - Approve - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 17:18:42 SF :MR2118 Leave_Id : 40556
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+The statement has been terminated. - Approve - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 17:19:17 SF :MR2118 Leave_Id : 40556
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding. - Approve - Catch Exception
+-------------------------------
+Log Entry :23 June 2025 17:19:17 SF :MR2118 Leave_Id : 40556
+msg:This SqlTransaction has completed; it is no longer usable. - Approve - Rollback Exception
+-------------------------------

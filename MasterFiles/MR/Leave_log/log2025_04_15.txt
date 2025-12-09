@@ -1,0 +1,4 @@
+Log Entry :15 April 2025 07:29:02 SF :MR0589 Leave_Id : 34948
+msg:Incorrect syntax near 'daughter'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,20 @@
+Log Entry :17 August 2025 07:15:42 SF :MR1218 Leave_Id : 45871
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 August 2025 07:16:54 SF :MR1218 Leave_Id : 45871
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 August 2025 07:18:24 SF :MR1218 Leave_Id : 45871
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 August 2025 07:21:31 SF :MR1218 Leave_Id : 45871
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 August 2025 20:23:54 SF :MR1218 Leave_Id : 45883
+msg:Incorrect syntax near 'illness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

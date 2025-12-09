@@ -1,0 +1,115 @@
+<div>
+	<table class="table" cellspacing="0" border="0" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr>
+			<th scope="col">Sl No</th><th scope="col">Stockist ERP Code</th><th scope="col">Stockist Name</th><th scope="col">Product ERP Code</th><th scope="col">Product Name</th>
+		</tr><tr>
+			<td>
+                                                            <span id="grdPrimary_ctl02_lblsl">1110</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl02_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl02_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl02_lblProdErp">FS0001</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl02_lblProd">CLANOXY 200 DRY SYRUP</span>
+                                                        </td>
+		</tr><tr class="alt">
+			<td>
+                                                            <span id="grdPrimary_ctl03_lblsl">1111</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl03_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl03_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl03_lblProdErp">FT0962</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl03_lblProd">GALOXIN OZ TABLETS 10 T (SALE)</span>
+                                                        </td>
+		</tr><tr>
+			<td>
+                                                            <span id="grdPrimary_ctl04_lblsl">1112</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl04_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl04_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl04_lblProdErp">FC0285</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl04_lblProd">GALROL 60K CAPSULES 12 C</span>
+                                                        </td>
+		</tr><tr class="alt">
+			<td>
+                                                            <span id="grdPrimary_ctl05_lblsl">1113</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl05_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl05_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl05_lblProdErp">FT0755</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl05_lblProd">ISV 4 MD TABLETS 10 T</span>
+                                                        </td>
+		</tr><tr>
+			<td>
+                                                            <span id="grdPrimary_ctl06_lblsl">1114</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl06_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl06_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl06_lblProdErp">FI0021</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl06_lblProd">ODICEF 1 G INJECTION</span>
+                                                        </td>
+		</tr><tr class="alt">
+			<td>
+                                                            <span id="grdPrimary_ctl07_lblsl">1115</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl07_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl07_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl07_lblProdErp">FS0067</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl07_lblProd">ODICEF - O DRY SYRUP</span>
+                                                        </td>
+		</tr><tr>
+			<td>
+                                                            <span id="grdPrimary_ctl08_lblsl">1116</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl08_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl08_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl08_lblProdErp">FT0196</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl08_lblProd">ODICEF - O 200 TABS (10 T)</span>
+                                                        </td>
+		</tr><tr class="alt">
+			<td>
+                                                            <span id="grdPrimary_ctl09_lblsl">1117</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl09_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl09_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl09_lblProdErp">FT0210</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl09_lblProd">CLANOXY 625MG TAB - 10 T</span>
+                                                        </td>
+		</tr><tr>
+			<td>
+                                                            <span id="grdPrimary_ctl10_lblsl">1118</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl10_lblSErp">5100000667</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl10_lblName">GROWING STAR PHARMACEUTICALS</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl10_lblProdErp">FS1070</span>
+                                                        </td><td>
+                                                            <span id="grdPrimary_ctl10_lblProd">B- COLEN NS SYRUP 200 ML SALE</span>
+                                                        </td>
+		</tr>
+	</table>
+</div>

@@ -1,0 +1,8 @@
+Log Entry :05 April 2025 16:28:42 SF :MR0586 Leave_Id : 34335
+msg:Incorrect syntax near 'appointment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :05 April 2025 16:29:57 SF :MR0586 Leave_Id : 34335
+msg:Incorrect syntax near 'appointment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

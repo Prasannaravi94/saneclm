@@ -1,0 +1,598 @@
+
+ALTER PROCEDURE [dbo].[sp_get_Rep_DivCode_MGR](@div_Code varchar(10),@sf_code varchar(25))        
+AS        
+BEGIN        
+;WITH  rpt_to        
+        AS (        
+              -- anchor        
+            SELECT  Sf_Code, Territory_name + '(' + Sf_Name + ')' As sf_Name, Desig_Code sf_type, Desig_Code, Territory_name ,sf_name+' - '+Desig_Code+' - '+ Territory_name+' - '+ SF_Contact_Address3 sf, SF_Reporting, SF_Email
+FROM    SalesForce_Master    s     inner join hqlist h on h.sf_member_code=s.sf_code 
+            WHERE   sf_reporting  = @sf_code        
+            AND (s.Division_Code =@div_code)       
+            and  SF_Code_Status != 1    
+            UNION ALL        
+              --recursive member        
+            SELECT  t.Sf_Code, h.Territory_name + '(' + t.Sf_Name + ')' As sf_Name, t.Desig_Code sf_type, t.Desig_Code, h.Territory_name ,t.sf_name+' - '+t.Desig_Code+' - '+ h.Territory_name+' - '+ t.SF_Contact_Address3 sf, t.SF_Reporting, t.SF_Email
+            FROM    SalesForce_Master AS t    inner join hqlist h on h.sf_member_code=t.sf_code       
+                    JOIN rpt_to AS a        
+                      ON t.sf_reporting = a.Sf_Code        
+                      and  (t.Division_Code = @div_code)       
+                      and  t.SF_Code_Status !=1     
+           )        
+SELECT Sf_Code,sf_Name + ' | ' + (SELECT TOP 1 Sf_Name FROM SalesForce_Master where sf_reporting = t.sf_reporting) sf_Name,Desig_Code,Desig_Code,Territory_name,sf, SF_Email FROM rpt_to t      
+where Desig_Code='MR'   --MR    
+order by 2    
+END 
+-------------------------------------------------------
+
+ALTER PROCEDURE [dbo].[MST_Meeting_ConstantUpdate]
+	@sl nvarchar(250),@flg nvarchar(250)
+AS
+BEGIN
+	SET NOCOUNT ON;
+	declare @drcd varchar(250)
+	select @drcd=Doctor_code from Meeting_Constant where Id=@sl
+
+	if @flg='5' begin
+		Update Meeting_Constant set Accepted=getdate() where Id=@sl
+		UPDATE Doctor_Master SET CContact=1 WHERE Doctor_Code = @drcd 
+	end else begin
+		Update Meeting_Constant set Rejected=getdate() where Id=@sl
+		UPDATE Doctor_Master SET CContact=0 WHERE Doctor_Code = @drcd 
+
+	end
+	
+END
+**********************************************************
+ALTER PROCEDURE [dbo].[MST_Meeting_List](@Div_Code varchar(200), @Sf_Code varchar(200), @frm varchar(50), @to varchar(50), @mode tinyint)
+AS
+BEGIN
+	SET NOCOUNT ON;
+	
+	IF (@mode = 0)
+	BEGIN
+		SELECT DISTINCT '' SLNO, Meeting_Sub,CONVERT(VARCHAR(10), 
+		Sch_StartTime, 121) + ' ' + (Select Format(Sch_StartTime,'hh:mm tt')) Sch_StartTime,
+		CONVERT(VARCHAR(10), Sch_EndTime, 121) + ' ' + (Select Format(Sch_EndTime,'hh:mm tt')) Sch_EndTime,
+		Mail_Content, 
+		API_Meeting_ID,API_Meeting_Url, (SELECT COUNT(Dr_Code) FROM MST_Meeting
+		WHERE Sf_code = @Sf_Code
+		AND Division_Code = @Div_Code
+		AND Meeting_Flag='0' 
+		AND Participant_Type = 'D'
+		AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+		AND Meeting_Sub = m.Meeting_Sub)as Participants,
+		(SELECT Doctor_Email + '~' AS [text()]
+						FROM Doctor_Master
+						WHERE  Division_Code = @Div_Code
+						AND Doctor_Code IN (SELECT Dr_code FROM MST_Meeting
+		WHERE Sf_code = @Sf_Code
+		AND Division_Code = @Div_Code
+		AND Meeting_Flag='0' 
+		AND Participant_Type = 'D'
+		AND CAST(Sch_StartTime as DATE) between CAST(@frm as DATE) AND CAST(@to as DATE))
+							FOR XML PATH ('')) as
+					 Doctor_Email, '' Cancel , s.SF_Name, '' Edit, m.Sf_code, s.SF_Email
+		FROM MST_Meeting m 
+		JOIN Doctor_Master d ON CAST(d.Doctor_Code as varchar) = m.Dr_code 
+		JOIN SalesForce_Master s ON m.Sf_code = s.SF_Code
+		WHERE m.Sf_code = @Sf_Code 
+		AND m.Division_Code = @Div_Code
+		AND Meeting_Flag='0' 
+		AND Participant_Type = 'D'
+		AND CAST(Sch_StartTime as DATE) between CAST(@frm as DATE) AND CAST(@to as DATE)
+		group by Meeting_Flag,Meeting_Sub,Sch_StartTime,Sch_EndTime,Mail_Content,
+		API_Meeting_ID,API_Meeting_Url, Doctor_Email, SF_Name, m.Sf_code, s.SF_Email
+		order by Sch_StartTime desc
+	END
+	ELSE
+	BEGIN
+
+		Declare @T Table (Sf_Code varchar(50),sf_Name varchar(250),Desig_Code varchar(50),Desig_Code1 varchar(50),Territory_name varchar(150),sf  varchar(250),SF_Email  varchar(150))
+		Insert @T EXEC sp_get_Rep_DivCode_MGR @Div_Code, @Sf_Code
+		
+		SELECT DISTINCT '' SLNO, Meeting_Sub,CONVERT(VARCHAR(10), 
+		Sch_StartTime, 121) + ' ' + (Select Format(Sch_StartTime,'hh:mm tt')) Sch_StartTime,
+		CONVERT(VARCHAR(10), Sch_EndTime, 121) + ' ' + (Select Format(Sch_EndTime,'hh:mm tt')) Sch_EndTime,
+		Mail_Content, 
+		API_Meeting_ID,API_Meeting_Url, (SELECT COUNT(Dr_Code) FROM MST_Meeting
+		WHERE Sf_code IN (Select Sf_Code from @T)
+		AND Division_Code = @Div_Code
+		AND Meeting_Flag='0' 
+		AND Participant_Type = 'D'
+		AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+		AND Meeting_Sub = m.Meeting_Sub)as Participants,
+		(SELECT Doctor_Email + '~' AS [text()]
+						FROM Doctor_Master
+						WHERE  Division_Code = @Div_Code
+						AND Doctor_Code IN (SELECT Dr_code FROM MST_Meeting
+		WHERE Sf_code IN (Select Sf_Code from @T)
+		AND Division_Code = @Div_Code
+		AND Meeting_Flag='0' 
+		AND Participant_Type = 'D'
+		AND CAST(Sch_StartTime as DATE) between CAST(@frm as DATE) AND CAST(@to as DATE))
+							FOR XML PATH ('')) as
+					 Doctor_Email, '' Cancel , s.SF_Name, '' Edit, m.Sf_code, s.SF_Email
+		FROM MST_Meeting m 
+		JOIN Doctor_Master d ON CAST(d.Doctor_Code as varchar) = m.Dr_code 
+		JOIN SalesForce_Master s ON m.Sf_code = s.SF_Code
+		WHERE m.Sf_code IN (Select Sf_Code from @T)
+		AND m.Division_Code = @Div_Code
+		AND Meeting_Flag='0' 
+		AND Participant_Type = 'D'
+		AND CAST(Sch_StartTime as DATE) between CAST(@frm as DATE) AND CAST(@to as DATE)
+		group by Meeting_Flag,Meeting_Sub,Sch_StartTime,Sch_EndTime,Mail_Content,
+		API_Meeting_ID,API_Meeting_Url, Doctor_Email, SF_Name, m.Sf_code, s.SF_Email
+		order by Sch_StartTime desc
+	END
+END
+************************************************************************
+
+ALTER PROCEDURE [dbo].[MST_Meeting_List_Cal](@Div_Code varchar(200), @Sf_Code varchar(200), @mode tinyint)
+AS
+BEGIN
+	SET NOCOUNT ON;
+	
+	IF (@mode = 0)
+		BEGIN
+			;with CTEPart as (SELECT DISTINCT '' SLNO, Meeting_Sub,CONVERT(VARCHAR(10), 
+			Sch_StartTime, 121) + 'T' + (Select Format(Sch_StartTime,'HH:mm:ss')) Sch_StartTime,
+			CONVERT(VARCHAR(10), Sch_EndTime, 121) + 'T' + (Select Format(Sch_EndTime,'HH:mm:ss')) Sch_EndTime,
+			Mail_Content, 
+			API_Meeting_ID,API_Meeting_Url, (SELECT COUNT(Dr_Code) FROM MST_Meeting
+			WHERE Sf_code = @Sf_Code
+			AND Division_Code = @Div_Code
+			AND Meeting_Flag='0' 
+			AND Participant_Type = 'D'
+			AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+			AND Meeting_Sub = m.Meeting_Sub) as Participants,
+			(SELECT Doctor_Email + '~' AS [text()]
+							FROM Doctor_Master
+							WHERE  Division_Code = @Div_Code
+							AND Doctor_Code IN (SELECT Dr_code FROM MST_Meeting
+			WHERE Sf_code = @Sf_Code
+			AND Division_Code = @Div_Code
+			AND Meeting_Flag='0' AND Participant_Type = 'D')
+								FOR XML PATH ('')) as
+							Doctor_Email, '' Cancel , s.SF_Name, m.Sf_code, s.SF_Email
+			
+			FROM MST_Meeting m 
+			JOIN Doctor_Master d ON d.Doctor_Code = m.Dr_code  
+			JOIN SalesForce_Master s ON m.Sf_code = s.SF_Code
+			WHERE m.Sf_code = @Sf_Code 
+			AND m.Division_Code = @Div_Code
+			AND Meeting_Flag='0' AND Participant_Type = 'D')
+			Select SLNO, Meeting_Sub, Sch_StartTime, Sch_EndTime, Mail_Content, API_Meeting_ID, API_Meeting_Url, 
+			Participants,
+				--(SELECT ',' + CAST(Response_Flag as varchar(200)) + ',' AS [text()] FROM MST_Meeting
+				--	WHERE Sf_code = @Sf_Code
+				--	AND Division_Code = @Div_Code
+				--	AND Meeting_Flag='0' 
+				--	AND Participant_Type = 'D'
+				--	AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime FOR XML PATH (''))s,
+			Doctor_Email, Cancel, SF_Name, Sf_code, SF_Email,
+			 
+			CASE WHEN 
+				CAST(Participants as int) = 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND (Response_Flag = 0 OR Response_Flag = 2)) = 1
+				THEN 
+				(SELECT 'grey')
+			WHEN
+				CAST(Participants as int) = 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 1) = 1
+				--(SELECT ',' + CAST(Response_Flag as varchar(200)) + ',' AS [text()] FROM MST_Meeting
+				--	WHERE Sf_code = @Sf_Code
+				--	AND Division_Code = @Div_Code
+				--	AND Meeting_Flag='0' 
+				--	AND Participant_Type = 'D'
+				--	AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime FOR XML PATH ('')) like '%,1,%'
+				THEN 
+				(SELECT 'green')
+			WHEN 
+				CAST(Participants as int) = 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 3) = 1
+				THEN 
+				(SELECT 'red')
+			WHEN 
+				CAST(Participants as int) = 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 4) = 1
+				THEN 
+				(SELECT 'magenta')
+			 WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 1) > 0 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 1) < CAST(Participants as int)
+				THEN 
+				(SELECT 'yellow')
+			WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 3) = CAST(Participants as int)
+				THEN 
+				(SELECT 'red')
+			WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 1) = CAST(Participants as int)
+				THEN 
+				(SELECT 'green')
+			WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 4) = CAST(Participants as int) OR
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 4) > 0
+				THEN 
+				(SELECT 'magenta')
+			WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = @Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND (Response_Flag = 0 OR Response_Flag = 2)) = CAST(Participants as int)
+				THEN 
+				(SELECT 'grey')
+				 END
+				as Color
+				--(SELECT ',' + CAST(Response_Flag as varchar(200)) + ',' AS [text()] FROM MST_Meeting
+				--	WHERE Sf_code = @Sf_Code
+				--	AND Division_Code = @Div_Code
+				--	AND Meeting_Flag='0' 
+				--	AND Participant_Type = 'D'
+				--	AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime FOR XML PATH (''))s
+			FROM CTEPart m
+			group by SLNO, Meeting_Sub,Sch_StartTime,Sch_EndTime,Mail_Content,
+			API_Meeting_ID,API_Meeting_Url, Participants,
+			Doctor_Email, Cancel, SF_Name, Sf_code, SF_Email
+		END
+		ELSE
+		BEGIN 
+			Declare @T Table (Sf_Code varchar(50),sf_Name varchar(250),Desig_Code varchar(50),Desig_Code1 varchar(50),Territory_name varchar(150),sf  varchar(250),SF_Email  varchar(150))
+			Insert @T EXEC sp_get_Rep_DivCode_MGR @Div_Code, @Sf_Code
+
+			;with CTEPart as (SELECT DISTINCT '' SLNO, Meeting_Sub,CONVERT(VARCHAR(10), 
+			Sch_StartTime, 121) + 'T' + (Select Format(Sch_StartTime,'HH:mm:ss')) Sch_StartTime,
+			CONVERT(VARCHAR(10), Sch_EndTime, 121) + 'T' + (Select Format(Sch_EndTime,'HH:mm:ss')) Sch_EndTime,
+			Mail_Content, 
+			API_Meeting_ID,API_Meeting_Url, (SELECT COUNT(Dr_Code) FROM MST_Meeting
+			WHERE Sf_code  IN (Select Sf_Code from @T)
+			AND Division_Code = @Div_Code
+			AND Meeting_Flag='0' 
+			AND Participant_Type = 'D'
+			AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+			AND Meeting_Sub = m.Meeting_Sub) as Participants,
+			(SELECT Doctor_Email + '~' AS [text()]
+							FROM Doctor_Master
+							WHERE  Division_Code = @Div_Code
+							AND Doctor_Code IN (SELECT Dr_code FROM MST_Meeting
+			WHERE Sf_code  IN (Select Sf_Code from @T)
+			AND Division_Code = @Div_Code
+			AND Meeting_Flag='0' AND Participant_Type = 'D')
+								FOR XML PATH ('')) as
+							Doctor_Email, '' Cancel , s.SF_Name, m.Sf_code, s.SF_Email
+			FROM MST_Meeting m 
+			JOIN Doctor_Master d ON d.Doctor_Code = m.Dr_code  
+			JOIN SalesForce_Master s ON m.Sf_code = s.SF_Code
+			WHERE m.Sf_code  IN (Select Sf_Code from @T)
+			AND m.Division_Code = @Div_Code
+			AND Meeting_Flag='0' AND Participant_Type = 'D'
+			)
+			Select SLNO, Meeting_Sub, Sch_StartTime, Sch_EndTime, Mail_Content, API_Meeting_ID, API_Meeting_Url, 
+			Participants, Doctor_Email, Cancel, SF_Name, Sf_code, SF_Email,
+			CASE WHEN 
+				CAST(Participants as int) = 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND (Response_Flag = 0 OR Response_Flag = 2)) = 1
+				THEN 
+				(SELECT 'grey')
+			WHEN
+				CAST(Participants as int) = 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 1) = 1
+				--(SELECT ',' + CAST(Response_Flag as varchar(200)) + ',' AS [text()] FROM MST_Meeting
+				--	WHERE Sf_code = m.Sf_Code
+				--	AND Division_Code = @Div_Code
+				--	AND Meeting_Flag='0' 
+				--	AND Participant_Type = 'D'
+				--	AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime FOR XML PATH ('')) like '%,1,%'
+				THEN 
+				(SELECT 'green')
+			WHEN 
+				CAST(Participants as int) = 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 3) = 1
+				THEN 
+				(SELECT 'red')
+			WHEN 
+				CAST(Participants as int) = 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 4) = 1
+				THEN 
+				(SELECT 'magenta')
+			 WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 1) > 0 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 1) < CAST(Participants as int)
+				THEN 
+				(SELECT 'yellow')
+			WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 3) = CAST(Participants as int)
+				THEN 
+				(SELECT 'red')
+			WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 1) = CAST(Participants as int)
+				THEN 
+				(SELECT 'green')
+			WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 4) = CAST(Participants as int) OR
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND Response_Flag = 4) > 0
+				THEN 
+				(SELECT 'magenta')
+			WHEN 
+				CAST(Participants as int) > 1 AND
+				(SELECT COUNT(Response_Flag) FROM MST_Meeting
+					WHERE Sf_code = m.Sf_Code
+					AND Division_Code = @Div_Code
+					AND Meeting_Flag='0' 
+					AND Participant_Type = 'D'
+					AND Sch_StartTime = m.Sch_StartTime AND Sch_EndTime = m.Sch_EndTime
+					AND Meeting_Sub = m.Meeting_Sub
+					AND (Response_Flag = 0 OR Response_Flag = 2)) = CAST(Participants as int)
+				THEN 
+				(SELECT 'grey')
+				 END
+				as Color
+
+			FROM CTEPart m
+			group by SLNO, Meeting_Sub,Sch_StartTime,Sch_EndTime,Mail_Content,
+			API_Meeting_ID,API_Meeting_Url, Participants,
+			Doctor_Email, Cancel, SF_Name, Sf_code, SF_Email
+		END
+END
+********************************************************************************
+ALTER PROCEDURE [dbo].[MST_Meeting_Mail]
+	@subject  NVARCHAR(MAX),
+	@bodyContent NVARCHAR(MAX),
+	@mailto varchar(100)
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+		EXEC msdb.dbo.sp_send_dbmail
+		@profile_name = 'sendgrid_AGN',
+		@recipients = @mailto,
+		@subject = @subject,
+		@body = @bodyContent,
+		@body_format = 'HTML'
+END
+*********************************************************************************
+ALTER PROCEDURE [dbo].[MST_Meeting_MailConstant]
+	@subject  NVARCHAR(MAX),
+	@bodyContent NVARCHAR(MAX),
+	@mailto varchar(100),
+	@drcd varchar(100)
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	declare @sl int,@sf varchar(50),@slr varchar(350)
+	select @sl=max(ISNULL(Id,0))+1 from Meeting_Constant
+
+	select @sf=sf_code from doctor_master where doctor_code=@drcd
+	insert into Meeting_Constant (Id,sf_code,Doctor_code,Create_Time,flag) values (@sl,@sf,@drcd,getdate(),0)
+
+	set @slr='id='+cast(@sl as varchar)
+
+	set @bodyContent=replace(@bodyContent,'id=',@slr)
+
+		EXEC msdb.dbo.sp_send_dbmail
+		@profile_name = 'sendgrid_AGN',
+		@recipients = @mailto,
+		@subject = @subject,
+		@body = @bodyContent,
+		@body_format = 'HTML'
+END
+*********************************************************************************
+ALTER PROCEDURE [dbo].[MST_Meeting_Upd](@Div_Code varchar(200), @Sf_Code varchar(200), @subject varchar(500), @schedule varchar(500), @content varchar(MAX), @recipient varchar(MAX), @Participant_Type varchar(10), @Joint_Work_Flag tinyint)
+AS
+BEGIN
+	SET NOCOUNT ON;
+	IF OBJECT_ID('tempdb..#DoctorsCode') is not null              
+	DROP TABLE  #DoctorsCode     
+	CREATE TABLE #DoctorsCode        
+	(        
+		Dr_Code varchar(200) not null
+	)
+	INSERT INTO #DoctorsCode(Dr_Code)
+    SELECT CAST('<t>' + REPLACE(Item , '~','</t><t>') + '</t>' AS XML).value('/t[2]','varchar(200)') Dr_Code
+	FROM dbo.SplitString(@recipient, '^') where Item !=''
+	DECLARE @Dr_Code varchar(200)
+	DECLARE @ID bigint
+	DECLARE Dr_Code CURSOR
+	FOR 
+		select Dr_Code from #DoctorsCode
+	OPEN Dr_Code
+	FETCH NEXT FROM Dr_Code INTO @Dr_Code
+	WHILE @@FETCH_STATUS = 0
+	BEGIN 
+		IF (NOT EXISTS(Select ID from MST_Meeting 
+						where Division_Code=@Div_Code
+						AND Sf_code=@Sf_Code
+						AND Dr_code = @Dr_Code
+						AND Sch_StartTime=(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[1]','varchar(200)') startTime)
+						AND Sch_EndTime=(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[2]','varchar(200)') endTime)))
+		BEGIN
+			SET @ID = (SELECT ISNULL(MAX(CAST(ID as int)),0)+1 from MST_Meeting)
+			INSERT INTO dbo.MST_Meeting(ID,Sf_code,Dr_code,Division_Code,Response_Flag,Meeting_Flag,Meeting_Sub
+           ,Sch_StartTime,Sch_EndTime,Mail_Content,API_Meeting_ID,API_Meeting_Url,Participant_Type,Joint_Work_Flag,Created_Date)
+			SELECT @ID, @Sf_Code, @Dr_Code, @Div_Code, 0, 0, @subject, (SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[1]','varchar(200)') startTime),
+			(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[2]','varchar(200)') endTime),
+			@content, (SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[3]','nvarchar(MAX)') meetID),
+			(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[4]','nvarchar(MAX)') meetURL),
+			 @Participant_Type,@Joint_Work_Flag, GETDATE()
+		END
+		ELSE
+		BEGIN
+			SET @ID = (Select ID from MST_Meeting 
+						where Division_Code=@Div_Code
+						AND Sf_code=@Sf_Code
+						AND Dr_code = @Dr_Code
+						AND Sch_StartTime=(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[1]','varchar(200)') startTime)
+						AND Sch_EndTime=(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[2]','varchar(200)') endTime))
+			UPDATE dbo.MST_Meeting SET API_Meeting_ID =
+			(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[3]','nvarchar(MAX)') meetID),
+			API_Meeting_Url = (SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[4]','nvarchar(MAX)') meetURL),
+			Updated_Date=GETDATE(),
+			Participant_Type = @Participant_Type,
+			Joint_Work_Flag= @Joint_Work_Flag
+			WHERE Division_Code=@Div_Code
+						AND Sf_code=@Sf_Code
+						AND Dr_code = @Dr_Code
+						AND Sch_StartTime=(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[1]','varchar(200)') startTime)
+						AND Sch_EndTime=(SELECT CAST('<t>' + REPLACE(@schedule , '^','</t><t>') + '</t>' AS XML).value('/t[2]','varchar(200)') endTime)
+		END
+		FETCH NEXT FROM Dr_Code INTO @Dr_Code
+	END
+	CLOSE Dr_Code
+	DEALLOCATE Dr_Code
+END
+************************************************************************

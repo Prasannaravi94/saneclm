@@ -1,0 +1,15 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl_No</th><th scope="col">Employee_ID</th><th scope="col">Input_Code</th><th scope="col">Input_Name</th><th scope="col">Pack</th><th scope="col">Input_Rate</th><th scope="col">Input_Qty</th><th scope="col">Excel_Row_No</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>71</td><td>621100</td><td>GF000546       </td><td>DHUPCAL OSTEOPOROSIS STAGES TABLE TOP             </td><td>NOS</td><td>129.8</td><td>20</td><td>72</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>72</td><td>621100</td><td>PR000776       </td><td>ALAMIN TKR SHAKY GAIT                             </td><td>NOS</td><td>2.97</td><td>20</td><td>73</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>177</td><td>528567</td><td>GF000546       </td><td>DHUPCAL OSTEOPOROSIS STAGES TABLE TOP             </td><td>NOS</td><td>129.8</td><td>20</td><td>178</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>178</td><td>528567</td><td>PR000776       </td><td>ALAMIN TKR SHAKY GAIT                             </td><td>NOS</td><td>2.97</td><td>20</td><td>179</td><td>Employee ID Not Matched</td>
+		</tr>
+	</table>
+</div>

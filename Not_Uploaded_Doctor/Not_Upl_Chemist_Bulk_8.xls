@@ -1,0 +1,173 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Chemist Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col" style="color:Black;background-color:Yellow;">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>1</td><td>APL222167</td><td>Kgmt Hospital Cemiest</td><td>&nbsp;</td><td>2</td><td>2</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>2</td><td>APL222167</td><td>Bania Medicos</td><td>&nbsp;</td><td>2</td><td>3</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>3</td><td>APL222167</td><td>Bright Medicos</td><td>&nbsp;</td><td>2</td><td>4</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>4</td><td>APL222167</td><td>New Central Medicos</td><td>&nbsp;</td><td>2</td><td>5</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>5</td><td>APL222167</td><td>Lakinandan Medicos</td><td>&nbsp;</td><td>2</td><td>6</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>6</td><td>APL222167</td><td>Globel Hospital Pharmacy</td><td>&nbsp;</td><td>2</td><td>7</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>7</td><td>APL222167</td><td>New Ganga Medicos</td><td>&nbsp;</td><td>2</td><td>8</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>8</td><td>APL222167</td><td>New Sheetali Medicos</td><td>&nbsp;</td><td>1</td><td>9</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>9</td><td>APL222167</td><td>Rmd Medicos</td><td>&nbsp;</td><td>1</td><td>10</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>10</td><td>APL222167</td><td>Sunita Medicos</td><td>&nbsp;</td><td>2</td><td>11</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>11</td><td>APL222167</td><td>New Padma Medicos</td><td>&nbsp;</td><td>2</td><td>12</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>12</td><td>APL222167</td><td>City Clinic</td><td>&nbsp;</td><td>2</td><td>13</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>13</td><td>APL222167</td><td>New Krishna Medicos</td><td>&nbsp;</td><td>2</td><td>14</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>14</td><td>APL222167</td><td>Mangalam Medicos</td><td>&nbsp;</td><td>2</td><td>15</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>15</td><td>APL222167</td><td>Sparsh Pharmacy</td><td>&nbsp;</td><td>2</td><td>16</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>16</td><td>APL222167</td><td>Devine Medicos</td><td>&nbsp;</td><td>2</td><td>17</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>17</td><td>APL222167</td><td>Midland Hospital Parmacy</td><td>&nbsp;</td><td>2</td><td>18</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>18</td><td>APL222167</td><td>Apollo Pharmacy</td><td>&nbsp;</td><td>2</td><td>19</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>19</td><td>APL222167</td><td>M17 Medicos</td><td>&nbsp;</td><td>2</td><td>20</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>20</td><td>APL222167</td><td>A One Medicos</td><td>&nbsp;</td><td>2</td><td>21</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>21</td><td>APL222167</td><td>Mg Medicos</td><td>&nbsp;</td><td>2</td><td>22</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>22</td><td>APL222167</td><td>Junaid Medicos</td><td>&nbsp;</td><td>2</td><td>23</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>23</td><td>APL222167</td><td>Children Park</td><td>&nbsp;</td><td>2</td><td>24</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>24</td><td>APL222167</td><td>Modern Remedies</td><td>&nbsp;</td><td>1</td><td>25</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>25</td><td>APL222167</td><td>Lachit Medicos</td><td>&nbsp;</td><td>2</td><td>26</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>26</td><td>APL222167</td><td>Kalita Medicos</td><td>&nbsp;</td><td>2</td><td>27</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>27</td><td>APL222167</td><td>Kabita Medicos</td><td>&nbsp;</td><td>2</td><td>28</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>28</td><td>APL222167</td><td>Maa Medical Hall</td><td>&nbsp;</td><td>2</td><td>29</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>29</td><td>APL222167</td><td>Ramdhenu Medicos</td><td>&nbsp;</td><td>2</td><td>30</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>30</td><td>APL222167</td><td>Amrit Medicos</td><td>&nbsp;</td><td>2</td><td>31</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>31</td><td>APL222167</td><td>Chilaray Medicos</td><td>&nbsp;</td><td>2</td><td>32</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>32</td><td>APL222167</td><td>Cildren Clinic Pharmacy </td><td>&nbsp;</td><td>2</td><td>33</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>33</td><td>APL222167</td><td>Kailash Medicos</td><td>&nbsp;</td><td>1</td><td>34</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>34</td><td>APL222167</td><td>United Hospital Pharmacy</td><td>&nbsp;</td><td>1</td><td>35</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>35</td><td>APL222167</td><td>Oriental Medicos</td><td>&nbsp;</td><td>2</td><td>36</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>36</td><td>APL222167</td><td>Sunrays Medicos</td><td>&nbsp;</td><td>1</td><td>37</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>37</td><td>APL222167</td><td>Popular Medicos</td><td>&nbsp;</td><td>1</td><td>38</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>38</td><td>APL222167</td><td>Modern Medicos</td><td>&nbsp;</td><td>1</td><td>39</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>39</td><td>APL222167</td><td>Maa Medicos</td><td>&nbsp;</td><td>1</td><td>40</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>40</td><td>APL222167</td><td>Tara Medicos</td><td>&nbsp;</td><td>2</td><td>41</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>41</td><td>APL222167</td><td>Shushruka Hospital Parmacy</td><td>&nbsp;</td><td>2</td><td>42</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>42</td><td>APL222167</td><td>Sharti Hospital Parmacy</td><td>&nbsp;</td><td>2</td><td>43</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>43</td><td>APL222167</td><td>Medinova</td><td>&nbsp;</td><td>2</td><td>44</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>44</td><td>APL222167</td><td>Tahbildar Pharmacy</td><td>&nbsp;</td><td>2</td><td>45</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>45</td><td>APL222167</td><td>Sai Medical</td><td>&nbsp;</td><td>2</td><td>46</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>46</td><td>APL222167</td><td>Pramila Medicos</td><td>&nbsp;</td><td>1</td><td>47</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>47</td><td>APL222167</td><td>Shuvam Medicos</td><td>&nbsp;</td><td>2</td><td>48</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>48</td><td>APL222167</td><td>Gajanan Drugs</td><td>&nbsp;</td><td>2</td><td>49</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>49</td><td>APL222167</td><td>Medicine Corner</td><td>&nbsp;</td><td>2</td><td>50</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>50</td><td>APL222167</td><td>New Adarsh Medicos</td><td>&nbsp;</td><td>2</td><td>51</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>51</td><td>APL222167</td><td>Maa Medical Hall</td><td>&nbsp;</td><td>2</td><td>52</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>52</td><td>APL222167</td><td>Kabita Medicos</td><td>&nbsp;</td><td>2</td><td>53</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>53</td><td>APL222167</td><td>Kalyani Medicos</td><td>&nbsp;</td><td>2</td><td>54</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>54</td><td>APL222167</td><td>Shushruka Parmacy</td><td>&nbsp;</td><td>2</td><td>55</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>55</td><td>APL222167</td><td>Narendra Medicos</td><td>&nbsp;</td><td>2</td><td>56</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>56</td><td>APL222167</td><td>Bayan Medicos</td><td>&nbsp;</td><td>2</td><td>57</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>57</td><td>APL222167</td><td>Bora Medicos</td><td>&nbsp;</td><td>2</td><td>58</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>58</td><td>APL222167</td><td>New Krishna Medicos</td><td>&nbsp;</td><td>2</td><td>59</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>59</td><td>APL222167</td><td>Pakhi Medicos</td><td>&nbsp;</td><td>2</td><td>60</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>60</td><td>APL222167</td><td>Maa Kali Medicos</td><td>&nbsp;</td><td>2</td><td>61</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>61</td><td>APL222167</td><td>Lokhnath Medicos </td><td>&nbsp;</td><td>2</td><td>62</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>62</td><td>APL222167</td><td>Maa Sarwaswati Medicos</td><td>&nbsp;</td><td>2</td><td>63</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>63</td><td>APL222167</td><td>Sudipi Medicos</td><td>&nbsp;</td><td>2</td><td>64</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>64</td><td>APL222167</td><td>Appolo Pharmacy</td><td>&nbsp;</td><td>2</td><td>65</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>65</td><td>APL222167</td><td>Chameli Medicos</td><td>&nbsp;</td><td>2</td><td>66</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>66</td><td>APL222167</td><td>Bijaya Medicos</td><td>&nbsp;</td><td>2</td><td>67</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>67</td><td>APL222167</td><td>Asha Medical</td><td>&nbsp;</td><td>2</td><td>68</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>68</td><td>APL222167</td><td>Pratiksha Hospital Pharmacy</td><td>&nbsp;</td><td>2</td><td>69</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>69</td><td>APL222167</td><td>Mom Medicos</td><td>&nbsp;</td><td>2</td><td>70</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>70</td><td>APL222167</td><td>Nikita Medicos</td><td>&nbsp;</td><td>2</td><td>71</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>71</td><td>APL222167</td><td>Arya Hospital Pharmay</td><td>&nbsp;</td><td>2</td><td>72</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>72</td><td>APL222167</td><td>Sunvelly Hospital Pharmacy</td><td>&nbsp;</td><td>2</td><td>73</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>73</td><td>APL222167</td><td>Globel Hospital Pharmacy</td><td>&nbsp;</td><td>2</td><td>74</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>74</td><td>APL222167</td><td>Mamta Medicos</td><td>&nbsp;</td><td>2</td><td>75</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>75</td><td>APL222167</td><td>Tarulata Medicos</td><td>&nbsp;</td><td>2</td><td>76</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>76</td><td>APL222167</td><td>D Novo Pharmacy</td><td>&nbsp;</td><td>2</td><td>77</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>77</td><td>APL222167</td><td>Dawka Clinic</td><td>&nbsp;</td><td>2</td><td>78</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>78</td><td>APL222167</td><td>Gnrc</td><td>&nbsp;</td><td>2</td><td>79</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>79</td><td>APL222167</td><td>Vai Vai Medicos</td><td>&nbsp;</td><td>2</td><td>80</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>80</td><td>APL222167</td><td>Das Medicos</td><td>&nbsp;</td><td>2</td><td>81</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>81</td><td>APL222167</td><td>Lokhra Medicos</td><td>&nbsp;</td><td>2</td><td>82</td><td>Territory Name Empty</td>
+		</tr><tr class="alt">
+			<td>82</td><td>APL222167</td><td>Dispur Dispencery</td><td>&nbsp;</td><td>2</td><td>83</td><td>Territory Name Empty</td>
+		</tr><tr>
+			<td>83</td><td>APL222167</td><td>Maa Medical Hall</td><td>&nbsp;</td><td>2</td><td>84</td><td>Territory Name Empty</td>
+		</tr>
+	</table>
+</div>

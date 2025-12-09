@@ -1,0 +1,12 @@
+Log Entry :11 June 2025 07:26:02 SF :MR0291 Leave_Id : 40029
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------
+Log Entry :11 June 2025 07:26:43 SF :MR0291 Leave_Id : 40029
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------
+Log Entry :11 June 2025 09:00:54 SF :MR4005 Leave_Id : 40044
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------

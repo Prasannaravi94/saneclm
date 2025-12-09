@@ -1,0 +1,99 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Listed Doctor Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory/Cluster(For DCR)</th><th scope="col" style="color:Black;background-color:Yellow;">Speciality</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col">Territory Type</th><th scope="col">No of Visit</th><th scope="col">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>1</td><td>APL222045</td><td>Kush Ohri</td><td>Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>2</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>2</td><td>APL222045</td><td>Sangeeta (Ritu)</td><td>Noida</td><td>INFDIS</td><td>2</td><td>1</td><td>2</td><td>3</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>3</td><td>APL222045</td><td>Seema Sinha</td><td>Noida</td><td>GAS</td><td>2</td><td>1</td><td>2</td><td>4</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>4</td><td>APL222045</td><td>Harshita Tripathi</td><td>Noida</td><td>PEDIAT</td><td>2</td><td>1</td><td>2</td><td>5</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>5</td><td>APL222045</td><td>Pavana</td><td>Noida</td><td>CAR</td><td>2</td><td>1</td><td>2</td><td>6</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>6</td><td>APL222045</td><td>S K Plaha</td><td>Noida</td><td>SUR</td><td>2</td><td>1</td><td>2</td><td>7</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>7</td><td>APL222045</td><td>Preeti Chauhan</td><td>Noida</td><td>SUR</td><td>2</td><td>1</td><td>2</td><td>8</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>8</td><td>APL222045</td><td>Preeti Sharma</td><td>Noida</td><td>CPHY</td><td>2</td><td>1</td><td>2</td><td>9</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>9</td><td>APL222045</td><td>Randhir Khurana</td><td>Noida</td><td>SUR</td><td>2</td><td>1</td><td>2</td><td>10</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>10</td><td>APL222045</td><td>Keshav Anand</td><td>Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>11</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>11</td><td>APL222045</td><td>G P Pathak</td><td>Noida</td><td>SUR</td><td>2</td><td>1</td><td>2</td><td>12</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>12</td><td>APL222045</td><td>Sidharth Pathak</td><td>Noida</td><td>NEU</td><td>2</td><td>1</td><td>2</td><td>13</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>13</td><td>APL222045</td><td>Chhavi</td><td>Greater Noida</td><td>INTENS</td><td>2</td><td>1</td><td>2</td><td>14</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>14</td><td>APL222045</td><td>Abhishek Rao</td><td>Greater Noida</td><td>SUR</td><td>2</td><td>1</td><td>2</td><td>15</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>15</td><td>APL222045</td><td>Sahil Singla</td><td>Greater Noida</td><td>URO</td><td>2</td><td>1</td><td>2</td><td>16</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>16</td><td>APL222045</td><td>Nimit Ahuja</td><td>Greater Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>17</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>17</td><td>APL222045</td><td>C R Mishra</td><td>Greater Noida</td><td>SUR</td><td>2</td><td>1</td><td>2</td><td>18</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>18</td><td>APL222045</td><td>Ashish Arora</td><td>Greater Noida</td><td>SUR</td><td>1</td><td>1</td><td>1</td><td>19</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>19</td><td>APL222045</td><td>Vikash Bhardwaj</td><td>Greater Noida</td><td>NEU</td><td>1</td><td>1</td><td>1</td><td>20</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>20</td><td>APL222045</td><td>Sanjeev Kansal</td><td>Greater Noida</td><td>INFDIS</td><td>2</td><td>1</td><td>2</td><td>21</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>21</td><td>APL222045</td><td>Kamal Bhusan</td><td>Greater Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>22</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>22</td><td>APL222045</td><td>Rambir Tyagi</td><td>Greater Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>23</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>23</td><td>APL222045</td><td>Sarthak Sharma</td><td>Greater Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>24</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>24</td><td>APL222045</td><td>Shekhar Jain</td><td>Greater Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>25</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>25</td><td>APL222045</td><td>Pankaj Kumar</td><td>Noida</td><td>PEDIAT</td><td>2</td><td>1</td><td>2</td><td>26</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>26</td><td>APL222045</td><td>V Loiwal</td><td>Ghaziabad</td><td>GAS</td><td>2</td><td>2</td><td>2</td><td>27</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>27</td><td>APL222045</td><td>Sharad Gupta</td><td>Ghaziabad</td><td>SUR</td><td>1</td><td>2</td><td>1</td><td>28</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>28</td><td>APL222045</td><td>Abhishek Nagar</td><td>Ghaziabad</td><td>CONPHY</td><td>2</td><td>2</td><td>2</td><td>29</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>29</td><td>APL222045</td><td>Rahul Yakhmi </td><td>Ghaziabad</td><td>CONPHY</td><td>2</td><td>2</td><td>2</td><td>30</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>30</td><td>APL222045</td><td>Bhawna Pathak</td><td>Ghaziabad</td><td>CONPHY</td><td>1</td><td>2</td><td>1</td><td>31</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>31</td><td>APL222045</td><td>Chandrashekhar Yadav</td><td>Ghaziabad</td><td>SUR</td><td>2</td><td>2</td><td>2</td><td>32</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>32</td><td>APL222045</td><td>Anil Kumar Jain</td><td>Ghaziabad</td><td>SUR</td><td>2</td><td>2</td><td>2</td><td>33</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>33</td><td>APL222045</td><td>J Kumar</td><td>Ghaziabad</td><td>PEDIAT</td><td>2</td><td>2</td><td>2</td><td>34</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>34</td><td>APL222045</td><td>Anupam Singh</td><td>Ghaziabad</td><td>CONPHY</td><td>2</td><td>2</td><td>2</td><td>35</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>35</td><td>APL222045</td><td>Mukesh Kumar</td><td>Ghaziabad</td><td>INTENS</td><td>1</td><td>2</td><td>1</td><td>36</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>36</td><td>APL222045</td><td>Narendra Jha</td><td>Ghaziabad</td><td>GAS</td><td>1</td><td>2</td><td>1</td><td>37</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>37</td><td>APL222045</td><td>Sashi Aggarwal</td><td>Ghaziabad</td><td>INFDIS</td><td>2</td><td>2</td><td>2</td><td>38</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>38</td><td>APL222045</td><td>R K Aggarwal</td><td>Ghaziabad</td><td>CONPHY</td><td>1</td><td>2</td><td>1</td><td>39</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>39</td><td>APL222045</td><td>Ramesh</td><td>Noida</td><td>INTENS</td><td>2</td><td>1</td><td>2</td><td>40</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>40</td><td>APL222045</td><td>R K Gattani</td><td>Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>41</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>41</td><td>APL222045</td><td>Parul Issar</td><td>Greater Noida</td><td>INTENS</td><td>1</td><td>1</td><td>1</td><td>42</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>42</td><td>APL222045</td><td>Neelu Khaneja</td><td>Ghaziabad</td><td>CPHY</td><td>2</td><td>2</td><td>2</td><td>43</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>43</td><td>APL222045</td><td>Parul Goel</td><td>Ghaziabad</td><td>SUR</td><td>1</td><td>2</td><td>1</td><td>44</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>44</td><td>APL222045</td><td>Furkan</td><td>Greater Noida</td><td>CONPHY</td><td>2</td><td>1</td><td>2</td><td>45</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>45</td><td>APL222045</td><td>Akshay Chugh</td><td>Noida</td><td>CONPHY</td><td>1</td><td>1</td><td>1</td><td>46</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>46</td><td>APL222045</td><td>Punit Dilawari</td><td>Noida</td><td>INTENS</td><td>1</td><td>1</td><td>1</td><td>47</td><td>Speciality Name not Exists</td>
+		</tr>
+	</table>
+</div>

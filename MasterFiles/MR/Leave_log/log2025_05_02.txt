@@ -1,0 +1,16 @@
+Log Entry :02 May 2025 12:11:53 SF :MR0581 Leave_Id : 36272
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :02 May 2025 22:09:20 SF :MR2763 Leave_Id : 36396
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :02 May 2025 22:12:04 SF :MR2763 Leave_Id : 36396
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :02 May 2025 22:17:08 SF :MR2763 Leave_Id : 36396
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

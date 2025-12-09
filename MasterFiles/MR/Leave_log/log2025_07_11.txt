@@ -1,0 +1,8 @@
+Log Entry :11 July 2025 20:14:57 SF :MR4286 Leave_Id : 42847
+msg:Incorrect syntax near 'Sickness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :11 July 2025 20:49:28 SF :MR4286 Leave_Id : 42849
+msg:Incorrect syntax near 'Sickness'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

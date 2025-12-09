@@ -1,0 +1,23 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl_No</th><th scope="col">Employee_ID</th><th scope="col">Sample_ERP_Code</th><th scope="col">Product_Name</th><th scope="col">Pack</th><th scope="col">Sample_Rate</th><th scope="col">Despatch_Qty</th><th scope="col">Excel_Row_No</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>347</td><td>250297</td><td>FGS00014       </td><td>ANAFLAM-XP TABLETS P/S                            </td><td>STP</td><td>5.14</td><td>50</td><td>348</td><td>Employee code Not Matched</td>
+		</tr><tr class="alt">
+			<td>348</td><td>250297</td><td>FGS00015       </td><td>ANAFLAM-XPS TABLETS P/S                           </td><td>STP</td><td>9.51</td><td>50</td><td>349</td><td>Employee code Not Matched</td>
+		</tr><tr>
+			<td>349</td><td>250297</td><td>FGS00025       </td><td>FBX 40 TABLETS P/S                                </td><td>STP</td><td>11.57</td><td>75</td><td>350</td><td>Employee code Not Matched</td>
+		</tr><tr class="alt">
+			<td>350</td><td>250297</td><td>TRS00008       </td><td>ANAFLAM TH4 TABLET (SAMPLE)                       </td><td>STP</td><td>11.53</td><td>90</td><td>351</td><td>Employee code Not Matched</td>
+		</tr><tr>
+			<td>351</td><td>250297</td><td>TRS00040       </td><td>DHUP CAL TABLET (SAMPLE)                          </td><td>STP</td><td>5.9</td><td>200</td><td>352</td><td>Employee code Not Matched</td>
+		</tr><tr class="alt">
+			<td>456</td><td>621100</td><td>TRS00008       </td><td>ANAFLAM TH4 TABLET (SAMPLE)                       </td><td>STP</td><td>11.53</td><td>90</td><td>457</td><td>Employee code Not Matched</td>
+		</tr><tr>
+			<td>457</td><td>621100</td><td>TRS00040       </td><td>DHUP CAL TABLET (SAMPLE)                          </td><td>STP</td><td>5.9</td><td>200</td><td>458</td><td>Employee code Not Matched</td>
+		</tr><tr class="alt">
+			<td>458</td><td>621100</td><td>TRS00045       </td><td>C3H OA TABLET TRADE TO SAMPLE                     </td><td>STP</td><td>81.9</td><td>250</td><td>459</td><td>Employee code Not Matched</td>
+		</tr>
+	</table>
+</div>

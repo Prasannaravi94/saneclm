@@ -1,0 +1,4 @@
+Log Entry :21 May 2025 21:38:52 SF :MR1236 Leave_Id : 38113
+msg:Incorrect syntax near 'demise'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,20 @@
+Log Entry :19 May 2025 00:50:36 SF :MR2733 Leave_Id : 37777
+msg:Incorrect syntax near 'marriage'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :19 May 2025 00:52:34 SF :MR2733 Leave_Id : 37777
+msg:Incorrect syntax near the keyword 'Of'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :19 May 2025 16:30:24 SF :MR0744 Leave_Id : 37862
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :19 May 2025 17:42:55 SF :MR0744 Leave_Id : 37876
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :19 May 2025 17:43:27 SF :MR0744 Leave_Id : 37876
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,26 @@
+Log Entry :13 May 2025 11:57:24 SF :MR2763 Leave_Id : 37317
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :13 May 2025 11:58:25 SF :MR2763 Leave_Id : 37317
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :13 May 2025 12:00:30 SF :MR2763 Leave_Id : 37317
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :13 May 2025 12:02:27 SF :MR2763 Leave_Id : 37317
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :13 May 2025 13:09:30 SF :MR2763 Leave_Id : 37326
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :13 May 2025 15:04:03 SF : Leave_Id : 37331
+msg:Incorrect syntax near ')'. - Insert - Catch Exception
+-------------------------------
+Log Entry :13 May 2025 15:05:16 SF : Leave_Id : 37332
+msg:Incorrect syntax near ')'. - Insert - Catch Exception
+-------------------------------

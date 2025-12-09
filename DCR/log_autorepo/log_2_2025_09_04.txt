@@ -1,0 +1,12 @@
+Log Entry :04 September 2025 01:30:10 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [04/09/2025 01:30:07]  to  [04/09/2025 01:30:10]
+-------------------------------
+Log Entry :04 September 2025 01:30:14 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [04/09/2025 01:30:07]  to  [04/09/2025 01:30:14]
+-------------------------------
+Log Entry :04 September 2025 01:30:29 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [04/09/2025 01:30:07]  to  [04/09/2025 01:30:29]
+-------------------------------
+Log Entry :04 September 2025 01:30:33 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [04/09/2025 01:30:07]  to  [04/09/2025 01:30:33]
+-------------------------------
+Log Entry :04 September 2025 01:30:38 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [04/09/2025 01:30:07]  to  [04/09/2025 01:30:38]
+-------------------------------
+Log Entry :04 September 2025 01:31:25 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [04/09/2025 01:30:07]  to  [04/09/2025 01:31:25]
+-------------------------------

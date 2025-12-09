@@ -1,0 +1,18 @@
+Log Entry :07 February 2025 07:09:10 SF :MR0106 Leave_Id : 29585
+msg:Incorrect syntax near 'my'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :07 February 2025 07:12:37 SF :MR0106 Leave_Id : 29585
+msg:Incorrect syntax near 'my'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :07 February 2025 08:36:21 SF :MR2657 Leave_Id : 29035
+msg:Transaction (Process ID 133) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :07 February 2025 08:36:47 SF :MR2657 Leave_Id : 29035
+msg:Transaction (Process ID 64) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :07 February 2025 20:38:57 SF :MR1626 Leave_Id : 29676
+msg:Incorrect syntax near 'delivery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

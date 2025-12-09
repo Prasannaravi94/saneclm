@@ -1,0 +1,4 @@
+Log Entry :14 October 2025 08:57:33 SF :MR2806 Leave_Id : 50827
+msg:Incorrect syntax near 'Marriage'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

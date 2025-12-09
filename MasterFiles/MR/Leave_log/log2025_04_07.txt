@@ -1,0 +1,8 @@
+Log Entry :07 April 2025 17:09:20 SF :MR1649 Leave_Id : 34431
+msg:Incorrect syntax near 'Health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :07 April 2025 17:12:00 SF :MR1649 Leave_Id : 34431
+msg:Incorrect syntax near 'Health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

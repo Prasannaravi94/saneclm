@@ -1,0 +1,8 @@
+Log Entry :27 September 2025 18:43:17 SF :MR1227 Leave_Id : 49580
+msg:Incorrect syntax near 'medical'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 September 2025 19:03:50 SF :MR0315 Leave_Id : 49580
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,11 @@
+Log Entry :06 February 2025 08:20:50 SF :MR2483 Leave_Id : 29524
+msg:Incorrect syntax near ','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :06 February 2025 08:22:11 SF :MR2483 Leave_Id : 29524
+msg:Incorrect syntax near 'death'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :06 February 2025 23:02:57 SF :MR2661 Leave_Id : 28991
+msg:Transaction (Process ID 112) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

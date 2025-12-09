@@ -1,0 +1,4 @@
+Log Entry :13 March 2025 22:49:05 SF :MR2570 Leave_Id : 32536
+msg:Incorrect syntax near 'medicine'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

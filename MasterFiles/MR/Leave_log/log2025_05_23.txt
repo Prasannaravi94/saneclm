@@ -1,0 +1,26 @@
+Log Entry :23 May 2025 11:28:42 SF :MR0330 Leave_Id : 38118
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :23 May 2025 11:29:21 SF :MR0330 Leave_Id : 38118
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+The statement has been terminated. - Approve - Catch Exception
+-------------------------------
+Log Entry :23 May 2025 11:29:53 SF :MR0330 Leave_Id : 38118
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+The statement has been terminated. - Approve - Catch Exception
+-------------------------------
+Log Entry :23 May 2025 11:30:57 SF :MR0330 Leave_Id : 38118
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :23 May 2025 18:01:55 SF :MR1236 Leave_Id : 38320
+msg:Incorrect syntax near 'funeral'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 May 2025 18:04:00 SF :MR1236 Leave_Id : 38320
+msg:Incorrect syntax near 'funeral'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

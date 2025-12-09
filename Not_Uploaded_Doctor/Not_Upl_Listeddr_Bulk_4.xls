@@ -1,0 +1,307 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Listed Doctor Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory/Cluster(For DCR)</th><th scope="col" style="color:Black;background-color:Yellow;">Speciality</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col">Territory Type</th><th scope="col">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>1</td><td>ASUPBDO70</td><td>A K QASMI</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>2</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>2</td><td>ASUPBDO70</td><td>A K SAHU</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>3</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>3</td><td>ASUPBDO70</td><td>A k visvash Bangali</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>4</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>4</td><td>ASUPBDO70</td><td>AAYASHA KHAN</td><td>fatehpur 1</td><td>GP</td><td>TWICE</td><td>HQ</td><td>5</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>5</td><td>ASUPBDO70</td><td>ACHALA PANDEY</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>6</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>6</td><td>ASUPBDO70</td><td>AFREEN BEGAM</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>7</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>7</td><td>ASUPBDO70</td><td>AJEET TRIVEDI</td><td>fatehpur 2</td><td>GP</td><td>TWICE</td><td>HQ</td><td>8</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>8</td><td>ASUPBDO70</td><td>ALKA GUPTA</td><td>fatehpur 5</td><td>Gyn</td><td>TWICE</td><td>HQ</td><td>9</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>9</td><td>ASUPBDO70</td><td>ALOK DUBEY</td><td>fatehpur 3</td><td>PED</td><td>TWICE</td><td>HQ</td><td>10</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>10</td><td>ASUPBDO70</td><td>Alok Tiwari</td><td>fatehpur 6</td><td>PED</td><td>TWICE</td><td>HQ</td><td>11</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>11</td><td>ASUPBDO70</td><td>Aman patel</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>12</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>12</td><td>ASUPBDO70</td><td>AMIT MISHRA</td><td>fatehpur 5</td><td>GP</td><td>TWICE</td><td>HQ</td><td>13</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>13</td><td>ASUPBDO70</td><td>AMRAR AHAMAD</td><td>BINDKI</td><td>CP</td><td>TWICE</td><td>EX</td><td>14</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>14</td><td>ASUPBDO70</td><td>ANAND PRAKASH GUPTA</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>15</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>15</td><td>ASUPBDO70</td><td>ANIL AWASTHI</td><td>KHAJUHA</td><td>CP</td><td>TWICE</td><td>EX</td><td>16</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>16</td><td>ASUPBDO70</td><td>ANIL CHANDRA</td><td>fatehpur 5</td><td>ORTHO</td><td>TWICE</td><td>HQ</td><td>17</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>17</td><td>ASUPBDO70</td><td>ANIL SINGH CHAUHAN</td><td>BINDKI</td><td>GP</td><td>TWICE</td><td>EX</td><td>18</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>18</td><td>ASUPBDO70</td><td>Anjali Shukla</td><td>fatehpur 4</td><td>GP</td><td>TWICE</td><td>HQ</td><td>19</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>19</td><td>ASUPBDO70</td><td>Ankit Kumar</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>20</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>20</td><td>ASUPBDO70</td><td>ANOOP GUPTA</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>21</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>21</td><td>ASUPBDO70</td><td>ARCHNA MISHRA</td><td>fatehpur 2</td><td>Gyn</td><td>TWICE</td><td>HQ</td><td>22</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>22</td><td>ASUPBDO70</td><td>Ashish Sharma</td><td>fatehpur 3</td><td>PED</td><td>TWICE</td><td>HQ</td><td>23</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>23</td><td>ASUPBDO70</td><td>ASHOK GAUTAM</td><td>fatehpur 1</td><td>PED</td><td>TWICE</td><td>HQ</td><td>24</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>24</td><td>ASUPBDO70</td><td>ASHOK KUMAR</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>25</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>25</td><td>ASUPBDO70</td><td>ASHOK PATEL</td><td>fatehpur 6</td><td>CP</td><td>TWICE</td><td>HQ</td><td>26</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>26</td><td>ASUPBDO70</td><td>Ashok Srivastava</td><td>fatehpur 3</td><td>GP</td><td>TWICE</td><td>HQ</td><td>27</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>27</td><td>ASUPBDO70</td><td>ASHUTOSH PANDEY</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>28</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>28</td><td>ASUPBDO70</td><td>Asma khan</td><td>fatehpur 6</td><td>Gyn</td><td>TWICE</td><td>HQ</td><td>29</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>29</td><td>ASUPBDO70</td><td>Awadhesh Kumar</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>30</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>30</td><td>ASUPBDO70</td><td>B k tiwari</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>31</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>31</td><td>ASUPBDO70</td><td>B P SHUKLA</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>32</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>32</td><td>ASUPBDO70</td><td>B p Singh</td><td>fatehpur 2</td><td>GP</td><td>TWICE</td><td>HQ</td><td>33</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>33</td><td>ASUPBDO70</td><td>B R YADAV</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>34</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>34</td><td>ASUPBDO70</td><td>BRIJESH KUMAR</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>35</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>35</td><td>ASUPBDO70</td><td>BRIJESH TRIVEDI</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>36</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>36</td><td>ASUPBDO70</td><td>C P VERMA</td><td>fatehpur 3</td><td>CP</td><td>TWICE</td><td>HQ</td><td>37</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>37</td><td>ASUPBDO70</td><td>D k Verma</td><td>fatehpur 6</td><td>CP</td><td>TWICE</td><td>HQ</td><td>38</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>38</td><td>ASUPBDO70</td><td>DEEPAK GUPTA</td><td>fatehpur 3</td><td>CP</td><td>TWICE</td><td>HQ</td><td>39</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>39</td><td>ASUPBDO70</td><td>Devashish</td><td>fatehpur 3</td><td>CP</td><td>TWICE</td><td>HQ</td><td>40</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>40</td><td>ASUPBDO70</td><td>DHARMENDRA KUMAR</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>41</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>41</td><td>ASUPBDO70</td><td>DHARMENDRA MAURYA</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>42</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>42</td><td>ASUPBDO70</td><td>Dinesh sahu</td><td>fatehpur 6</td><td>GP</td><td>TWICE</td><td>HQ</td><td>43</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>43</td><td>ASUPBDO70</td><td>DR JAWAHAR LAL</td><td>fatehpur 6</td><td>ENT</td><td>TWICE</td><td>HQ</td><td>44</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>44</td><td>ASUPBDO70</td><td>DR R K Gupta</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>45</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>45</td><td>ASUPBDO70</td><td>Dr Rahul vishvakrma</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>46</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>46</td><td>ASUPBDO70</td><td>GAGAN SAINI</td><td>HATHGAON</td><td>CP</td><td>TWICE</td><td>EX</td><td>47</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>47</td><td>ASUPBDO70</td><td>H K SINGH</td><td>fatehpur 6</td><td>CP</td><td>TWICE</td><td>HQ</td><td>48</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>48</td><td>ASUPBDO70</td><td>HARISH CHANDRA</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>49</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>49</td><td>ASUPBDO70</td><td>Harun Rashid</td><td>fatehpur 1</td><td>GP</td><td>TWICE</td><td>HQ</td><td>50</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>50</td><td>ASUPBDO70</td><td>HEMALI GUPTA</td><td>fatehpur 3</td><td>Gyn</td><td>TWICE</td><td>HQ</td><td>51</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>51</td><td>ASUPBDO70</td><td>Imran KHAN</td><td>BINDKI</td><td>GP</td><td>TWICE</td><td>EX</td><td>52</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>52</td><td>ASUPBDO70</td><td>J K UMRAO</td><td>fatehpur 5</td><td>PED</td><td>TWICE</td><td>HQ</td><td>53</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>53</td><td>ASUPBDO70</td><td>JAGDISH NARAYAN</td><td>fatehpur 3</td><td>GP</td><td>TWICE</td><td>HQ</td><td>54</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>54</td><td>ASUPBDO70</td><td>JAHUR KHAN</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>55</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>55</td><td>ASUPBDO70</td><td>Jay Chandra Mishra</td><td>fatehpur 4</td><td>CP</td><td>TWICE</td><td>HQ</td><td>56</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>56</td><td>ASUPBDO70</td><td>Jay Chandra Mishra</td><td>fatehpur 4</td><td>CP</td><td>TWICE</td><td>HQ</td><td>57</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>57</td><td>ASUPBDO70</td><td>JITENDRA KUMAR</td><td>KHAGA</td><td>CP</td><td>TWICE</td><td>EX</td><td>58</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>58</td><td>ASUPBDO70</td><td>Jyanti sachan</td><td>BINDKI</td><td>Gyn</td><td>TWICE</td><td>EX</td><td>59</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>59</td><td>ASUPBDO70</td><td>K N SINGH</td><td>fatehpur 6</td><td>CP</td><td>TWICE</td><td>HQ</td><td>60</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>60</td><td>ASUPBDO70</td><td>K S Gupta</td><td>fatehpur 2</td><td>CP</td><td>TWICE</td><td>HQ</td><td>61</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>61</td><td>ASUPBDO70</td><td>KAILASH PATEL</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>62</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>62</td><td>ASUPBDO70</td><td>L B SINGH</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>63</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>63</td><td>ASUPBDO70</td><td>M C BAJPAI</td><td>fatehpur 1</td><td>GP</td><td>TWICE</td><td>HQ</td><td>64</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>64</td><td>ASUPBDO70</td><td>M shamim</td><td>fatehpur 1</td><td>GYN</td><td>TWICE</td><td>HQ</td><td>65</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>65</td><td>ASUPBDO70</td><td>Mahendra Singh</td><td>BINDKI</td><td>GP</td><td>TWICE</td><td>EX</td><td>66</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>66</td><td>ASUPBDO70</td><td>MEWA LAL GUPTA</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>67</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>67</td><td>ASUPBDO70</td><td>MRADUL KUMAR</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>68</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>68</td><td>ASUPBDO70</td><td>MUNNA DIXIT</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>69</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>69</td><td>ASUPBDO70</td><td>MUNNA DWIVEDI</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>70</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>70</td><td>ASUPBDO70</td><td>N A Farooqi</td><td>fatehpur 5</td><td>GP</td><td>TWICE</td><td>HQ</td><td>71</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>71</td><td>ASUPBDO70</td><td>N K PATEL</td><td>fatehpur 4</td><td>CP</td><td>TWICE</td><td>HQ</td><td>72</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>72</td><td>ASUPBDO70</td><td>N K SHUKLA</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>73</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>73</td><td>ASUPBDO70</td><td>NAVAL MISHRA</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>74</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>74</td><td>ASUPBDO70</td><td>NIRANJAN YADAV</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>75</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>75</td><td>ASUPBDO70</td><td>NITIN GUPTA</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>76</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>76</td><td>ASUPBDO70</td><td>O P SHARMA</td><td>fatehpur 4</td><td>GP</td><td>TWICE</td><td>HQ</td><td>77</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>77</td><td>ASUPBDO70</td><td>OM PRAKASH</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>78</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>78</td><td>ASUPBDO70</td><td>P B VISHWKARMA</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>79</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>79</td><td>ASUPBDO70</td><td>P K ARORA</td><td>fatehpur 2</td><td>GP</td><td>TWICE</td><td>HQ</td><td>80</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>80</td><td>ASUPBDO70</td><td>P K PANDEY</td><td>fatehpur 5</td><td>PED</td><td>TWICE</td><td>HQ</td><td>81</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>81</td><td>ASUPBDO70</td><td>P M SIDHIQUI</td><td>fatehpur 1</td><td>CP</td><td>TWICE</td><td>HQ</td><td>82</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>82</td><td>ASUPBDO70</td><td>P.K.MAURYA</td><td>fatehpur 3</td><td>GP</td><td>TWICE</td><td>HQ</td><td>83</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>83</td><td>ASUPBDO70</td><td>PANKAJ KUMAR</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>84</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>84</td><td>ASUPBDO70</td><td>PANKAJ SINGH</td><td>fatehpur 5</td><td>CP</td><td>TWICE</td><td>HQ</td><td>85</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>85</td><td>ASUPBDO70</td><td>PAWAN BAJPAI</td><td>fatehpur 4</td><td>CP</td><td>TWICE</td><td>HQ</td><td>86</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>86</td><td>ASUPBDO70</td><td>PRADEEP KUMAR</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>87</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>87</td><td>ASUPBDO70</td><td>Pratibha Gautham</td><td>fatehpur 1</td><td>GYN</td><td>TWICE</td><td>HQ</td><td>88</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>88</td><td>ASUPBDO70</td><td>R K TRIVEDI</td><td>fatehpur 1</td><td>CP</td><td>TWICE</td><td>HQ</td><td>89</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>89</td><td>ASUPBDO70</td><td>R P MAURYA</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>90</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>90</td><td>ASUPBDO70</td><td>R P MAURYA</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>91</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>91</td><td>ASUPBDO70</td><td>R P SINGH</td><td>fatehpur 2</td><td>PED</td><td>TWICE</td><td>HQ</td><td>92</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>92</td><td>ASUPBDO70</td><td>R P TRIPATHI</td><td>fatehpur 2</td><td>CP</td><td>TWICE</td><td>HQ</td><td>93</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>93</td><td>ASUPBDO70</td><td>RACHNA SAXENA</td><td>fatehpur 4</td><td>GYN</td><td>TWICE</td><td>HQ</td><td>94</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>94</td><td>ASUPBDO70</td><td>RAFI ULLA KHAN</td><td>fatehpur 2</td><td>GP</td><td>TWICE</td><td>HQ</td><td>95</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>95</td><td>ASUPBDO70</td><td>RAJ KUMAR</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>96</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>96</td><td>ASUPBDO70</td><td>RAJEEV CHAUDHARY</td><td>fatehpur 4</td><td>ENT</td><td>TWICE</td><td>HQ</td><td>97</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>97</td><td>ASUPBDO70</td><td>RAJEEV PATEL</td><td>BINDKI</td><td>GP</td><td>TWICE</td><td>EX</td><td>98</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>98</td><td>ASUPBDO70</td><td>Rajendra SINGH</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>99</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>99</td><td>ASUPBDO70</td><td>RAJESH KUMAR</td><td>BINDKI</td><td>GP</td><td>TWICE</td><td>EX</td><td>100</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>100</td><td>ASUPBDO70</td><td>RAJESH SHRIVASTAW</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>101</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>101</td><td>ASUPBDO70</td><td>Rajiv Ratan Sharma</td><td>fatehpur 3</td><td>ORTH</td><td>TWICE</td><td>HQ</td><td>102</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>102</td><td>ASUPBDO70</td><td>Raju</td><td>HATHGAON</td><td>ORTH</td><td>TWICE</td><td>EX</td><td>103</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>103</td><td>ASUPBDO70</td><td>RAM KHELAWAN</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>104</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>104</td><td>ASUPBDO70</td><td>RAM KUMAR YADAV</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>105</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>105</td><td>ASUPBDO70</td><td>RAM MOHAN TIWARI</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>106</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>106</td><td>ASUPBDO70</td><td>RAM SUMER VARMA</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>107</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>107</td><td>ASUPBDO70</td><td>RAMESH GUPTA</td><td>BINDKI</td><td>GP</td><td>TWICE</td><td>EX</td><td>108</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>108</td><td>ASUPBDO70</td><td>RAVI ANAND</td><td>fatehpur 1</td><td>GP</td><td>TWICE</td><td>HQ</td><td>109</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>109</td><td>ASUPBDO70</td><td>Ravi nath Gupta</td><td>fatehpur 5</td><td>GP</td><td>TWICE</td><td>HQ</td><td>110</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>110</td><td>ASUPBDO70</td><td>RITESH AWASTHI</td><td>fatehpur 4</td><td>S-ENT</td><td>TWICE</td><td>HQ</td><td>111</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>111</td><td>ASUPBDO70</td><td>RIYASAT ALI</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>112</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>112</td><td>ASUPBDO70</td><td>S B Verma</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>113</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>113</td><td>ASUPBDO70</td><td>S D OJHA</td><td>KHAGA</td><td>ORTH</td><td>TWICE</td><td>EX</td><td>114</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>114</td><td>ASUPBDO70</td><td>S K PANDEY</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>115</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>115</td><td>ASUPBDO70</td><td>S K SAHU</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>116</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>116</td><td>ASUPBDO70</td><td>S K SINGH</td><td>fatehpur 5</td><td>ORTH</td><td>TWICE</td><td>HQ</td><td>117</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>117</td><td>ASUPBDO70</td><td>S K UTTAM</td><td>fatehpur 6</td><td>CP</td><td>TWICE</td><td>HQ</td><td>118</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>118</td><td>ASUPBDO70</td><td>S P SHARMA</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>119</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>119</td><td>ASUPBDO70</td><td>S P SRIVASTAVA</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>120</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>120</td><td>ASUPBDO70</td><td>S S YADAW</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>121</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>121</td><td>ASUPBDO70</td><td>S. P. MAURYA</td><td>fatehpur 2</td><td>CP</td><td>TWICE</td><td>HQ</td><td>122</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>122</td><td>ASUPBDO70</td><td>Sabina Khan</td><td>BINDKI</td><td>GYN</td><td>TWICE</td><td>EX</td><td>123</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>123</td><td>ASUPBDO70</td><td>SAMEEM AHMAD</td><td>KHAGA</td><td>GP</td><td>TWICE</td><td>EX</td><td>124</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>124</td><td>ASUPBDO70</td><td>Sangita Rai</td><td>HATHGAON</td><td>GYN</td><td>TWICE</td><td>EX</td><td>125</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>125</td><td>ASUPBDO70</td><td>SANJAY VISHWASH</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>126</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>126</td><td>ASUPBDO70</td><td>SAROJ</td><td>BINDKI</td><td>GYN</td><td>TWICE</td><td>EX</td><td>127</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>127</td><td>ASUPBDO70</td><td>Sarvesh Dhar ojha</td><td>fatehpur 4</td><td>ORTH</td><td>TWICE</td><td>HQ</td><td>128</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>128</td><td>ASUPBDO70</td><td>SATISH GUPTA</td><td>BINDKI</td><td>GP</td><td>TWICE</td><td>EX</td><td>129</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>129</td><td>ASUPBDO70</td><td>Saurabh Gupta</td><td>fatehpur 6</td><td>GP</td><td>TWICE</td><td>HQ</td><td>130</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>130</td><td>ASUPBDO70</td><td>SAURABH SINGH</td><td>KHAJUHA</td><td>GP</td><td>TWICE</td><td>EX</td><td>131</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>131</td><td>ASUPBDO70</td><td>SHIV GOVIND</td><td>BINDKI</td><td>GP</td><td>TWICE</td><td>EX</td><td>132</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>132</td><td>ASUPBDO70</td><td>SHIV PRAKESH GUPTA</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>133</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>133</td><td>ASUPBDO70</td><td>SHIVAM Shukla</td><td>fatehpur 4</td><td>PED</td><td>TWICE</td><td>HQ</td><td>134</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>134</td><td>ASUPBDO70</td><td>SHIVANI mishra</td><td>fatehpur 4</td><td>GYN</td><td>TWICE</td><td>HQ</td><td>135</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>135</td><td>ASUPBDO70</td><td>SMITA SINGH</td><td>fatehpur 5</td><td>GYN</td><td>TWICE</td><td>HQ</td><td>136</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>136</td><td>ASUPBDO70</td><td>SUDHEER KUMAR</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>137</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>137</td><td>ASUPBDO70</td><td>SUMAN SRIVASTVA</td><td>BINDKI</td><td>GYN</td><td>TWICE</td><td>EX</td><td>138</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>138</td><td>ASUPBDO70</td><td>SUMIT KUMAR</td><td>fatehpur 1</td><td>GP</td><td>TWICE</td><td>HQ</td><td>139</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>139</td><td>ASUPBDO70</td><td>SURESH PATEL</td><td>CHILLA</td><td>GP</td><td>TWICE</td><td>EX</td><td>140</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>140</td><td>ASUPBDO70</td><td>T N SARKAR</td><td>fatehpur 2</td><td>GP</td><td>TWICE</td><td>HQ</td><td>141</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>141</td><td>ASUPBDO70</td><td>TASNEEM SIDHIQUI</td><td>fatehpur 1</td><td>GYN</td><td>TWICE</td><td>HQ</td><td>142</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>142</td><td>ASUPBDO70</td><td>TEK CHNADRA</td><td>NARAINI</td><td>GP</td><td>TWICE</td><td>EX</td><td>143</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>143</td><td>ASUPBDO70</td><td>UDIT NARAYAN</td><td>fatehpur 2</td><td>GP</td><td>TWICE</td><td>HQ</td><td>144</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>144</td><td>ASUPBDO70</td><td>V K CHAUDHRY</td><td>fatehpur 1</td><td>CP</td><td>TWICE</td><td>HQ</td><td>145</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>145</td><td>ASUPBDO70</td><td>V K GUPTA</td><td>fatehpur 3</td><td>GP</td><td>TWICE</td><td>HQ</td><td>146</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>146</td><td>ASUPBDO70</td><td>VED PRAKASH</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>147</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>147</td><td>ASUPBDO70</td><td>Ved prakash sahu</td><td>HATHGAON</td><td>GP</td><td>TWICE</td><td>EX</td><td>148</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>148</td><td>ASUPBDO70</td><td>VIJAY PATEL</td><td>fatehpur 6</td><td>ORTH</td><td>TWICE</td><td>HQ</td><td>149</td><td>Speciality Name not Exists/Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr>
+			<td>149</td><td>ASUPBDO70</td><td>VINAY ARORA</td><td>fatehpur 5</td><td>GP</td><td>TWICE</td><td>HQ</td><td>150</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr><tr class="alt">
+			<td>150</td><td>ASUPBDO70</td><td>Vivek Shrivastava</td><td>fatehpur 2</td><td>GP</td><td>TWICE</td><td>HQ</td><td>151</td><td>Territory Type allowed Only Numbers (1 to 4)</td>
+		</tr>
+	</table>
+</div>

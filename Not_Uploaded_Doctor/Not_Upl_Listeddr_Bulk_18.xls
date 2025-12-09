@@ -1,0 +1,43 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Listed Doctor Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory/Cluster(For DCR)</th><th scope="col" style="color:Black;background-color:Yellow;">Speciality</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>1</td><td>222132</td><td>Tanvi Gupta</td><td>Pondicherry</td><td>Gynaecologist</td><td>Super Core</td><td>2</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>2</td><td>222132</td><td>Muthamizh</td><td>Pondicherry</td><td>Gynaecologist</td><td>Super Core</td><td>3</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>3</td><td>222132</td><td>Dhivya Dharshini</td><td>Pondicherry</td><td>Gynaecologist</td><td>Super Core</td><td>4</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>6</td><td>222132</td><td>Prabavathi</td><td>Tindivanam</td><td>Gynaecologist</td><td>Super Core</td><td>7</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>7</td><td>222132</td><td>Narmadha</td><td>Karaikal</td><td>Gynaecologist</td><td>Super Core</td><td>8</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>8</td><td>222132</td><td>Kannagi</td><td>Karaikal</td><td>Gynaecologist</td><td>Super Core</td><td>9</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>9</td><td>222132</td><td>Sumathi</td><td>Karaikal</td><td>Gynaecologist</td><td>Super Core</td><td>10</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>10</td><td>222132</td><td>Arun</td><td>Karaikal</td><td>Consulting Physician</td><td>Core</td><td>11</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>11</td><td>222132</td><td>Bharathi Selvam</td><td>Chidhambaram</td><td>Consulting Physician</td><td>Core</td><td>12</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>12</td><td>222132</td><td>Manisundaram</td><td>Chidhambaram</td><td>Consulting Physician</td><td>Core</td><td>13</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>13</td><td>222132</td><td>Thillai Nayagi</td><td>Cuddalore</td><td>Gynaecologist </td><td>Super Core</td><td>14</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>14</td><td>222132</td><td>Geetha Ezhilrajan</td><td>Cuddalore</td><td>Gynaecologist</td><td>Super Core</td><td>15</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>15</td><td>222132</td><td>Kavitha S</td><td>Cuddalore</td><td>Gynaecologist</td><td>Super Core</td><td>16</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>16</td><td>222132</td><td>Lavanya</td><td>Cuddalore</td><td>Gynaecologist </td><td>Super Core</td><td>17</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>17</td><td>222132</td><td>Rajesh</td><td>Pondicherry</td><td>Gastroenterology </td><td>Core</td><td>18</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>18</td><td>222132</td><td>Balasubramaniam</td><td>Thirukkanur</td><td>General Practitioner </td><td>Core</td><td>19</td><td>Speciality Name not Exists</td>
+		</tr><tr>
+			<td>19</td><td>222132</td><td>Aishwarya</td><td>Thirukkanur</td><td>General Practitioner </td><td>Core</td><td>20</td><td>Speciality Name not Exists</td>
+		</tr><tr class="alt">
+			<td>20</td><td>222132</td><td>Senthamizh</td><td>Thirukkanur</td><td>General Practitioner </td><td>Core</td><td>21</td><td>Speciality Name not Exists</td>
+		</tr>
+	</table>
+</div>

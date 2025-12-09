@@ -1,0 +1,15 @@
+Log Entry :17 March 2025 22:05:17 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 'field'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 March 2025 22:07:10 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 'field'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 March 2025 22:09:00 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 'field'. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 March 2025 22:38:38 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 'do'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,32 @@
+Log Entry :14 June 2025 00:00:35 SF :MR1235 Leave_Id : 40321
+msg:Incorrect syntax near 'why'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 June 2025 12:36:05 SF :MGR0889 Leave_Id : 40291
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 June 2025 12:36:48 SF :MGR0889 Leave_Id : 40291
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 June 2025 12:37:30 SF :MGR0889 Leave_Id : 40291
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 June 2025 12:39:22 SF :MGR0889 Leave_Id : 40291
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 June 2025 17:20:24 SF :MR1235 Leave_Id : 40348
+msg:Incorrect syntax near 'why'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 June 2025 17:36:51 SF :MR1235 Leave_Id : 40348
+msg:Incorrect syntax near 'why'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 June 2025 17:44:57 SF :MR1235 Leave_Id : 40349
+msg:Incorrect syntax near 'why'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

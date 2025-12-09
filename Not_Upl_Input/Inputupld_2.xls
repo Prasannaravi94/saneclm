@@ -1,0 +1,9 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl_No</th><th scope="col">Employee_ID</th><th scope="col">Input_Code</th><th scope="col">Input_Name</th><th scope="col">Pack</th><th scope="col">Input_Rate</th><th scope="col">Input_Qty</th><th scope="col">Excel_Row_No</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>41</td><td>114360</td><td>GF000556       </td><td>ALAMIN SN PLACENTREX GEL ATB UNDERSHEET           </td><td>NOS</td><td>155.4</td><td>15</td><td>42</td><td>Employee ID Not Matched</td>
+		</tr>
+	</table>
+</div>

@@ -1,0 +1,4 @@
+Log Entry :30 July 2025 11:59:23 SF :MR0379 Leave_Id : 44262
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

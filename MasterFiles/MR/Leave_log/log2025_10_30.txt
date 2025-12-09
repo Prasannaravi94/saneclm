@@ -1,0 +1,28 @@
+Log Entry :30 October 2025 11:01:57 SF :MR0746 Leave_Id : 52456
+msg:Incorrect syntax near 'TREATMENT'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :30 October 2025 11:02:58 SF :MR0746 Leave_Id : 52456
+msg:Incorrect syntax near 'TREATMENT'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :30 October 2025 11:03:27 SF :MR0746 Leave_Id : 52456
+msg:Incorrect syntax near 'TREATMENT'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :30 October 2025 11:05:59 SF :MR0746 Leave_Id : 52456
+msg:Incorrect syntax near 'TREATMENT'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :30 October 2025 11:07:00 SF :MR0746 Leave_Id : 52456
+msg:Incorrect syntax near 'TREATMENT'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :30 October 2025 11:09:25 SF :MR0746 Leave_Id : 52456
+msg:Incorrect syntax near 'TREATMENT'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :30 October 2025 11:10:15 SF :MR0746 Leave_Id : 52456
+msg:Incorrect syntax near 'TREATMENT'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

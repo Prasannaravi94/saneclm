@@ -1,0 +1,8 @@
+Log Entry :01 October 2025 13:37:16 SF :MR0315 Leave_Id : 49792
+msg:Incorrect syntax near the keyword 'check'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :01 October 2025 13:38:45 SF :MR0315 Leave_Id : 49792
+msg:Incorrect syntax near 'medical'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

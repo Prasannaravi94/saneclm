@@ -1,0 +1,93 @@
+Log Entry :14 February 2025 09:16:55 SF :MGR0816 Leave_Id : 30128
+msg:Transaction (Process ID 80) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 10:10:13 SF :MR0104 Leave_Id : 29768
+msg:Transaction (Process ID 117) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 10:13:38 SF :MR2028 Leave_Id : 30276
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 10:14:37 SF :MR2028 Leave_Id : 30276
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 10:47:51 SF :MR2686 Leave_Id : 30131
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 10:56:33 SF :MR2028 Leave_Id : 30276
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 10:57:23 SF :MR2028 Leave_Id : 30276
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 10:57:59 SF :MR2028 Leave_Id : 30276
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 10:58:13 SF :MR2243 Leave_Id : 30286
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 11:10:42 SF :MGR0838 Leave_Id : 30063
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+The statement has been terminated. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 11:11:46 SF :MGR0838 Leave_Id : 30063
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+The statement has been terminated. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 11:12:18 SF :MGR0838 Leave_Id : 30063
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+The statement has been terminated. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 11:15:43 SF :MR0943 Leave_Id : 30270
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 11:16:43 SF :MR0943 Leave_Id : 30270
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 11:17:18 SF :MGR0838 Leave_Id : 30063
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 11:50:37 SF :MR2055 Leave_Id : 30292
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 11:52:05 SF :MGR0291 Leave_Id : 30085
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 14:54:19 SF :MGR0050 Leave_Id : 29766
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 14:54:51 SF :MGR0050 Leave_Id : 29766
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 14:56:05 SF :MGR0050 Leave_Id : 29766
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 21:17:23 SF :MR0687 Leave_Id : 30344
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 21:19:05 SF :MR0687 Leave_Id : 30344
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 February 2025 23:21:29 SF :MR0687 Leave_Id : 30351
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

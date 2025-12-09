@@ -1,0 +1,1157 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl_No</th><th scope="col">HQ_Code</th><th scope="col">HQ_Name</th><th scope="col">Sale_ERP_Code</th><th scope="col">Product_Name</th><th scope="col">Month</th><th scope="col">Target_Rate</th><th scope="col">Target_Qty</th><th scope="col">Target_Value</th><th scope="col">Excel_Row_No</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>30</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>31</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>63</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>64</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>98</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>99</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>133</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>134</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>162</td><td>MXBN031</td><td>MAXX BETTIAH</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>163</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>194</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>195</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>220</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>221</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>248</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>249</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>283</td><td>MXBN026</td><td>MAXX CHAPRA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>284</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>319</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>320</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>349</td><td>MXBS006</td><td>MAXX GAYA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>350</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>383</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>384</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>418</td><td>MXBS005</td><td>MAXX HAJIPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>419</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>447</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>448</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>475</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>476</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>506</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>507</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>542</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>543</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>580</td><td>MXBN036</td><td>MAXX LAHERIASARAI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>581</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>616</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>617</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>652</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>653</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>682</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>683</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>716</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>717</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>749</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>750</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>785</td><td>MXBS001</td><td>MAXX PATNA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>786</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>820</td><td>MXBN032</td><td>MAXX PURNEA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>821</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>845</td><td>MXBN030</td><td>MAXX RAXUAL</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>846</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>881</td><td>MXBN021</td><td>MAXX SAHARSA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>882</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>918</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>919</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>953</td><td>MXBN039</td><td>MAXX SITARMARHI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>954</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>987</td><td>MXBN027</td><td>MAXX SIWAN</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>988</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1019</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1020</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1038</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1039</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1065</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1066</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1090</td><td>MXBN031</td><td>MAXX BETTIAH</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1091</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1108</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1109</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1134</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1135</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1155</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1156</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1180</td><td>MXBN026</td><td>MAXX CHAPRA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1181</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1197</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1198</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1220</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1221</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1247</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1248</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1261</td><td>MXBS005</td><td>MAXX HAJIPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1262</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1279</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1280</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1306</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1307</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1328</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1329</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1356</td><td>MXBN036</td><td>MAXX LAHERIASARAI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1357</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1383</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1384</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1407</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1408</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1423</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1424</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1450</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1451</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1474</td><td>MXBS001</td><td>MAXX PATNA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1475</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1496</td><td>MXBN032</td><td>MAXX PURNEA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1497</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1523</td><td>MXBN021</td><td>MAXX SAHARSA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1524</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1551</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1552</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1572</td><td>MXBN039</td><td>MAXX SITARMARHI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1573</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1595</td><td>MXBN027</td><td>MAXX SIWAN</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>4</td><td>&nbsp;</td><td>0</td><td>0</td><td>1596</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1625</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1626</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1658</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1659</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1693</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1694</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1728</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1729</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1757</td><td>MXBN031</td><td>MAXX BETTIAH</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1758</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1789</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1790</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1815</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1816</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1843</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1844</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1878</td><td>MXBN026</td><td>MAXX CHAPRA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1879</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1914</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1915</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1944</td><td>MXBS006</td><td>MAXX GAYA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1945</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>1968</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1969</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>1978</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>1979</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2013</td><td>MXBS005</td><td>MAXX HAJIPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2014</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2042</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2043</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2070</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2071</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2101</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2102</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2137</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2138</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2175</td><td>MXBN036</td><td>MAXX LAHERIASARAI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2176</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2211</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2212</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2247</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2248</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2277</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2278</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2311</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2312</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2344</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2345</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2380</td><td>MXBS001</td><td>MAXX PATNA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2381</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2415</td><td>MXBN032</td><td>MAXX PURNEA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2416</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2440</td><td>MXBN030</td><td>MAXX RAXUAL</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2441</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2476</td><td>MXBN021</td><td>MAXX SAHARSA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2477</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2513</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2514</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2548</td><td>MXBN039</td><td>MAXX SITARMARHI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2549</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2582</td><td>MXBN027</td><td>MAXX SIWAN</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2583</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2614</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2615</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2633</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2634</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2660</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2661</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2685</td><td>MXBN031</td><td>MAXX BETTIAH</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2686</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2703</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2704</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2729</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2730</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2750</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2751</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2775</td><td>MXBN026</td><td>MAXX CHAPRA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2776</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2792</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2793</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2815</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2816</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2842</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2843</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2856</td><td>MXBS005</td><td>MAXX HAJIPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2857</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2874</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2875</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2901</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2902</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2923</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2924</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>2951</td><td>MXBN036</td><td>MAXX LAHERIASARAI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2952</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>2978</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>2979</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3002</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3003</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3018</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3019</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3045</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3046</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3069</td><td>MXBS001</td><td>MAXX PATNA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3070</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3091</td><td>MXBN032</td><td>MAXX PURNEA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3092</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3118</td><td>MXBN021</td><td>MAXX SAHARSA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3119</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3146</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3147</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3167</td><td>MXBN039</td><td>MAXX SITARMARHI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3168</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3190</td><td>MXBN027</td><td>MAXX SIWAN</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>5</td><td>&nbsp;</td><td>0</td><td>0</td><td>3191</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3220</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3221</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3253</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3254</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3288</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3289</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3323</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3324</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3352</td><td>MXBN031</td><td>MAXX BETTIAH</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3353</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3384</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3385</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3410</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3411</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3438</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3439</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3473</td><td>MXBN026</td><td>MAXX CHAPRA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3474</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3509</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3510</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3539</td><td>MXBS006</td><td>MAXX GAYA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3540</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3563</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3564</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3573</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3574</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3608</td><td>MXBS005</td><td>MAXX HAJIPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3609</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3637</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3638</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3665</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3666</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3696</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3697</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3732</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3733</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3770</td><td>MXBN036</td><td>MAXX LAHERIASARAI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3771</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3806</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3807</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3842</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3843</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3872</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3873</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3906</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3907</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>3939</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3940</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>3975</td><td>MXBS001</td><td>MAXX PATNA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>3976</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4010</td><td>MXBN032</td><td>MAXX PURNEA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4011</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4035</td><td>MXBN030</td><td>MAXX RAXUAL</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4036</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4071</td><td>MXBN021</td><td>MAXX SAHARSA</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4072</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4108</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4109</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4143</td><td>MXBN039</td><td>MAXX SITARMARHI</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4144</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4177</td><td>MXBN027</td><td>MAXX SIWAN</td><td>FS1365</td><td>PROBU ORAL SUSPENSION 5&#39;ML</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4178</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4209</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4210</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4228</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4229</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4255</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4256</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4280</td><td>MXBN031</td><td>MAXX BETTIAH</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4281</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4298</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4299</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4324</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4325</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4345</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4346</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4370</td><td>MXBN026</td><td>MAXX CHAPRA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4371</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4387</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4388</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4410</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4411</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4437</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4438</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4451</td><td>MXBS005</td><td>MAXX HAJIPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4452</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4469</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4470</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4496</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4497</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4518</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4519</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4546</td><td>MXBN036</td><td>MAXX LAHERIASARAI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4547</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4573</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4574</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4597</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4598</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4613</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4614</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4640</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4641</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4664</td><td>MXBS001</td><td>MAXX PATNA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4665</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4686</td><td>MXBN032</td><td>MAXX PURNEA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4687</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4713</td><td>MXBN021</td><td>MAXX SAHARSA</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4714</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4741</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4742</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4762</td><td>MXBN039</td><td>MAXX SITARMARHI</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4763</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4785</td><td>MXBN027</td><td>MAXX SIWAN</td><td>FT1544</td><td>VONZY 20 TABLETS 10&#39;T</td><td>6</td><td>&nbsp;</td><td>0</td><td>0</td><td>4786</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4816</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>4817</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4822</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>4823</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4823</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>4824</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4824</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>4825</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4839</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>4840</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4870</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>4871</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>4908</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>4909</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>4969</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>4970</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5030</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5031</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5038</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5039</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5095</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5096</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5158</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5159</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5211</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5212</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5212</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5213</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5213</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5214</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5218</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5219</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5238</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5239</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5265</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5266</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5266</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5267</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5406</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5407</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5427</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5428</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5471</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5472</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5506</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5507</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5535</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5536</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5674</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5675</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5800</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5801</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5801</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5802</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5890</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5891</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5900</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5901</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5901</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5902</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5902</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5903</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5912</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5913</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5914</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5915</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5915</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5916</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5916</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5917</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>5937</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>5938</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>5999</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6000</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6008</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6009</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6053</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6054</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6061</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6062</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6104</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6105</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6162</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6163</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6198</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6199</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6206</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6207</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6230</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>7</td><td>&nbsp;</td><td>0</td><td>0</td><td>6231</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6411</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6412</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6417</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6418</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6418</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6419</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6419</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6420</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6434</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6435</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6465</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6466</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6503</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6504</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6564</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6565</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6625</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6626</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6633</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6634</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6690</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6691</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6753</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6754</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6806</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6807</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6807</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6808</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6808</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6809</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6813</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6814</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6833</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6834</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>6860</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6861</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>6861</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>6862</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7001</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7002</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7022</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7023</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7066</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7067</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7101</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7102</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7130</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7131</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7269</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7270</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7395</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7396</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7396</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7397</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7485</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7486</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7495</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7496</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7496</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7497</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7497</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7498</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7507</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7508</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7509</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7510</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7510</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7511</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7511</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7512</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7532</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7533</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7594</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7595</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7603</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7604</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7648</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7649</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7656</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7657</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7699</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7700</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7757</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7758</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7793</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7794</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>7801</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7802</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>7825</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>8</td><td>&nbsp;</td><td>0</td><td>0</td><td>7826</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8006</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8007</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8012</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8013</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8013</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8014</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8014</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8015</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8029</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8030</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8060</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8061</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8098</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8099</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8159</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8160</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8220</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8221</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8228</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8229</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8285</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8286</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8348</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8349</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8401</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8402</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8402</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8403</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8403</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8404</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8408</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8409</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8428</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8429</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8455</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8456</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8456</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8457</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8596</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8597</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8617</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8618</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8661</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8662</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8696</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8697</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8725</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8726</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8864</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8865</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>8990</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8991</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>8991</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>8992</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9080</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9081</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9090</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9091</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9091</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9092</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9092</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9093</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9102</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9103</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9104</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9105</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9105</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9106</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9106</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9107</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9127</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9128</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9189</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9190</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9198</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9199</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9243</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9244</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9251</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9252</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9294</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9295</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9352</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9353</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9388</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9389</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9396</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9397</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9420</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>9</td><td>&nbsp;</td><td>0</td><td>0</td><td>9421</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9601</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9602</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9607</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9608</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9608</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9609</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9609</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9610</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9624</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9625</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9655</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9656</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9693</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9694</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9754</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9755</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9815</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9816</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9823</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9824</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9880</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9881</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9943</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9944</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9996</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9997</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>9997</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9998</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>9998</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>9999</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10003</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10004</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10023</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10024</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10050</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10051</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10051</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10052</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10191</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10192</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10212</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10213</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10256</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10257</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10291</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10292</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10320</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10321</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10459</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10460</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10585</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10586</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10586</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10587</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10675</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10676</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10685</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10686</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10686</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10687</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10687</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10688</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10697</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10698</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10699</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10700</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10700</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10701</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10701</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10702</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10722</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10723</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10784</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10785</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10793</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10794</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10838</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10839</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10846</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10847</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10889</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10890</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10947</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10948</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>10983</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10984</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>10991</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>10992</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11015</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>10</td><td>&nbsp;</td><td>0</td><td>0</td><td>11016</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11196</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11197</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11202</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11203</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11203</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11204</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11204</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11205</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11219</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11220</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11250</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11251</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11288</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11289</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11349</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11350</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11410</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11411</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11418</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11419</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11475</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11476</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11538</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11539</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11591</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11592</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11592</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11593</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11593</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11594</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11598</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11599</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11618</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11619</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11645</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11646</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11646</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11647</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11786</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11787</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11807</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11808</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11851</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11852</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>11886</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11887</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>11915</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>11916</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12054</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12055</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12180</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12181</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12181</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12182</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12270</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12271</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12280</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12281</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12281</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12282</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12282</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12283</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12292</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12293</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12294</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12295</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12295</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12296</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12296</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12297</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12317</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12318</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12379</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12380</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12388</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12389</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12433</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12434</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12441</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12442</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12484</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12485</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12542</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12543</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12578</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12579</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12586</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12587</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12610</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>11</td><td>&nbsp;</td><td>0</td><td>0</td><td>12611</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12791</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>12792</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12797</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>12798</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12798</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>12799</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12799</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>12800</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12814</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>12815</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12845</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>12846</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>12883</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>12884</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>12944</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>12945</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13005</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13006</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13013</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13014</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13070</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13071</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13133</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13134</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13186</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13187</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13187</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13188</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13188</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13189</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13193</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13194</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13213</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13214</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13240</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13241</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13241</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13242</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13381</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13382</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13402</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13403</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13446</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13447</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13481</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13482</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13510</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13511</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13649</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13650</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13775</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13776</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13776</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13777</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13865</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13866</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13875</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13876</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13876</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13877</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13877</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13878</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13887</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13888</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13889</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13890</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13890</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13891</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13891</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13892</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13912</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13913</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>13974</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13975</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>13983</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>13984</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14028</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>14029</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14036</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>14037</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14079</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>14080</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14137</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>14138</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14173</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>14174</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14181</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>14182</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14205</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>12</td><td>&nbsp;</td><td>0</td><td>0</td><td>14206</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14386</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14387</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14392</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14393</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14393</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14394</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14394</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14395</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14409</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14410</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14440</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14441</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14478</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14479</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14539</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14540</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14600</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14601</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14608</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14609</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14665</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14666</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14728</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14729</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14781</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14782</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14782</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14783</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14783</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14784</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14788</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14789</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14808</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14809</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14835</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14836</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14836</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14837</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>14976</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14977</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>14997</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>14998</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15041</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15042</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15076</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15077</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15105</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15106</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15244</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15245</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15370</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15371</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15371</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15372</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15460</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15461</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15470</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15471</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15471</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15472</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15472</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15473</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15482</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15483</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15484</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15485</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15485</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15486</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15486</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15487</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15507</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15508</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15569</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15570</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15578</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15579</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15623</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15624</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15631</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15632</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15674</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15675</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15732</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15733</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15768</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15769</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15776</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15777</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15800</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>1</td><td>&nbsp;</td><td>0</td><td>0</td><td>15801</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15981</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>15982</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15987</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>15988</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>15988</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>15989</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>15989</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>15990</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16004</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16005</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16035</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16036</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16073</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16074</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16134</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16135</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16195</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16196</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16203</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16204</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16260</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16261</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16323</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16324</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16376</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16377</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16377</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16378</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16378</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16379</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16383</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16384</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16403</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16404</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16430</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16431</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16431</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16432</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16571</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16572</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16592</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16593</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16636</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16637</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16671</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16672</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16700</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16701</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16839</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16840</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>16965</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16966</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>16966</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>16967</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17055</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17056</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17065</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17066</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17066</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17067</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17067</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17068</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17077</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17078</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17079</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17080</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17080</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17081</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17081</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17082</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17102</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17103</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17164</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17165</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17173</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17174</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17218</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17219</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17226</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17227</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17269</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17270</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17327</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17328</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17363</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17364</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17371</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17372</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17395</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>2</td><td>&nbsp;</td><td>0</td><td>0</td><td>17396</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17576</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17577</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17582</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17583</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17583</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17584</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17584</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0017</td><td>MIK 100MG INJ.</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17585</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17599</td><td>MXBS003</td><td>MAXX ARRAH</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17600</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17630</td><td>MXBS009</td><td>MAXX AURANGABAD</td><td>FI0474</td><td>ODICEF - T  INJECTION 1.125&#39;G</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17631</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17668</td><td>MXBN022</td><td>MAXX BEGUSARAI</td><td>FI0495</td><td>NEW RHUMACORT INJECTION</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17669</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17729</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17730</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17790</td><td>MXBS002</td><td>MAXX BUXER</td><td>FS1304</td><td>ENZ SYRUP 200 ML (NEW)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17791</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17798</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17799</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17855</td><td>MXBS007</td><td>MAXX DEHRI ON SONE</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17856</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17918</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FI0490</td><td>G- MERO 1GM INJ</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17919</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17971</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17972</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17972</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17973</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17973</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0019</td><td>MIK 500MG INJ.</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17974</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>17978</td><td>MXBS011</td><td>MAXX JAMUI</td><td>FI0042</td><td>ODICEF - S 750 MG INJ.</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17979</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>17998</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>17999</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18025</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18026</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18026</td><td>MXBN024</td><td>MAXX KHAGARIA</td><td>FI0008</td><td>PIPTAZONE INJ. 4.5GM</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18027</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18166</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FC0222</td><td>B- COLEN WOMAN CAPSULES 15&#39;C SALE</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18167</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18187</td><td>MXBN029</td><td>MAXX MOTIHARI</td><td>FI0508</td><td>KILBACT 1.5 GM INJECTION</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18188</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18231</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18232</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18266</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0991</td><td>RHUMACORT - TH 4 TABLET 10&#39;T (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18267</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18295</td><td>MXBS008</td><td>MAXX NAWADA</td><td>FT0002</td><td>CLANOXY 375 TABLETS (10&#39;T)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18296</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18434</td><td>MXBN023</td><td>MAXX SAMASTIPUR</td><td>FG0045</td><td>NEW RHUMACORT GEL 30GM</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18435</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18560</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18561</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18561</td><td>MXBN033</td><td>MAXX ARARIA</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18562</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18650</td><td>MXBS010</td><td>MAXX BHAGALPUR</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18651</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18660</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0938</td><td>LERZIN- M SYRUP 60&#39;ML (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18661</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18661</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18662</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18662</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FS0965</td><td>B- COLEN 40+ SYRUP 200&#39;ML SALE</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18663</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18672</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18673</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18674</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT0990</td><td>LERZIN- M TABLET 10&#39;T (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18675</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18675</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18676</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18676</td><td>MXBS004</td><td>MAXX BIHARSHARIF</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18677</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18697</td><td>MXBS002</td><td>MAXX BUXER</td><td>FT1235</td><td>GAL-LINI 600 MG TABLET 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18698</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18759</td><td>MXBS006</td><td>MAXX GAYA</td><td>FT0415</td><td>ODICEF - CV 200 MG 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18760</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18768</td><td>MXBN028</td><td>MAXX GOPALGANJ</td><td>FC0203</td><td>B- COLEN 40+ SOFT GEL 10&#39;C SALE</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18769</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18813</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FS0958</td><td>GALROL DROPS 30&#39;ML</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18814</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18821</td><td>MXBN035</td><td>MAXX KATIHAR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18822</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18864</td><td>STBN019</td><td>STAR KISHANGANJ</td><td>FS1112</td><td>GALOXIN- M SUSPENSION 60ML (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18865</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18922</td><td>MXBN037</td><td>MAXX MADHUBANI</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18923</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18958</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FS0629</td><td>B- COLEN NS DROPS 15&#39;ML</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18959</td><td> Target Rate empty</td>
+		</tr><tr class="alt">
+			<td>18966</td><td>MXBS012</td><td>MAXX MUNGER</td><td>FT1216</td><td>ODICEF - O 400 MG TABLETS 10&#39;T</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18967</td><td> Target Rate empty</td>
+		</tr><tr>
+			<td>18990</td><td>MXBN038</td><td>MAXX MUZAFFARPUR</td><td>FT0962</td><td>GALOXIN OZ TABLETS 10&#39;T (SALE)</td><td>3</td><td>&nbsp;</td><td>0</td><td>0</td><td>18991</td><td> Target Rate empty</td>
+		</tr>
+	</table>
+</div>

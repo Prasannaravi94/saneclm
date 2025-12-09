@@ -1,0 +1,15 @@
+Log Entry :24 February 2025 11:58:52 SF :MR2399 Leave_Id : 31245
+msg:Incorrect syntax near 'marriage'. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 February 2025 12:09:27 SF :MR2399 Leave_Id : 31247
+msg:Incorrect syntax near 'marriage'. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 February 2025 20:18:01 SF :MR2399 Leave_Id : 31288
+msg:Incorrect syntax near 'marriage'. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 February 2025 20:20:15 SF :MR2399 Leave_Id : 31288
+msg:Incorrect syntax near 'marriage'. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 February 2025 20:21:35 SF :MR2399 Leave_Id : 31288
+msg:Incorrect syntax near 'marriage'. - Insert - Catch Exception
+-------------------------------

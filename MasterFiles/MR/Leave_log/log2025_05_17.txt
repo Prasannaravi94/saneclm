@@ -1,0 +1,8 @@
+Log Entry :17 May 2025 08:16:00 SF :MR2520 Leave_Id : 37667
+msg:Incorrect syntax near ','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :17 May 2025 14:43:59 SF :MR4186 Leave_Id : 37712
+msg:Incorrect syntax near ',1,',sf_emp_id,Employee_Id,','.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

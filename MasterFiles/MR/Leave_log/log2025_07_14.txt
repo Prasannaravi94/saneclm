@@ -1,0 +1,16 @@
+Log Entry :14 July 2025 20:14:47 SF :MR0417 Leave_Id : 43047
+msg:Incorrect syntax near the keyword 'on'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 July 2025 20:15:19 SF :MR0417 Leave_Id : 43047
+msg:Incorrect syntax near the keyword 'on'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 July 2025 23:13:33 SF :MR1227 Leave_Id : 43069
+msg:Incorrect syntax near 'medical'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :14 July 2025 23:15:13 SF :MR1227 Leave_Id : 43069
+msg:Incorrect syntax near 'medical'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

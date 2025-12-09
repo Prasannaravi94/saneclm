@@ -1,0 +1,4 @@
+Log Entry :21 August 2025 09:11:12 SF :MR2823 Leave_Id : 46265
+msg:Incorrect syntax near 'DEATH'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

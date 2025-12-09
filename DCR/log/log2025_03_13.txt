@@ -1,0 +1,25 @@
+Log Entry :13 March 2025 21:53:01 SF :MGR0778 Call Date : 13/03/2025 00:00:00 Error on:Msl:607508
+msg:Transaction (Process ID 234) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.
+Data:{"SFCode":"MGR0778","EDate":"03/13/2025","Rem":"","STime":"2025-03-13 21:48:57","CurrDt":"03/13/2025","Wtyp":"2959","selHQ":"MR2295","SFTyp":"2","DCRType":"0","ETime":"2025-03-13T16:22:55.738Z","SysIP":"10.10.37.65","ETyp":"Mobile","FWFlg":"F","ETabs":"D,C,S,U","Msl":[{"sf":{"val":"MR2295"},"twn":{"val":31081,"txt":"JHAJJAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"607501","txt":"ANJU GARG - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MGR0778$$MR2295","txt":"SELF, AASHISH - PS - ROHTAK, "},"prd":{"val":"559~$$#744~$$#","txt":"PLACENTREX INJECTION P/S (  ), PROGUARD CAPSULES SAMPLE                         (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2295"},"twn":{"val":31081,"txt":"JHAJJAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"607502","txt":"JAYA MISHRA - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MGR0778$$MR2295","txt":"SELF, AASHISH - PS - ROHTAK, "},"prd":{"val":"560~$$#744~$$#","txt":"EVACURE-4 TABLET SAMPLE (  ), PROGUARD CAPSULES SAMPLE                         (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2295"},"twn":{"val":31081,"txt":"JHAJJAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"607503","txt":"MENNA DALAL - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MGR0778$$MR2295","txt":"SELF, AASHISH - PS - ROHTAK, "},"prd":{"val":"559~$$#723~$$#","txt":"PLACENTREX INJECTION P/S (  ), EVASTON OD 30mg (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2295"},"twn":{"val":31081,"txt":"JHAJJAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"607504","txt":"NARMADA - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MGR0778$$MR2295","txt":"SELF, AASHISH - PS - ROHTAK, "},"prd":{"val":"560~$$#559~$$#","txt":"EVACURE-4 TABLET SAMPLE (  ), PLACENTREX INJECTION P/S (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2295"},"twn":{"val":31081,"txt":"JHAJJAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"607505","txt":"SHASHI KANT JHAKHAR - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MGR0778$$MR2295","txt":"SELF, AASHISH - PS - ROHTAK, "},"prd":{"val":"744~$$#722~$$#","txt":"PROGUARD CAPSULES SAMPLE                         (  ), EVASTON OD 20mg (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2295"},"twn":{"val":31081,"txt":"JHAJJAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"607506","txt":"SHWETA PROMILA - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MGR0778$$MR2295","txt":"SELF, AASHISH - PS - ROHTAK, "},"prd":{"val":"560~$$#559~$$#","txt":"EVACURE-4 TABLET SAMPLE (  ), PLACENTREX INJECTION P/S (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2295"},"twn":{"val":31081,"txt":"JHAJJAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"607507","txt":"SUSHILA DHANKAR - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MGR0778$$MR2295","txt":"SELF, AASHISH - PS - ROHTAK, "},"prd":{"val":"559~$$#744~$$#","txt":"PLACENTREX INJECTION P/S (  ), PROGUARD CAPSULES SAMPLE                         (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}},{"sf":{"val":"MR2295"},"twn":{"val":31081,"txt":"JHAJJAR"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"cus":{"val":"607508","txt":"SUSHILA GULIA - GYN"},"pob":{"val":"","txt":""},"jw":{"val":"MGR0778$$MR2295","txt":"SELF, AASHISH - PS - ROHTAK, "},"prd":{"val":"744~$$#560~$$#","txt":"PROGUARD CAPSULES SAMPLE                         (  ), EVACURE-4 TABLET SAMPLE (  ), "},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""}}],"Chm":[],"Stk":[],"Hos":[],"Udr":[]}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:TryConsumeMetaData(0,0)
+:get_MetaData(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:RunExecuteReader(0,0)
+:ExecuteReader(0,0)
+:ExecuteDbDataReader(0,0)
+:System.Data.IDbCommand.ExecuteReader(0,0)
+:FillInternal(0,0)
+:Fill(0,0)
+:Fill(0,0)
+D:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_DataTableWithParam(274,25)
+D:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:getEntryDt(400,21)
+D:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:GetDCRDtDet(471,21)
+D:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:GetDCRDtDet(48,21)
+d:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(498,17)
+----------------------------------------------------------------------------------------------------------

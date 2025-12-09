@@ -1,0 +1,27 @@
+Log Entry :21 January 2025 00:28:18 SF :MR1218 Leave_Id : 28223
+msg:Incorrect syntax near 'routine'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :21 January 2025 08:34:19 SF :MR0676 Leave_Id : 28238
+msg:Incorrect syntax near 'informing'. - Insert - Catch Exception
+-------------------------------
+Log Entry :21 January 2025 08:36:21 SF :MR0676 Leave_Id : 28238
+msg:Incorrect syntax near 'informing'. - Insert - Catch Exception
+-------------------------------
+Log Entry :21 January 2025 08:59:13 SF :MR2835 Leave_Id : 28067
+msg:Transaction (Process ID 103) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :21 January 2025 10:00:42 SF :MR2472 Leave_Id : 28240
+msg:Transaction (Process ID 96) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :21 January 2025 10:00:55 SF :MR2472 Leave_Id : 28240
+msg:Transaction (Process ID 96) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :21 January 2025 12:19:25 SF :MR1218 Leave_Id : 28286
+msg:Incorrect syntax near 'routine'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :21 January 2025 15:02:09 SF :MR1218 Leave_Id : 28299
+msg:Incorrect syntax near 'routine'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

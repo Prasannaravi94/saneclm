@@ -1,0 +1,9 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl_No</th><th scope="col">Employee_ID</th><th scope="col">Sample_ERP_Code</th><th scope="col">Product_Name</th><th scope="col">Pack</th><th scope="col">Sample_Rate</th><th scope="col">Despatch_Qty</th><th scope="col">Excel_Row_No</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>401</td><td>621134</td><td>TRS00033       </td><td>SIOCARE CAPSULE (SAMPLE)                          </td><td>STP</td><td>18.32</td><td>-30</td><td>402</td><td>Sample rate Allowed Only Number/Despatch Qty Allowed Only Number</td>
+		</tr>
+	</table>
+</div>

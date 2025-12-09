@@ -1,0 +1,8 @@
+Log Entry :28 July 2025 09:15:06 SF :MGR0668 Leave_Id : 44057
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :28 July 2025 09:15:40 SF :MGR0668 Leave_Id : 44057
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------

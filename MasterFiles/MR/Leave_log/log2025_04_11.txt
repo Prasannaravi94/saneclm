@@ -1,0 +1,8 @@
+Log Entry :11 April 2025 18:58:45 SF :MR2512 Leave_Id : 34712
+msg:Incorrect syntax near 'son'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :11 April 2025 19:03:41 SF :MR2512 Leave_Id : 34714
+msg:Incorrect syntax near 'son'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,97 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="grdPrimary" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl_No</th><th scope="col">Employee_ID</th><th scope="col">Input_Code</th><th scope="col">Input_Name</th><th scope="col">Pack</th><th scope="col">Input_Rate</th><th scope="col">Input_Qty</th><th scope="col">Excel_Row_No</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>231</td><td>M36084</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>232</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>232</td><td>M36084</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>233</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>233</td><td>M36084</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>234</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>234</td><td>M36084</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>235</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>235</td><td>M36084</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>236</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>366</td><td>M36083</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>367</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>367</td><td>M36083</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>368</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>368</td><td>M36083</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>369</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>369</td><td>M36083</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>370</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>370</td><td>M36083</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>371</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>466</td><td>M35028</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>467</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>467</td><td>M35028</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>468</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>468</td><td>M35028</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>469</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>469</td><td>M35028</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>470</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>470</td><td>M35028</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>471</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>476</td><td>M32008</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>477</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>477</td><td>M32008</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>478</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>478</td><td>M32008</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>479</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>479</td><td>M32008</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>480</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>480</td><td>M32008</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>481</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>966</td><td>M37054</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>967</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>967</td><td>M37054</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>968</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>968</td><td>M37054</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>969</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>969</td><td>M37054</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>970</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>970</td><td>M37054</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>971</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1146</td><td>M40034</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>1147</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1147</td><td>M40034</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>1148</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1148</td><td>M40034</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>1149</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1149</td><td>M40034</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>1150</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1150</td><td>M40034</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>1151</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1751</td><td>M38138</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>1752</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1752</td><td>M38138</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>1753</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1753</td><td>M38138</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>1754</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1754</td><td>M38138</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>1755</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1755</td><td>M38138</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>1756</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1756</td><td>M38080</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>1757</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1757</td><td>M38080</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>1758</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1758</td><td>M38080</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>1759</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1759</td><td>M38080</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>1760</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1760</td><td>M38080</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>1761</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1771</td><td>M39072</td><td>GF000570       </td><td>CYP L PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>1772</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1772</td><td>M39072</td><td>GF000571       </td><td>VERBET PERFUME KIT SET OF 2 X 20 ML               </td><td>NOS</td><td>156.94</td><td>10</td><td>1773</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1773</td><td>M39072</td><td>GF000572       </td><td>PLACENTREX CREAM PERFUME KIT SET OF 2 X 20 ML     </td><td>NOS</td><td>156.94</td><td>10</td><td>1774</td><td>Employee ID Not Matched</td>
+		</tr><tr class="alt">
+			<td>1774</td><td>M39072</td><td>GF000573       </td><td>ADLIV PERFUME KIT SET OF 2 X 20 ML                </td><td>NOS</td><td>156.94</td><td>10</td><td>1775</td><td>Employee ID Not Matched</td>
+		</tr><tr>
+			<td>1775</td><td>M39072</td><td>GF000574       </td><td>SIOPLEX-L PERFUME KIT SET OF 2 X 20 ML            </td><td>NOS</td><td>156.94</td><td>10</td><td>1776</td><td>Employee ID Not Matched</td>
+		</tr>
+	</table>
+</div>

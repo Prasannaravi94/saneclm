@@ -1,0 +1,4 @@
+Log Entry :26 October 2025 17:19:18 SF :MR2445 Leave_Id : 52047
+msg:Incorrect syntax near the keyword 'On'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,9 @@
+Log Entry :28 May 2025 22:39:22 SF :MR1239 Leave_Id : 38842
+msg:Incorrect syntax near 'Leave'. - Insert - Catch Exception
+-------------------------------
+Log Entry :28 May 2025 22:41:47 SF :MR1239 Leave_Id : 38843
+msg:Incorrect syntax near 'Leave'. - Insert - Catch Exception
+-------------------------------
+Log Entry :28 May 2025 22:59:34 SF :MR1239 Leave_Id : 38850
+msg:Incorrect syntax near 'Leave'. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,63 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Listed Doctor Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory/Cluster(For DCR)</th><th scope="col" style="color:Black;background-color:Yellow;">Speciality</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col">Territory Type</th><th scope="col">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>1</td><td>ALBCHPS7</td><td>ASHA GOYAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>2</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>2</td><td>ALBCHPS7</td><td>DAIZY SOOD</td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>3</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>3</td><td>ALBCHPS7</td><td>DIMPLE SINGLA </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>4</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>4</td><td>ALBCHPS7</td><td>HARSHA MITTAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>5</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>5</td><td>ALBCHPS7</td><td>JAGRITI SOOD </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>6</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>6</td><td>ALBCHPS7</td><td>MANISHA AGGARWAL</td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>7</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>7</td><td>ALBCHPS7</td><td>MEENAKSHI GOYAL</td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>8</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>8</td><td>ALBCHPS7</td><td>MONIKA GARG </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>9</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>9</td><td>ALBCHPS7</td><td>NEELU KAURA </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>10</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>10</td><td>ALBCHPS7</td><td>NEERAJ BHAGAT </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>11</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>11</td><td>ALBCHPS7</td><td>PAMELA AGGARWAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>12</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>12</td><td>ALBCHPS7</td><td>PARMINDER JOHAL</td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>13</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>13</td><td>ALBCHPS7</td><td>PRABHA MITTAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>14</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>14</td><td>ALBCHPS7</td><td>RAJNI SINGAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>15</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>15</td><td>ALBCHPS7</td><td>RANI BANSAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>16</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>16</td><td>ALBCHPS7</td><td>RANPINDER KAUR SIDHU </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>17</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>17</td><td>ALBCHPS7</td><td>REENA VIJAN </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>18</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>18</td><td>ALBCHPS7</td><td>RITU MITTAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>19</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>19</td><td>ALBCHPS7</td><td>RUPINDER DHALIWAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>20</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>20</td><td>ALBCHPS7</td><td>SARITA GARG </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>21</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>21</td><td>ALBCHPS7</td><td>SARUCHI BANSAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>22</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>22</td><td>ALBCHPS7</td><td>SHASHI MITTAL</td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>23</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>23</td><td>ALBCHPS7</td><td>SHEENU GOYAL </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>24</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>24</td><td>ALBCHPS7</td><td>SIMRAT KAUR KHOSA</td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>25</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>25</td><td>ALBCHPS7</td><td>SUNITA KAURA </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>26</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>26</td><td>ALBCHPS7</td><td>VINESH GUPTA </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>27</td><td>Category Name not Exists</td>
+		</tr><tr>
+			<td>27</td><td>ALBCHPS7</td><td>RAMINDER AULAKH </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>28</td><td>Category Name not Exists</td>
+		</tr><tr class="alt">
+			<td>28</td><td>ALBCHPS7</td><td>VINEE BAGAI </td><td>MOGA</td><td>Gynaecologists</td><td>THIRCE</td><td>1</td><td>29</td><td>Category Name not Exists</td>
+		</tr>
+	</table>
+</div>

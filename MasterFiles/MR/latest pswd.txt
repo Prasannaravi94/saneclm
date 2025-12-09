@@ -1,0 +1,247 @@
+14_01_2020_17_38_22akshya
+
+reshmi      kLdI_pAb7ap-oz
+kavitha	Gazi8R-c8uzlZl
+priya	wef8udUGothoF?
+Indhu	6EQ9$0A=RiXaYo
+Santhosh	5akabR_SewrExU
+ps      thA-R0th=4ezlWr
+Preeti          kuhe-R6?otO-IY
+
+ For Remote :- 85.195.87.22:33892
+For SQL:-     85.195.87.22,10433
+
+Your operating system: Windows 2016
+
+IP: 37.61.218.26
+
+
+remoteg2018
+7rasEgA*enAz
+
+
+sa
+S!awemedAm3@uP
+
+==========================
+http://www.javascriptobfuscator.com/Javascript-Obfuscator.aspx
+ftpuser2018
+6UStufrE$hAn
+
+/s9789033008ssspmcsaneforce
+============================================
+
+Your operating system: Windows Server 2012 R2
+
+RDP IP: 146.0.227.202
+RDP Username: remoteg2017
+RDP Password: D*ThUbrechA5ra
+
+
+sa
+fUvuD2veDReTh!
+
+
+
+FTP
+ftpserverg2017
+Pe4RUxaca=Ec
+
+======================
+New German
+-----------------
+
+Primary IP
+--------------
+IP: 85.195.87.22
+
+Remote
+-----------
+User: AdminG2017
+pwd: ieg9pienuuHojei7
+
+SQL
+--------
+sa
+!A#8wrAtreWamEK#
+
+FTP
+-------
+ftpserverg2012
+suSPuS6*traPuC
+s9789033008ssspmcsaneforce
+
+
+New France - Server 
+----------------------------
+
+IP:-   134.119.220.250
+
+SQL
+sa
+kiYep0-?eprlWR
+
+&&j<iLstMonth.Count
+
+MR Distance(FDC)
+=========
+select distinct * from(
+select D.sf_code,division_name,sf_emp_id,sf_hq,'1' ord,
+(select sf_HQ from mas_salesforce where sf_code=from_code)from_code ,
+(select alias_name from mas_territory_creation where territory_code=to_code) to_code,
+(select case when Territory_Cat=1 then 'HQ' else case when territory_cat=2 then 'EX' else case when territory_cat=3 then 'OS' else case when territory_cat='4' then 'OS-EX' end end end end from mas_territory_creation where territory_code=to_code) cat,
+Distance_In_Kms from mas_distance_fixation D inner join mas_division DV on D.division_code=DV.division_code
+inner join mas_salesforce SF on SF.sf_code=D.sf_code
+where SF.Division_Code='10,' and D.sf_code like 'MR%' and from_code like 'MR%' 
+union all
+select D.sf_code,division_name,sf_emp_id,sf_hq,'2' ord,
+(select alias_name from mas_territory_creation where cast(territory_code as varchar)=from_code) from_code,
+(select alias_name from mas_territory_creation where territory_code=to_code)to_code,
+(select case when Territory_Cat=1 then 'HQ' else case when territory_cat=2 then 'EX' else case when territory_cat=3 then 'OS' else case when territory_cat='4' then 'OS-EX' end end end end from mas_territory_creation where territory_code=to_code) cat,
+Distance_In_Kms from mas_distance_fixation D inner join mas_division DV on D.division_code=DV.division_code
+inner join mas_salesforce SF on SF.sf_code=D.sf_code
+9962160880
+where SF.Division_Code='10,' and D.sf_code like 'MR%' and from_code not like 'MR%') as d
+order by sf_Code,ord
+
+
+
+MGR Distance(FDC)
+==========
+select distinct division_name,sf_emp_id,sf_hq,
+concat((select sf_hq from mas_salesforce where sf_code=from_code),'',
+(select alias_name from mas_territory_creation where cast(territory_code as varchar)=from_code))fmr1,
+concat((select sf_hq from mas_salesforce where sf_code=to_code),'',
+(select alias_name from mas_territory_creation where cast(territory_code as varchar)=To_Code))tmr1,
+(select case when Territory_Cat=1 then 'HQ' else case when territory_cat=2 then 'EX' else case when territory_cat=3 then 'OS' else case when territory_cat='4' then 'OS-EX' end end end end from mas_territory_creation where cast(territory_code as varchar)=to_code) cat,
+distance_in_kms from mas_distance_fixation D
+inner join mas_division DV on D.division_code=DV.division_code
+inner join mas_salesforce SF on SF.sf_code=D.sf_code
+ where SF.division_code='10,' and D.sf_Code like '%MGR%' and distance_in_kms>0
+ order by sf_emp_id
+
+
+
+========================
+
+
+select * from mas_salesforce where usrdfd_username='MKLMR5'
+
+select * from trans_expense_head where sf_code='MR3365'
+
+select * from salesforce_vacant where sf_code='MR3365'
+
+select * from mas_salesforce where sf_code='MR3365'
+
+select * from dcrmain_trans where sf_code='MR3365'
+update mas_salesforce set sf_tp_dcr_Active_dt='2019-04-05 00:00:00.000' where sf_code='MR3365'
+
+
+
+select distinct b.Sf_Code,b.Sf_Name, b.Sf_HQ, b.sf_Designation_Short_Name   from mas_listeddr a, Mas_Salesforce b,Mas_Salesforce_AM c  where c.LstDr_AM = 'admin' and  a.Sf_Code = b.Sf_Code and b.Sf_Code=c.Sf_Code and a.ListedDr_Active_Flag = 2 and  a.Division_code in('2
+ select distinct b.Sf_Code,b.Sf_Name, b.Sf_HQ, b.sf_Designation_Short_Name   from mas_listeddr a, Mas_Salesforce b,Mas_Salesforce_AM c  where c.LstDr_AM = 'admin' and  a.Sf_Code = b.Sf_Code and b.Sf_Code=c.Sf_Code and a.ListedDr_Active_Flag = 2 and  a.Division_code in('2
+
+--)UPDATE [Mas_Salesforce] set [Last_TP_Date] = @1  WHERE [Sf_Code]=
+
+ select distinct b.Sf_Code,b.Sf_Name, b.Sf_HQ, b.sf_Designation_Short_Name   from mas_listeddr a, Mas_Salesforce b,Mas_Salesforce_AM c  where c.LstDr_AM = 'admin' and  a.Sf_Code = b.Sf_Code and b.Sf_Code=c.Sf_Code and a.ListedDr_Active_Flag = 2 and  a.Division_code in('2
+
+  select Sf_Code into #tmps from mas_salesforce where Division_Code=@div_Code+','  and sf_status=0 and sf_code not in(      
+  select distinct sf_code from(select Sf_Code, Sf_Name, max(Log_In)dt from login_details       
+   where  convert(date,log_in,103) between convert(date,@iFrom,103) and convert(date,@iTo,103) group by Sf_Code, Sf_Name, Log_In)mai
+
+
+
+
+
+
+
+
+
+Select SS_Head_Sl_No from Trans_SS_Entry_Detail_Value
+where SS_Head_Sl_No IN (Select SS_Head_Sl_No from Trans_SS_Entry_Head
+where Stockiest_Code='11037'
+AND Month='5'
+AND Year='2019')
+
+Select SS_Head_Sl_No from Trans_SS_Entry_Detail
+where SS_Head_Sl_No IN (Select SS_Head_Sl_No from Trans_SS_Entry_Head
+where Stockiest_Code='11037'
+AND Month='5'
+AND Year='2019')
+
+Select SS_Head_Sl_No from Trans_SS_Entry_Head
+where Stockiest_Code='11037'
+AND Month='5'
+AND Year='2019'
+
+
+
+
+--Delete from Trans_SS_Entry_Detail_Value
+--where SS_Head_Sl_No IN (Select SS_Head_Sl_No from Trans_SS_Entry_Head
+--where Stockiest_Code='11037'
+--AND Month='5'
+--AND Year='2019')
+
+--Delete from Trans_SS_Entry_Detail
+--where SS_Head_Sl_No IN (Select SS_Head_Sl_No from Trans_SS_Entry_Head
+--where Stockiest_Code='11037'
+--AND Month='5'
+--AND Year='2019')
+
+--Delete from Trans_SS_Entry_Head
+--where Stockiest_Code='11037'
+--AND Month='5'
+--AND Year='2019'
+
+
+
+
+DECLARE @StartDate  DATETIME,
+        @EndDate    DATETIME;
+
+--SELECT   @StartDate = '20110501'        
+--        ,@EndDate   = '20110801';
+
+
+		select @StartDate =convert(datetime,cast((left('May 2018',3)+' 01 '+right('May 2018',4)) as varchar))
+		select @EndDate =convert(datetime,cast((left('jul 2019',3)+' 01 '+right('jul 2019',4)) as varchar))
+
+--SELECT  DATENAME(MONTH, DATEADD(MONTH, x.number, @StartDate)) AS MonthName
+select * from (SELECT  DATEpart(yyyy, DATEADD(MONTH, x.number, @StartDate)) AS yr,DATEpart(mm, DATEADD(MONTH, x.number, @StartDate)) AS mnth
+FROM    master.dbo.spt_values x
+WHERE   x.type = 'P'        
+AND     x.number <= DATEDIFF(MONTH, @StartDate, @EndDate)) as dd where mnth=1 and yr=2019;
+
+================================================================
+Product_code update in doctor_master
+
+;with cte as(
+select * from (
+SELECT  listeddr_code,STUFF((SELECT ',' + CAST(C.Product_code AS VARCHAR(500)) [text()]
+                 FROM Map_LstDrs_Product C inner join mas_listeddr M on C.listeddr_code=M.listeddrcode 
+                  WHERE C.listeddr_code = t.listeddr_code order by C.Product_Priority
+                  FOR XML PATH(''), TYPE)
+                .value('.','NVARCHAR(MAX)'),1,1,'') Product
+        FROM Map_LstDrs_Product t 
+
+        GROUP BY listeddr_code) as dd)
+UPDATE t2
+  SET t2.Map_ListedDr_Products = t1.Product
+  FROM cte AS t1
+  INNER JOIN mas_listeddr AS t2
+  ON t1.listeddr_code = t2.listeddrcode
+
+18th jan
+22 to 25 jan
+15th feb
+
+=======================
+
+sankpi seperate logic 0014812
+tpsetupbsdchk
+if ((@callType='START-END' or @callType='S-END') )--and @sf_code like 'MR%')
+
+
+Daily_activity_summ_MGR
+http://sanclm.info/MasterFiles/Dashboard_Menu.aspx?sfcode=admin&cMnth=4&cYr=2019&div_code=2&sf_type=3

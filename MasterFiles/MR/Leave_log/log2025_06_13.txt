@@ -1,0 +1,12 @@
+Log Entry :13 June 2025 23:52:46 SF :MR1235 Leave_Id : 40321
+msg:Incorrect syntax near 'why'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :13 June 2025 23:54:32 SF :MR1235 Leave_Id : 40321
+msg:Incorrect syntax near 'why'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :13 June 2025 23:57:41 SF :MR1235 Leave_Id : 40321
+msg:Incorrect syntax near 'why'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

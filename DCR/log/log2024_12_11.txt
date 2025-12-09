@@ -1,0 +1,18 @@
+Log Entry :11 December 2024 12:05:47 SF :MR0340 Call Date : 11/12/2024 00:00:00 Error on:
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user.
+Data:{"SFCode":"MR0340","EDate":"12/11/2024","Rem":"Taken transit to LAHERIASARAI from PATNA","Wtyp":"2666","STime":"2024-12-11 12:03:54","CurrDt":"12/11/2024","SFTyp":"1","DCRType":"0","ETime":"2024-12-11T06:35:19.127Z","SysIP":"152.59.144.49","ETyp":"Mobile","FWFlg":"N","ETabs":"R"}
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:deleteEntryTemp(196,21)
+D:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:deleteEntryTemp(279,21)
+d:\websites\pmcsoftlimited\saneclm.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(402,17)
+----------------------------------------------------------------------------------------------------------

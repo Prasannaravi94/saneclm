@@ -1,0 +1,8 @@
+Log Entry :07 August 2025 22:54:24 SF :MR0457 Leave_Id : 45135
+msg:Incorrect syntax near 'funeral'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :07 August 2025 22:55:43 SF :MR0457 Leave_Id : 45135
+msg:Incorrect syntax near 'funeral'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

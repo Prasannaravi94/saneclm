@@ -1,0 +1,19 @@
+Log Entry :19 August 2025 08:11:34 SF :MR2823 Leave_Id : 46037
+msg:Incorrect syntax near 'DEATH'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :19 August 2025 09:00:42 SF :MR1381 Leave_Id : 46045
+msg:Incorrect syntax near 'suffering'. - Insert - Catch Exception
+-------------------------------
+Log Entry :19 August 2025 09:02:49 SF :MR1381 Leave_Id : 46045
+msg:Incorrect syntax near 'unable'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :19 August 2025 10:06:45 SF :MR2827 Leave_Id : 46061
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :19 August 2025 23:06:17 SF :MR2823 Leave_Id : 46145
+msg:Incorrect syntax near 'DEATH'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

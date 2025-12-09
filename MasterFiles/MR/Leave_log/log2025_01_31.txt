@@ -1,0 +1,7 @@
+Log Entry :31 January 2025 08:28:00 SF :MGR0107 Leave_Id : 
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :31 January 2025 10:01:21 SF :MR1024 Leave_Id : 29048
+msg:Transaction (Process ID 170) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

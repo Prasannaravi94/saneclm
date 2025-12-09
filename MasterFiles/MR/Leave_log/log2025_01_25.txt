@@ -1,0 +1,15 @@
+Log Entry :25 January 2025 11:26:10 SF :MR2610 Leave_Id : 28682
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :25 January 2025 11:26:39 SF :MR2610 Leave_Id : 28682
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :25 January 2025 11:28:20 SF :MR2610 Leave_Id : 28682
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :25 January 2025 19:41:59 SF :MR2742 Leave_Id : 28702
+msg:Transaction (Process ID 60) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Insert - Catch Exception
+-------------------------------

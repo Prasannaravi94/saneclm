@@ -1,0 +1,157 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Listed Doctor Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory/Cluster(For DCR)</th><th scope="col" style="color:Black;background-color:Yellow;">Speciality</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>1</td><td>INSTNABDMM1</td><td>TULSI MEDICARE</td><td>VIYASARPADI</td><td>Others</td><td>B</td><td>2</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>2</td><td>INSTNABDMM1</td><td>SHIVAM REMEDIES </td><td>VIRUGAMBAKKAM</td><td>Others</td><td>B</td><td>3</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>3</td><td>INSTNABDMM1</td><td>PADMAVATI DISTRIBUTIOR </td><td>MANALI</td><td>Others</td><td>B</td><td>4</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>4</td><td>INSTNABDMM1</td><td>GURUDEV AGENCIES</td><td>PURASAIWAKAM</td><td>Others</td><td>B</td><td>5</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>5</td><td>INSTNABDMM1</td><td>TNMSCL MD</td><td>EGMORE</td><td>Others</td><td>B</td><td>6</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>6</td><td>INSTNABDMM1</td><td>RAJIV GANDHI MEDICAL COLLEGE PURCHASE</td><td>CENTRAL</td><td>Others</td><td>B</td><td>7</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>7</td><td>INSTNABDMM1</td><td>STANLEY  MEDICAL COLLEGE PURCHASE</td><td>WASHERMENPET</td><td>Others</td><td>B</td><td>8</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>8</td><td>INSTNABDMM1</td><td>KMC MEDICAL COLLEGE PURCHASE</td><td>KILPAUK</td><td>Others</td><td>B</td><td>9</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>9</td><td>INSTNABDMM1</td><td>ROYAPETH HOSPITAL PURCHASE</td><td>ROYAPET</td><td>Others</td><td>B</td><td>10</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>10</td><td>INSTNABDMM1</td><td>OMANDUR COLLEGE PURCHASE</td><td>ANNA SALAI</td><td>Others</td><td>B</td><td>11</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>11</td><td>INSTNABDMM1</td><td>OMANDUR HOSPITAL PURCHASE</td><td>ANNA SALAI</td><td>Others</td><td>B</td><td>12</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>12</td><td>INSTNABDMM1</td><td>ICH HOSPITAL PURCHASE</td><td>EGMORE</td><td>Others</td><td>B</td><td>13</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>13</td><td>INSTNABDMM1</td><td>IOG HOSPITAL PURCHASE</td><td>EGMORE</td><td>Others</td><td>B</td><td>14</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>14</td><td>INSTNABDMM1</td><td>POLICE HOSPITAL PURCHASE</td><td>EGMORE</td><td>Others</td><td>B</td><td>15</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>15</td><td>INSTNABDMM1</td><td>ESIC PURCHASE MANAGER</td><td>KK NAGAR</td><td>Others</td><td>B</td><td>16</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>16</td><td>INSTNABDMM1</td><td>ESIS PURCHASE</td><td>AYNAVARM</td><td>Others</td><td>B</td><td>17</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>17</td><td>INSTNABDMM1</td><td>RAILWAYS HOSPITAL PURCHASE</td><td>PERAMBHUR</td><td>Others</td><td>B</td><td>18</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>18</td><td>INSTNABDMM1</td><td>ICF PURCHASE</td><td>ICF</td><td>Others</td><td>B</td><td>19</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>19</td><td>INSTNABDMM1</td><td>ARMY PURCHASE</td><td>GUINDY</td><td>Others</td><td>B</td><td>20</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>20</td><td>INSTNABDMM1</td><td>RAINBOW HOSPITAL STORE MANAGER</td><td>GUINDY</td><td>Others</td><td>B</td><td>21</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>21</td><td>INSTNABDMM1</td><td>BE WELL HOSPITAL  STORE MANAGER</td><td>T NAGAR</td><td>Others</td><td>B</td><td>22</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>22</td><td>INSTNABDMM1</td><td>MEDWAY  STORE MANAGER</td><td>KODAMBAKKAM</td><td>Others</td><td>B</td><td>23</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>23</td><td>INSTNABDMM1</td><td>VENKATESWARA HOSPITAL PURCHASE</td><td>SAIDAPET</td><td>Others</td><td>B</td><td>24</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>24</td><td>INSTNABDMM1</td><td>GERICARE STORE MANAGER</td><td>T NAGAR</td><td>Others</td><td>B</td><td>25</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>25</td><td>INSTNABDMM1</td><td>PUBLIC HEALTH CENTRE STORE MANAGER</td><td>WEST MAMBALAM</td><td>Others</td><td>B</td><td>26</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>26</td><td>INSTNABDMM1</td><td>SRUSHTI HOSPITAL STORE MANAGER</td><td>RAMAPURAM</td><td>Others</td><td>B</td><td>27</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>27</td><td>INSTNABDMM1</td><td>SRM MEDICAL COLLEGE STORE MANAGER</td><td>RAMAPURAM</td><td>Others</td><td>B</td><td>28</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>28</td><td>INSTNABDMM1</td><td>STEDFORD HOSPITAL STORE MANAGER</td><td>AMBHATHUR</td><td>Others</td><td>B</td><td>29</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>29</td><td>INSTNABDMM1</td><td>MMS STORE MANAGER</td><td>AMBHATHUR</td><td>Others</td><td>B</td><td>30</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>30</td><td>INSTNABDMM1</td><td>ESVEE HOSPITAL  STORE MANAGER</td><td>AMBHATHUR</td><td>Others</td><td>B</td><td>31</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>31</td><td>INSTNABDMM1</td><td>A4 STORE MANAGER</td><td>VALASARAVAKKAM</td><td>Others</td><td>B</td><td>32</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>32</td><td>INSTNABDMM1</td><td>VENKATESWARA MEDCITY STORE MANAGER</td><td>KARONADAI</td><td>Others</td><td>B</td><td>33</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>33</td><td>INSTNABDMM1</td><td>ATLANTIS HOSPITAL PURCHASE</td><td>T NAGAR</td><td>Others</td><td>B</td><td>34</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>34</td><td>INSTNABDMM1</td><td>VS HOSPITAL  PURCHASE MANAGER</td><td>CHETPET</td><td>Others</td><td>B</td><td>35</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>35</td><td>INSTNABDMM1</td><td>PRASHANT  HOSPITAL STORE MANAGER</td><td>CHETPET</td><td>Others</td><td>B</td><td>36</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>36</td><td>INSTNABDMM1</td><td>DR MEHTA HOSPITAL STORE MANAGER</td><td>CHETPET</td><td>Others</td><td>B</td><td>37</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>37</td><td>INSTNABDMM1</td><td>ANN HOSPITAL STORE MANAGER</td><td>RAMAPURAM</td><td>Others</td><td>B</td><td>38</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>38</td><td>INSTNABDMM1</td><td>ESIC PURCHASE MANAGER</td><td>THIRUNELVELI</td><td>Others</td><td>B</td><td>39</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>39</td><td>INSTNABDMM1</td><td>ESIC PHARMACIST</td><td>THIRUNELVELI</td><td>Others</td><td>B</td><td>40</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>40</td><td>INSTNABDMM1</td><td>GOVERNMENT HOSPITAL &amp; Medicla college PURCHASE</td><td>THIRUNELVELI</td><td>Others</td><td>B</td><td>41</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>41</td><td>INSTNABDMM1</td><td>GOVERNMENT HOSPITAL &amp; Medicla college PHARMACIST</td><td>THIRUNELVELI</td><td>Others</td><td>B</td><td>42</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>42</td><td>INSTNABDMM1</td><td>GOVERNMENT HOSPITAL &amp; Medicla college PURCHASE</td><td>COIMBATHOE</td><td>Others</td><td>B</td><td>43</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>43</td><td>INSTNABDMM1</td><td>GOVERNMENT HOSPITAL &amp; Medicla college PHARMACIST</td><td>COIMBATHOE</td><td>Others</td><td>B</td><td>44</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>44</td><td>INSTNABDMM1</td><td>ESIS PURCHASE MANAGER</td><td>COIMBATHOE</td><td>Others</td><td>B</td><td>45</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>45</td><td>INSTNABDMM1</td><td>ESIS PHARMACIST</td><td>COIMBATHOE</td><td>Others</td><td>B</td><td>46</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>46</td><td>INSTNABDMM1</td><td>LAKSHMI ENTERPRISES</td><td>COIMBATHOE</td><td>Others</td><td>B</td><td>47</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>47</td><td>INSTNABDMM1</td><td>WILLINGTON PURCHASE MANAGER</td><td>COIMBATHOE</td><td>Others</td><td>B</td><td>48</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>48</td><td>INSTNABDMM1</td><td>WILLINGTON PHARMACIST</td><td>COIMBATHOE</td><td>Others</td><td>B</td><td>49</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>49</td><td>INSTNABDMM1</td><td>ESIC PURCHASE MANAGER</td><td>THIRUPUR</td><td>Others</td><td>B</td><td>50</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>50</td><td>INSTNABDMM1</td><td>ESIC PHARMACIST</td><td>THIRUPUR</td><td>Others</td><td>B</td><td>51</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>51</td><td>INSTNABDMM1</td><td>ESIC PURCHASE MANAGER</td><td>KOCHI</td><td>Others</td><td>B</td><td>52</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>52</td><td>INSTNABDMM1</td><td>ESIC PHARMACIST</td><td>KOCHI</td><td>Others</td><td>B</td><td>53</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>53</td><td>INSTNABDMM1</td><td>ESIS PURCHASE</td><td>KOCHI</td><td>Others</td><td>B</td><td>54</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>54</td><td>INSTNABDMM1</td><td>ESIS PHARMACIST</td><td>KOCHI</td><td>Others</td><td>B</td><td>55</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>55</td><td>INSTNABDMM1</td><td>ASTER MEDICITY PURCHASE</td><td>KOCHI</td><td>Others</td><td>B</td><td>56</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>56</td><td>INSTNABDMM1</td><td>ESIC PURCHASE MANAGER</td><td>KOLLAM</td><td>Others</td><td>B</td><td>57</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>57</td><td>INSTNABDMM1</td><td>ESIC PHARMACIST</td><td>KOLLAM</td><td>Others</td><td>B</td><td>58</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>58</td><td>INSTNABDMM1</td><td>ESIC PURCHASE MANAGER</td><td>EZHUKONE</td><td>Others</td><td>B</td><td>59</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>59</td><td>INSTNABDMM1</td><td>ESIC PHARMACIST</td><td>EZHUKONE</td><td>Others</td><td>B</td><td>60</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>60</td><td>INSTNABDMM1</td><td>ESIS PURCHASE</td><td>TRIVANDRUM</td><td>Others</td><td>B</td><td>61</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>61</td><td>INSTNABDMM1</td><td>ESIS PHARMACIST</td><td>TRIVANDRUM</td><td>Others</td><td>B</td><td>62</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>62</td><td>INSTNABDMM1</td><td>ESIS DIRECTOR OFFICE</td><td>TRIVANDRUM</td><td>Others</td><td>B</td><td>63</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>63</td><td>INSTNABDMM1</td><td>CANBERRA PHARMA</td><td>TRIVANDRUM</td><td>Others</td><td>B</td><td>64</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>64</td><td>INSTNABDMM1</td><td>KMSCL</td><td>TRIVANDRUM</td><td>Others</td><td>B</td><td>65</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>65</td><td>INSTNABDMM1</td><td>UNITY PHARMA</td><td>TRIVANDRUM</td><td>Others</td><td>B</td><td>66</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>66</td><td>INSTNABDMM1</td><td>SKPLDISTRIBITOR</td><td>TRIVANDRUM</td><td>Others</td><td>B</td><td>67</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>67</td><td>INSTNABDMM1</td><td>CHRISTIAN MEDICAL COLLEGE PURCHASE</td><td>VELLORE</td><td>Others</td><td>B</td><td>68</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>68</td><td>INSTNABDMM1</td><td>CHRISTIAN MEDICAL COLLEGE PHARMACIST</td><td>VELLORE</td><td>Others</td><td>B</td><td>69</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>69</td><td>INSTNABDMM1</td><td>GOVERNMENT MEDICAL COLLEGE PURCHASE</td><td>VELLORE</td><td>Others</td><td>B</td><td>70</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>70</td><td>INSTNABDMM1</td><td>JIPMER</td><td>PONDICHEERY</td><td>Others</td><td>B</td><td>71</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>71</td><td>INSTNABDMM1</td><td>ESI DIRECTOR OFFICE</td><td>CHENNAI</td><td>Others</td><td>B</td><td>72</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>72</td><td>INSTNABDMM1</td><td>ESI PURCHASE</td><td>PONDICHEERY</td><td>Others</td><td>B</td><td>73</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>73</td><td>INSTNABDMM1</td><td>ESI PHARMACIST</td><td>PONDICHEERY</td><td>Others</td><td>B</td><td>74</td><td>Manager ID Not Possible</td>
+		</tr><tr class="alt">
+			<td>74</td><td>INSTNABDMM1</td><td>RAJIV GANDHI GOVT HOSPITAL PURCHASE</td><td>PONDICHEERY</td><td>Others</td><td>B</td><td>75</td><td>Manager ID Not Possible</td>
+		</tr><tr>
+			<td>75</td><td>INSTNABDMM1</td><td>CGP STORES</td><td>PONDICHEERY</td><td>Others</td><td>B</td><td>76</td><td>Manager ID Not Possible</td>
+		</tr>
+	</table>
+</div>

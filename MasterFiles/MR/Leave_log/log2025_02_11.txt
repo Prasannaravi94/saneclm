@@ -1,0 +1,3 @@
+Log Entry :11 February 2025 22:27:16 SF :MR2343 Leave_Id : 30018
+msg:Transaction (Process ID 152) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

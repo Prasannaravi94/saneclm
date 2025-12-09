@@ -1,0 +1,40 @@
+Log Entry :18 March 2025 17:57:49 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 17:59:27 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 18:01:28 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 18:09:20 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 18:10:16 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 18:11:10 SF :MGR0727 Leave_Id : 
+msg:Incorrect syntax near 't'.
+Unclosed quotation mark after the character string ' ) '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 19:33:09 SF :MGR0810 Leave_Id : 
+msg:Incorrect syntax near 'Treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 19:34:26 SF :MGR0810 Leave_Id : 
+msg:Incorrect syntax near 'Treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 20:17:43 SF :MR2278 Leave_Id : 32992
+msg:Incorrect syntax near 'able'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :18 March 2025 20:18:44 SF :MR2278 Leave_Id : 32992
+msg:Incorrect syntax near 'able'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

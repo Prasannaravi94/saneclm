@@ -1,0 +1,28 @@
+Log Entry :24 July 2025 10:07:02 SF :MR0379 Leave_Id : 43857
+msg:Incorrect syntax near 'treatment'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :24 July 2025 12:27:34 SF :MGR0763 Leave_Id : 43862
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :24 July 2025 12:28:05 SF :MGR0763 Leave_Id : 43862
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :24 July 2025 12:28:43 SF :MGR0763 Leave_Id : 43862
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :24 July 2025 12:36:35 SF :MR2342 Leave_Id : 43814
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :24 July 2025 12:37:39 SF :MR2342 Leave_Id : 43814
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------
+Log Entry :24 July 2025 12:38:16 SF :MR2342 Leave_Id : 43814
+msg:Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+Operation cancelled by user. - Approve - Catch Exception
+-------------------------------

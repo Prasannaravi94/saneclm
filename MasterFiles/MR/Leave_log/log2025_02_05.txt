@@ -1,0 +1,7 @@
+Log Entry :05 February 2025 09:11:58 SF :MR4044 Leave_Id : 29172
+msg:Transaction (Process ID 63) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :05 February 2025 23:38:01 SF :MR0711 Leave_Id : 29512
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,243 @@
+<div>
+	<table class="table" cellspacing="0" rules="all" border="1" id="GrdFixation" style="width:100%;border-collapse:collapse;">
+		<tr style="color:White;background-color:Teal;">
+			<th scope="col">Sl No</th><th scope="col" style="color:Black;background-color:Yellow;">User Name</th><th scope="col" style="color:Black;background-color:Yellow;">Chemist Name</th><th scope="col" style="color:Black;background-color:Yellow;">Territory</th><th scope="col" style="color:Black;background-color:Yellow;">Category</th><th scope="col" style="color:Black;background-color:Yellow;">Excel_RowNo</th><th scope="col">Remarks</th>
+		</tr><tr>
+			<td>61</td><td>221835</td><td>Prathamesh Pharmacy</td><td>Nagpur</td><td>Super Core</td><td>62</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>62</td><td>221835</td><td>Sobati Medical</td><td>Nagpur</td><td>Super Core</td><td>63</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>63</td><td>221835</td><td>Miska Medical</td><td>Nagpur</td><td>Super Core</td><td>64</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>64</td><td>221835</td><td>Adarsh Phamacy</td><td>Nagpur</td><td>Super Core</td><td>65</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>65</td><td>221835</td><td>Sparsh Medical</td><td>Nagpur</td><td>Super Core</td><td>66</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>66</td><td>221835</td><td>Jain Medicals</td><td>Nagpur</td><td>Super Core</td><td>67</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>67</td><td>221835</td><td>Das Medical</td><td>Nagpur</td><td>Super Core</td><td>68</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>68</td><td>221835</td><td>Esses Phamacy</td><td>Nagpur</td><td>Super Core</td><td>69</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>69</td><td>221835</td><td>Al -Shifa Medical Store</td><td>Nagpur</td><td>Super Core</td><td>70</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>70</td><td>221835</td><td>Mauli Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>71</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>71</td><td>221835</td><td>Nikhare Phamracy</td><td>Nagpur</td><td>Super Core</td><td>72</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>72</td><td>221835</td><td>Pappu Medical</td><td>Nagpur</td><td>Super Core</td><td>73</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>73</td><td>221835</td><td>Medlife Heath Care</td><td>Nagpur</td><td>Super Core</td><td>74</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>74</td><td>221835</td><td>Medlife Heath Care</td><td>Nagpur</td><td>Super Core</td><td>75</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>75</td><td>221835</td><td>Yash Medical</td><td>Nagpur</td><td>Super Core</td><td>76</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>76</td><td>221835</td><td>Dande Medical</td><td>Nagpur</td><td>Super Core</td><td>77</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>77</td><td>221835</td><td>Max Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>78</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>78</td><td>221835</td><td>Max Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>79</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>79</td><td>221835</td><td>Max Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>80</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>80</td><td>221835</td><td>Max Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>81</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>81</td><td>221835</td><td>Max Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>82</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>82</td><td>221835</td><td>Spanv Medical</td><td>Nagpur</td><td>Super Core</td><td>83</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>83</td><td>221835</td><td>Spanv Medical</td><td>Nagpur</td><td>Super Core</td><td>84</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>84</td><td>221835</td><td>Spanv Medical</td><td>Nagpur</td><td>Super Core</td><td>85</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>85</td><td>221835</td><td>Spanv Medical</td><td>Nagpur</td><td>Super Core</td><td>86</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>86</td><td>221835</td><td>Lgi Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>87</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>87</td><td>221835</td><td>Lgi Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>88</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>88</td><td>221835</td><td>Lgi Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>89</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>89</td><td>221835</td><td>Bandebuche Medical</td><td>Bhandara</td><td>Core</td><td>90</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>90</td><td>221835</td><td>Mayuri Ivf Meidcose</td><td>Nagpur</td><td>Super Core</td><td>91</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>91</td><td>221835</td><td>Nova Ivf Pharmcy</td><td>Nagpur</td><td>Super Core</td><td>92</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>92</td><td>221835</td><td>Indira Pharmcy</td><td>Nagpur</td><td>Super Core</td><td>93</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>93</td><td>221835</td><td>Babysure Ivf Medical</td><td>Nagpur</td><td>Super Core</td><td>94</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>94</td><td>221835</td><td>Medicare Pharmcy</td><td>Nagpur</td><td>Super Core</td><td>95</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>95</td><td>221835</td><td>Max Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>96</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>96</td><td>221835</td><td>Vijaya Meidcal</td><td>Nagpur</td><td>Super Core</td><td>97</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>97</td><td>221835</td><td>Rajmati Meidcals</td><td>Nagpur</td><td>Super Core</td><td>98</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>98</td><td>221835</td><td>Tirpude Phamrcy</td><td>Nagpur</td><td>Super Core</td><td>99</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>99</td><td>221835</td><td>Vidrabh Medical</td><td>Nagpur</td><td>Super Core</td><td>100</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>100</td><td>221835</td><td>Medlife Heath Care</td><td>Nagpur</td><td>Super Core</td><td>101</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>101</td><td>221835</td><td>Janta Pharmcy</td><td>Nagpur</td><td>Core</td><td>102</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>102</td><td>221835</td><td>Jayaswal Medical</td><td>Nagpur</td><td>Core</td><td>103</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>103</td><td>221835</td><td>Surya Medical</td><td>Nagpur</td><td>Core</td><td>104</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>104</td><td>221835</td><td>Vimal Medical</td><td>Bhandara</td><td>Core</td><td>105</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>105</td><td>221835</td><td>Samrudhi Medical</td><td>Bhandara</td><td>Core</td><td>106</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>106</td><td>221835</td><td>New Life Medical</td><td>Bhandara</td><td>Core</td><td>107</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>107</td><td>221835</td><td>Anurag Medical</td><td>Nagpur </td><td>Core</td><td>108</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>108</td><td>221835</td><td>Shri Omkar</td><td>Bhandara</td><td>Core</td><td>109</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>109</td><td>221835</td><td>Sahayog Medical</td><td>Bhandara</td><td>Core</td><td>110</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>110</td><td>221835</td><td>Sahayog Medical</td><td>Bhandara</td><td>Core</td><td>111</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>111</td><td>221835</td><td>Surya Medical</td><td>Nagpur</td><td>Core</td><td>112</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>112</td><td>221835</td><td>Pionexa Pharmaceticals</td><td>Nagpur</td><td>Core</td><td>113</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>113</td><td>221835</td><td>Rajmati Meidcals</td><td>Nagpur</td><td>Core</td><td>114</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>114</td><td>221835</td><td>Wokart Hospital</td><td>Nagpur</td><td>Super Core</td><td>115</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>115</td><td>221835</td><td>Jayambika Medical</td><td>Nagpur</td><td>Core</td><td>116</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>116</td><td>221835</td><td>Shiv Medical</td><td>Nagpur</td><td>Core</td><td>117</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>117</td><td>221835</td><td>Zain Medical</td><td>Nagpur</td><td>Core</td><td>118</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>118</td><td>221835</td><td>Bal Krushna Medical</td><td>Bhandara</td><td>Core</td><td>119</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>119</td><td>221835</td><td>Siddha Medical</td><td>Nagpur</td><td>Core</td><td>120</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>120</td><td>221896</td><td>Apeswar Medical</td><td>Amravati</td><td>Non Core</td><td>121</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>121</td><td>221896</td><td>Arjun Medical</td><td>Akola</td><td>Super Core</td><td>122</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>122</td><td>221896</td><td>Mahalaxmi Medical</td><td>Amravati</td><td>Super Core</td><td>123</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>123</td><td>221896</td><td>Heyansh Medical</td><td>Amravati</td><td>Super Core</td><td>124</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>124</td><td>221896</td><td>Narsing Medical</td><td>Amravati</td><td>Super Core</td><td>125</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>125</td><td>221896</td><td>Sumedha Pandhrekar</td><td>Amravati</td><td>Super Core</td><td>126</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>126</td><td>221896</td><td>Mangesh Medical</td><td>Amravati</td><td>Super Core</td><td>127</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>127</td><td>221896</td><td>Rwanak Medical</td><td>Akola</td><td>Super Core</td><td>128</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>128</td><td>221896</td><td>Car Pharmacy</td><td>Amravati</td><td>Super Core</td><td>129</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>129</td><td>221896</td><td>Nirmay Medical</td><td>Akola</td><td>Super Core</td><td>130</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>130</td><td>221896</td><td>Vinaypushp Medical</td><td>Amravati</td><td>Super Core</td><td>131</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>131</td><td>221896</td><td>Raghav Medical</td><td>Amravati</td><td>Super Core</td><td>132</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>132</td><td>221896</td><td>Priyanka Medicose</td><td>Amravati</td><td>Super Core</td><td>133</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>133</td><td>221896</td><td>Ambashish</td><td>Amravati</td><td>Super Core</td><td>134</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>134</td><td>221896</td><td>Shubham Medical</td><td>Amravati</td><td>Super Core</td><td>135</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>135</td><td>221896</td><td>Shree Sai Medical</td><td>Amravati</td><td>Super Core</td><td>136</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>136</td><td>221896</td><td>Shree Sai Medical</td><td>Amravati</td><td>Super Core</td><td>137</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>137</td><td>221896</td><td>Maee Medical</td><td>Amravati</td><td>Super Core</td><td>138</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>138</td><td>221896</td><td>Sai Medical</td><td>Amravati</td><td>Super Core</td><td>139</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>139</td><td>221896</td><td>Radhe Radhe Medical</td><td>Amravati</td><td>Super Core</td><td>140</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>140</td><td>221896</td><td>Ruhita Medical</td><td>Amravati</td><td>Super Core</td><td>141</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>141</td><td>221896</td><td>Siddhivinayak Medical</td><td>Akola</td><td>Super Core</td><td>142</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>142</td><td>221896</td><td>Spandan Medical</td><td>Amravati</td><td>Super Core</td><td>143</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>143</td><td>221896</td><td>Priyanka Medicose</td><td>Amravati</td><td>Super Core</td><td>144</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>144</td><td>221896</td><td>Spersh Medical</td><td>Amravati</td><td>Super Core</td><td>145</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>145</td><td>221896</td><td>Umai Medical</td><td>Warud</td><td>Super Core</td><td>146</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>146</td><td>221896</td><td>Vaishnavi Medical</td><td>Warud</td><td>Super Core</td><td>147</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>147</td><td>221896</td><td>Venkatesh Medical</td><td>Warud</td><td>Super Core</td><td>148</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>148</td><td>221896</td><td>Trustmed Medical</td><td>Warud</td><td>Super Core</td><td>149</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>149</td><td>221896</td><td>Shree Ganpati Medical</td><td>Warud</td><td>Super Core</td><td>150</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>150</td><td>221896</td><td>Ashish Medical</td><td>Warud</td><td>Super Core</td><td>151</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>151</td><td>221896</td><td>Care Pharma</td><td>Akola</td><td>Super Core</td><td>152</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>152</td><td>221896</td><td>Dhanvantri Medical</td><td>Warud</td><td>Super Core</td><td>153</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>153</td><td>221896</td><td>Bhagyalaxmi Medical</td><td>Warud</td><td>Super Core</td><td>154</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>154</td><td>221896</td><td>Amrut Medical</td><td>Warud</td><td>Super Core</td><td>155</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>155</td><td>221896</td><td>Vinaypushp Medical</td><td>Amravati</td><td>Super Core</td><td>156</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>156</td><td>221896</td><td>Rohit Medical And Surgical</td><td>Amravati</td><td>Super Core</td><td>157</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>157</td><td>221896</td><td>Sonai Medical</td><td>Amravati</td><td>Super Core</td><td>158</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>158</td><td>221896</td><td>Inagade Medical</td><td>Amravati</td><td>Super Core</td><td>159</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>159</td><td>221896</td><td>Shreeram Pharmacy</td><td>Amravati</td><td>Super Core</td><td>160</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>160</td><td>221896</td><td>Shree Saibaba Medical</td><td>Amravati</td><td>Super Core</td><td>161</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>161</td><td>221896</td><td>Maruti Medical</td><td>Amravati</td><td>Super Core</td><td>162</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>162</td><td>221896</td><td>Saisankalp Medical</td><td>Amravati</td><td>Super Core</td><td>163</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>163</td><td>221896</td><td>Vivek Medical</td><td>Amravati</td><td>Super Core</td><td>164</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>164</td><td>221896</td><td>Shree Sai Medical</td><td>Amravati</td><td>Super Core</td><td>165</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>165</td><td>221896</td><td>Uttam Medical</td><td>Amravati</td><td>Super Core</td><td>166</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>166</td><td>221896</td><td>A One Medical</td><td>Akola</td><td>Core</td><td>167</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>167</td><td>221896</td><td>Shree Jayhari Medical</td><td>Akola</td><td>Core</td><td>168</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>168</td><td>221896</td><td>Ramila Medical</td><td>Akola</td><td>Core</td><td>169</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>169</td><td>221896</td><td>Shubhamkaroti Medical</td><td>Akola</td><td>Core</td><td>170</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>170</td><td>221896</td><td>Shubham Medical</td><td>Akola</td><td>Core</td><td>171</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>171</td><td>221896</td><td>Aditi Medical</td><td>Akola</td><td>Core</td><td>172</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>172</td><td>221896</td><td>Shree Medical</td><td>Akola</td><td>Core</td><td>173</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>173</td><td>221896</td><td>Amrut Medical</td><td>Akola</td><td>Core</td><td>174</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>174</td><td>221896</td><td>Shree Renuka Medical</td><td>Akola</td><td>Core</td><td>175</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>175</td><td>221896</td><td>Yekvira Medical</td><td>Akola</td><td>Core</td><td>176</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>176</td><td>221896</td><td>Yekvira Medical</td><td>Akola</td><td>Core</td><td>177</td><td>User Name not Exists</td>
+		</tr><tr>
+			<td>177</td><td>221896</td><td>Sadguru Medical</td><td>Akola</td><td>Core</td><td>178</td><td>User Name not Exists</td>
+		</tr><tr class="alt">
+			<td>178</td><td>221896</td><td>Tapadiya Medical</td><td>Akola</td><td>Core</td><td>179</td><td>User Name not Exists</td>
+		</tr>
+	</table>
+</div>

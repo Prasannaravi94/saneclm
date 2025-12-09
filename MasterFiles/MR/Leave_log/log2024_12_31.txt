@@ -1,0 +1,24 @@
+Log Entry :31 December 2024 15:11:30 SF :MR1722 Leave_Id : 26784
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :31 December 2024 15:16:54 SF :MR1722 Leave_Id : 26784
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :31 December 2024 15:18:11 SF :MR1722 Leave_Id : 26784
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :31 December 2024 15:29:29 SF :MR1722 Leave_Id : 26784
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :31 December 2024 19:39:58 SF :MR1722 Leave_Id : 26791
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :31 December 2024 19:44:13 SF :MR1722 Leave_Id : 26791
+msg:Incorrect syntax near 'health'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

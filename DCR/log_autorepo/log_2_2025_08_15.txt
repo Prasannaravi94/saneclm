@@ -1,0 +1,6 @@
+Log Entry :15 August 2025 01:30:07 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [15/08/2025 01:30:04]  to  [15/08/2025 01:30:07]
+-------------------------------
+Log Entry :15 August 2025 01:30:12 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [15/08/2025 01:30:04]  to  [15/08/2025 01:30:12]
+-------------------------------
+Log Entry :15 August 2025 01:30:35 Successfully Send... to---[muthu.krishnan@galpha.com] ---CC---[hema@galpha.com]  at time from  [15/08/2025 01:30:04]  to  [15/08/2025 01:30:35]
+-------------------------------

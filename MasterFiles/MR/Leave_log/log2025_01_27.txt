@@ -1,0 +1,61 @@
+Log Entry :27 January 2025 00:15:58 SF :MR1218 Leave_Id : 28746
+msg:Incorrect syntax near 'vaccination'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 00:16:12 SF :MR1218 Leave_Id : 28746
+msg:Incorrect syntax near 'vaccination'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 00:16:54 SF :MR1218 Leave_Id : 28746
+msg:Incorrect syntax near 'vaccination'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 00:18:58 SF :MR1218 Leave_Id : 28746
+msg:Incorrect syntax near 'vaccination'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 00:20:47 SF :MR1218 Leave_Id : 28746
+msg:Incorrect syntax near 'vaccination'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 08:16:15 SF :MR0231 Leave_Id : 28758
+msg:Incorrect syntax near 'issues'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 09:01:37 SF :MR0687 Leave_Id : 28763
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 09:05:02 SF :MR0687 Leave_Id : 28764
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 09:24:08 SF :MR0815 Leave_Id : 28769
+msg:Transaction (Process ID 52) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 09:25:58 SF :MGR0102 Leave_Id : 28484
+msg:Transaction (Process ID 109) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 10:13:56 SF :MR2655 Leave_Id : 28774
+msg:Transaction (Process ID 171) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 10:14:01 SF :MR0738 Leave_Id : 28441
+msg:Transaction (Process ID 154) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 10:14:06 SF :MR2655 Leave_Id : 28774
+msg:Transaction (Process ID 154) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 10:23:24 SF :MR2330 Leave_Id : 28708
+msg:Transaction (Process ID 128) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 12:39:36 SF :MR0687 Leave_Id : 28804
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 12:41:40 SF :MR0687 Leave_Id : 28804
+msg:Incorrect syntax near 'wedding'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :27 January 2025 14:21:07 SF :MR2677 Leave_Id : 28725
+msg:Transaction (Process ID 163) was deadlocked on lock | communication buffer resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
